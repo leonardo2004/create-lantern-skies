@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Lantern Skies Create-style textures for Tinkers (Modern Foundry) and Oritech -> art/create_style/out/assets/...
-(estilo_create.py in core/ puts them in the Core's built-in pack).
+(create_style.py in core/ puts them in the Core's built-in pack).
 
 Tinkers smeltery and foundry: the central pieces are redrawn (drawing.compose: Create-like bricks or panels, copper on
 the smeltery, brass on the foundry, the original alpha kept); everything else gets the palette restyle.

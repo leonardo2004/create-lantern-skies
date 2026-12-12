@@ -3,8 +3,8 @@
 
     python3 generate.py [--check-only]
 
-Structure (positions, tasks, dependencies, rewards) lives in conteudo_*.py; every text shown in game lives in
-en/*.txt (the Portuguese strings still inside conteudo_*.py are ignored). Colors and shapes: style.py.
+Structure (positions, tasks, dependencies, rewards) lives in content_*.py; every text shown in game lives in
+en/*.txt. Colors and shapes: style.py.
 
 IDs come from each quest's internal name (qid) and task order, exactly like the book of the earlier pack
 versions, so worlds that already played keep their progress. Never rename a qid or reorder its tasks."""
