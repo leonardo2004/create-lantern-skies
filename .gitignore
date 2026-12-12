@@ -2,3 +2,10 @@ __pycache__/
 *.pyc
 build/
 .gradle/
+# links to the shared workspace (see README) and files that are not published
+/dist
+/thirdparty
+/core
+/leveling
+/art/pcraft/
+/art/source/
