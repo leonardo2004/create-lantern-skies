@@ -1,0 +1,352 @@
+[
+ {
+  "file": "torchmaster-neoforge-1.21.1-21.1.13.jar",
+  "projectID": 254268,
+  "fileID": 8949981,
+  "sha1": "b139713195dc65bbe66dcdbde87a0d84aa407b5a",
+  "why": "Mega Torch and Dread Lamp"
+ },
+ {
+  "file": "voicechat-neoforge-1.21.1-2.6.27.jar",
+  "projectID": 416089,
+  "fileID": 9350472,
+  "sha1": "8aded3a22614a8e1641973623e7817dccea513fa",
+  "why": "proximity voice chat"
+ },
+ {
+  "file": "chat_heads-0.15.7-neoforge-1.21.jar",
+  "projectID": 407206,
+  "fileID": 8642154,
+  "sha1": "536b2af675229d2a33eb4cf5afbe7148a62d5f3f",
+  "why": "player heads next to chat messages"
+ },
+ {
+  "file": "watut-neoforge-1.21.0-1.2.7.jar",
+  "projectID": 945479,
+  "fileID": 6418577,
+  "sha1": "07cfb8fb1269f1eae1056492912e3544be979f62",
+  "why": "see what other players are doing (typing, in menus)"
+ },
+ {
+  "file": "Ping-Wheel-1.12.2-neoforge-1.21.1.jar",
+  "projectID": 734339,
+  "fileID": 7996932,
+  "sha1": "bfc416a7bc2edde6ff98672a7df43a3d9930a396",
+  "why": "ping locations for teammates"
+ },
+ {
+  "file": "immersive_melodies-neoforge-0.8.5-1.21.1.jar",
+  "projectID": 904471,
+  "fileID": 9866555,
+  "sha1": "dfd9542e45b88bdeec1e54a47f38032d822434d0",
+  "why": "play instruments"
+ },
+ {
+  "file": "coroutil-neoforge-1.21.0-1.3.9.jar",
+  "projectID": 237749,
+  "fileID": 7796187,
+  "sha1": "0f5a6309ce8394721b97740e6f3e45665f13b8de",
+  "why": "library needed by What Are They Up To"
+ },
+ {
+  "file": "planetary_expansion-1.0.4.1.jar",
+  "projectID": 1801706,
+  "fileID": 9825037,
+  "sha1": "823550000ab85aca6dcd42f198e877d9a87174f8",
+  "why": "ten landable planets and moons for Create: Cosmonautics, planet suits and ship machines"
+ },
+ {
+  "file": "createnuclear-2.0.2-neoforge.jar",
+  "projectID": 989797,
+  "fileID": 9750470,
+  "sha1": "931b325e98245b9efa1606e44d4c797d249fcf63",
+  "why": "required by Planetary Expansion (Create: Nuclear: reactors, uranium)"
+ },
+ {
+  "file": "create_submarine-3.4.8.jar",
+  "projectID": 1533137,
+  "fileID": 9601142,
+  "sha1": "5c1ae9efd408e8be0d373b36e37a0416ba4b2a19",
+  "why": "required by Planetary Expansion (Create: Deep Seas: submarines and pressure)"
+ },
+ {
+  "file": "tfmg-1.2.0.jar",
+  "projectID": 693815,
+  "fileID": 7430073,
+  "sha1": "b520f3687f60a69eb265ff5b9a16759b9e124103",
+  "why": "Create: The Factory Must Grow (oil, steel, electricity)"
+ },
+ {
+  "file": "railways-0.3.0-beta.2+neoforge-mc1.21.1.jar",
+  "projectID": 1414670,
+  "fileID": 8522154,
+  "sha1": "82a28ce51fdbc583477d7ae7c4c94cc6d23ec2b4",
+  "why": "Steam 'n' Rails (unofficial NeoForge port: trains, steam locomotives)"
+ },
+ {
+  "file": "createrailwaysnavigator-0.10.1-beta-mc1.21.1-neoforge.jar",
+  "projectID": 935929,
+  "fileID": 9870420,
+  "sha1": "aa3e6b60b89a29aefd0a9bb9781195f71affdbb5",
+  "why": "Create Railways Navigator (train route planner)"
+ },
+ {
+  "file": "dragonlib-3.1.0-beta.2-mc1.21.1-neoforge.jar",
+  "projectID": 946163,
+  "fileID": 9928647,
+  "sha1": "a71c9682b92b5170f527cc6cdb636397bf324b1d",
+  "why": "required by Create Railways Navigator"
+ },
+ {
+  "file": "create_radar-5.1.3-1.21.1.jar",
+  "projectID": 1152836,
+  "fileID": 9785701,
+  "sha1": "97223db64a0521016b4e906be02dc919cb60019e",
+  "why": "Create: Radars"
+ },
+ {
+  "file": "createbigcannons-5.11.7+mc.1.21.1.jar",
+  "projectID": 646668,
+  "fileID": 8303106,
+  "sha1": "c90ee0b2142e2c58d233e150cb3a24c7cb07eb2d",
+  "why": "Create Big Cannons (required by Create: Radars)"
+ },
+ {
+  "file": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
+  "projectID": 1279407,
+  "fileID": 7587771,
+  "sha1": "ec2e4996f8bee8714173e603e379fef8a6901765",
+  "why": "required by Create Big Cannons"
+ },
+ {
+  "file": "createpropulsion-2.1.jar",
+  "projectID": 1522736,
+  "fileID": 9949658,
+  "sha1": "102e89bb34be37f7e856d8f27903bcb67d08dc8e",
+  "why": "Create Propulsion: Simulated (thrusters for Aeronautics ships)"
+ },
+ {
+  "file": "aeroworks-1.5.0.jar",
+  "projectID": 1522473,
+  "fileID": 8743051,
+  "sha1": "a14ff1c30f3c824b36ee6e2e711a47fd537a5c5f",
+  "why": "Create: Aeroworks (Aeronautics addon)"
+ },
+ {
+  "file": "aero_cam_sync-1.4.0.jar",
+  "projectID": 1526820,
+  "fileID": 8772300,
+  "sha1": "d2abb5fee04cfc0b71aace1cba9fd426e49babf4",
+  "why": "Aeronautics Camera Sync"
+ },
+ {
+  "file": "create-new-age-1.2.0+neoforge-mc1.21.1.jar",
+  "projectID": 905861,
+  "fileID": 8215216,
+  "sha1": "849df57070ffa75c2446b9c460d03f6b49fa089e",
+  "why": "Create: New Age (electricity; bundles ESL)"
+ },
+ {
+  "file": "createestrogen-2.0.0+1.21.1.jar",
+  "projectID": 1272015,
+  "fileID": 8746613,
+  "sha1": "154bca2dc1ecc1c3a072044cd2f5abff57ee705b",
+  "why": "Create: Estrogen"
+ },
+ {
+  "file": "estrogen-6.0.13-1.21.1-neoforge.jar",
+  "projectID": 850410,
+  "fileID": 9789171,
+  "sha1": "056616f0d75cdc02dea76ef8e309aa509d4dc2b9",
+  "why": "required by Create: Estrogen"
+ },
+ {
+  "file": "cynosure-1.0.7-neoforge-1.21.1.jar",
+  "projectID": 1259952,
+  "fileID": 9452494,
+  "sha1": "958028a17f6eec23e64aaa3c8b425ef53cd5affe",
+  "why": "required by Create: Estrogen and Estrogen"
+ },
+ {
+  "file": "createfood-neoforge-1.21.1-3.1.0.jar",
+  "projectID": 959439,
+  "fileID": 9723450,
+  "sha1": "a5e91927804a373c6680f03e250586bd5b2a6135",
+  "why": "Create: Food"
+ },
+ {
+  "file": "CraftPresence-2.7.1+1.21.1-neoforge.jar",
+  "projectID": 297038,
+  "fileID": 7704907,
+  "sha1": "a0629a26ec41099fad1c0f6143d15b5b2c4f3ab2",
+  "why": "Discord Rich Presence"
+ },
+ {
+  "file": "UniLib-1.2.1+1.21.1-neoforge.jar",
+  "projectID": 1056812,
+  "fileID": 7703679,
+  "sha1": "4833a5685125ece15fed1108a5a7064527dc9d69",
+  "why": "library needed by CraftPresence"
+ },
+ {
+  "file": "cookingforblockheads-neoforge-1.21.1-21.1.25.jar",
+  "projectID": 231484,
+  "fileID": 9647375,
+  "sha1": "8e952262d756b67d2fa2060de4a9921bb475658e",
+  "why": "multiblock kitchens and recipe book"
+ },
+ {
+  "file": "solcarrot-1.21.1-1.16.6.jar",
+  "projectID": 277616,
+  "fileID": 7374098,
+  "sha1": "32e9bbe18ae1f2f7f672ce08af51ec1928599182",
+  "why": "extra hearts for eating varied food"
+ },
+ {
+  "file": "friendsandfoes-neoforge-5.0.6-mc1.21.1.jar",
+  "projectID": 602059,
+  "fileID": 9928778,
+  "sha1": "212942f365f56d67eca71a8135535e6fffa1c4c6",
+  "why": "fixes the server crash when a copper golem fully oxidizes"
+ },
+ {
+  "file": "alltheleaks-1.1.16-1.21.1-neoforge.jar",
+  "projectID": 1091339,
+  "fileID": 9498307,
+  "sha1": "216772b6278e0d99208517a9207721318903f1e5",
+  "why": "fixes memory leaks in vanilla and many mods"
+ },
+ {
+  "file": "noisiumed-3.0.6-neoforge-1.21.1.jar",
+  "projectID": 1430156,
+  "fileID": 8475257,
+  "sha1": "e44c648f5719eacc2a35e69fb78dbb625bf4f12b",
+  "why": "faster terrain generation (maintained fork of Noisium)"
+ },
+ {
+  "file": "cupboard-1.21.1-4.2.jar",
+  "projectID": 326652,
+  "fileID": 8889050,
+  "sha1": "6c2d786a161f49470dad92b2edaefdac38a1e79b",
+  "why": "library required by fix GPU memory leak and Memory Settings"
+ },
+ {
+  "file": "gpumemleakfix-1.21-1.8.jar",
+  "projectID": 882495,
+  "fileID": 5513549,
+  "sha1": "1894d2f0dd0c275aea0f1a6265ebd5715569c208",
+  "why": "fixes GPU memory leaks (client)"
+ },
+ {
+  "file": "memorysettings-1.21-6.0.jar",
+  "projectID": 526901,
+  "fileID": 7934534,
+  "sha1": "cf94148dab1e03ee5c737657efe0371f1132a145",
+  "why": "warns at launch when the allocated RAM is too low or too high"
+ },
+ {
+  "file": "AI-Improvements-1.21-0.5.3.jar",
+  "projectID": 233019,
+  "fileID": 5426792,
+  "sha1": "b4a8e11384454bcc341043b251db7fb5afdfdf45",
+  "why": "cheaper mob AI (drops cosmetic look-around goals)"
+ },
+ {
+  "file": "bbe-neoforge-1.3.4+mc1.21.1.jar",
+  "projectID": 1434533,
+  "fileID": 8888765,
+  "sha1": "9841095912d06defa96584b4f0c708ce720b6853",
+  "why": "renders chests, signs, beds and other vanilla block entities as baked models (client)"
+ },
+ {
+  "file": "ApothicSpawners-1.21.1-1.4.0.jar",
+  "projectID": 986583,
+  "fileID": 8469405,
+  "sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+  "why": "spawner modifiers and silk-touch spawners"
+ },
+ {
+  "file": "apotspawner-1.2.0.jar",
+  "projectID": 1664196,
+  "fileID": 8880824,
+  "sha1": "06f29c5f238aab78eaf03b835e32f8ed6927130a",
+  "why": "ApotSpawner Nexus: virtual spawner kills with storage, XP and a tool slot"
+ },
+ {
+  "file": "ApothicEnchanting-1.21.1-1.6.4.jar",
+  "projectID": 1063926,
+  "fileID": 9095862,
+  "sha1": "d88e75b60e97dae8054ee10f3a92aa2bb812b8b9",
+  "why": "enchanting overhaul (higher enchantment levels)"
+ },
+ {
+  "file": "ApothicAttributes-1.21.1-2.11.0.jar",
+  "projectID": 898963,
+  "fileID": 9006294,
+  "sha1": "7ff0e452e10cb582c188626a413037e63db9ca04",
+  "why": "library required by Apothic Enchanting"
+ },
+ {
+  "file": "cosmeticarmorreworked-1.21.1-v1-neoforge.jar",
+  "projectID": 237307,
+  "fileID": 5610814,
+  "sha1": "5f1e699cd0888b857ec63f01adaeb3571848bfea",
+  "why": "cosmetic armor slots: show other armor or hide it"
+ },
+ {
+  "file": "soundsbegone-neoforge-1.6.0+mc1.21.jar",
+  "projectID": 874633,
+  "fileID": 8921524,
+  "sha1": "2733fbe6e0a688d0a8662a28bf2d51048ee47736",
+  "why": "mute any sound heard in the last minute (client)"
+ },
+ {
+  "file": "Ribbits-1.21.1-NeoForge-4.1.6.jar",
+  "projectID": 622967,
+  "fileID": 7355196,
+  "sha1": "22dfd6a52d31bcab58b93c2d4a637ae1b2a01895",
+  "why": "frog villages in swamps (user request, 2026-12-07)"
+ },
+ {
+  "file": "emi_loot-0.7.10-1.21-neoforge.jar",
+  "projectID": 681783,
+  "fileID": 9429011,
+  "sha1": "cbf4d9c414835fcb9b33b41bcac2044a14d41372",
+  "why": "EMI shows mob drops, chest loot and block drops (user request, 2026-12-07)"
+ },
+ {
+  "file": "appliedenergistics2-19.2.20.jar",
+  "projectID": 223794,
+  "fileID": 9676922,
+  "sha1": "6ea9ea3e1c036a1f036173f3f38d4f7badaf1d28",
+  "why": "Applied Energistics 2 (user request, 2026-12-07)"
+ },
+ {
+  "file": "guideme-21.1.22.jar",
+  "projectID": 1173950,
+  "fileID": 9366366,
+  "sha1": "eb2f531c91566a0f119b4b3a3acd927b48b6b27e",
+  "why": "required by Applied Energistics 2 (its guide book)"
+ },
+ {
+  "file": "appliedcreate-1.21.1-1.1.8.jar",
+  "projectID": 1474758,
+  "fileID": 9306615,
+  "sha1": "0c2ba09e5828c6389ce1634d8e48313891a45015",
+  "why": "AE2 x Create: stress <-> ME energy, Create-style processors (user request, 2026-12-07)"
+ },
+ {
+  "file": "createpackage-1.0.0.jar",
+  "projectID": 1596843,
+  "fileID": 9394170,
+  "sha1": "b28e224ca4f47886ad3cd9381e3d20340c004deb",
+  "why": "AE2 autocrafting runs processing patterns on real Create machines (user request, 2026-12-07)"
+ },
+ {
+  "file": "schematicenergistics-1.21.1-1.5.6.jar",
+  "projectID": 1283481,
+  "fileID": 9484209,
+  "sha1": "6f471cc21f5bf1d950ec5bf78152d254b938422b",
+  "why": "Schematicannon takes materials from the ME network (user request, 2026-12-07)"
+ }
+]

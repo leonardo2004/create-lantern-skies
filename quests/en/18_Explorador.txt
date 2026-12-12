@@ -1,0 +1,87 @@
+## Explorador | Explorer
+@exp_bussola | Into the Unknown
+S Anything could be behind the next hill. With the right compass, you choose what.
+- The Nature's Compass finds biomes, including the Terralith ones.
+- How: a compass surrounded by saplings and logs.
+@exp_estruturas | Ruin Hunter
+S Stacked stones are never there by accident.
+- The Explorer's Compass finds structures.
+- How: a compass, cobwebs and cracked stone bricks.
+@exp_vila | Civilization
+S Smoke on the horizon: someone lives there.
+- Find a village: trade, food and a good base of operations.
+@exp_waystone | Travel Network
+S Ancient stones that remember one another.
+- Activated waystones let you travel between them.
+- How: a warp stone (amethyst, ender pearls and an emerald) with stone bricks and obsidian.
+- Tip: some already generate in the world. Click them to register them.
+@exp_pergaminho | Emergency Return
+S The best time to plan your escape is before you need it.
+- A scroll takes you back to a waystone you know. Carry one on expeditions.
+@exp_saque | Loot for Everyone
+S The chest you opened still holds a surprise for the next person.
+- With Lootr, each player gets their own loot from structure chests.
+- Tip: no need to break them. Leave them for your friends.
+@exp_artefato | Artifacts
+S Some relics do things no workbench can explain.
+- Artifacts are rare accessories with powers, worn in Curios slots.
+- How: look in structures. Watch out for chests that bite: they are mimics.
+- Check this off when you find your first one.
+@exp_mina | Deep Mines
+S Rusty rails lead down into the dark. Someone left in a hurry.
+- Mineshafts have been rebuilt and change with the biome.
+@exp_masmorra | Dungeons
+S That noise behind the wall is not the wind.
+- Expanded dungeons have spawners and good loot. Find a zombie dungeon.
+- Warning: bring torches and a shield.
+@exp_monumento | Under the Waves
+S Green lights at the bottom of the sea, and something watching among them.
+- The ocean monument is a sunken fortress.
+- Tip: bring water breathing.
+@exp_fortaleza | Eye of the End
+S The eye flies, hesitates and dives into the ground. There.
+- Follow eyes of ender to the stronghold, where the portal is.
+- How: eyes use ender pearls and blaze powder.
+@exp_nether | Through the Veil
+S On the other side of the portal, the sky is a ceiling and the sea is fire.
+- The Nether holds blazes, quartz and materials for both technology and magic.
+@exp_fortaleza_nether | Infernal Fortress
+S Dark brick corridors over an ocean of lava.
+- Blazes live here: essential for Create's burner and for potions.
+@exp_antiga | Ancient City
+S The silence here is not peace. It is something listening.
+- Valuable loot in the Deep Dark.
+- Warning: sneak around. Do not take on the Warden.
+@exp_end | Beyond the End
+S The end of the world is only the start of an archipelago in the void.
+- Reach the End and keep some end stone. It counts toward the Explorer trophy.
+- Tip: after the dragon, the outer islands have End cities.
+@exp_posto | Pillager Outpost
+S The flag at the top of the tower is not an invitation.
+- Hostile towers with captains. Useful for anyone seeking rage or courage.
+- Tip: the Explorer's Compass helps you find one.
+@exp_mansao | Woodland Mansion
+S In the middle of the dense forest, lit windows.
+- A mansion full of illagers and totems.
+- Tip: the Explorer's Compass helps you find one.
+@exp_bastiao | Bastion
+S Piglins love gold and hate visitors.
+- Gold, piglins and the netherite template. Wear a piece of gold.
+- Tip: the Explorer's Compass helps you find one.
+@exp_camaras | Trial Chambers
+S A buried arena that still knows how to welcome challengers.
+- Combat rooms with keys and vaults.
+- Tip: the Explorer's Compass helps you find one.
+@exp_fim_cidade | End City
+S Purple towers over nothingness, guarding the right to fly.
+- Shulkers and, sometimes, a ship with elytra.
+- Tip: the Explorer's Compass helps you find one.
+@mestre_explorador | Cartographer
+S Your map already tells more stories than many libraries.
+- Goal of your choice: complete any 6 of the 11 quests connected here.
+- Visit whichever places you like, in any order.
+@exp_ribbits | Frogs in the Swamp
+S Somewhere in the swamp, someone is playing the maraca.
+- Ribbits are frog people who live in villages built on stilts and toadstools in swamps.
+- They trade: the merchant sells things found nowhere else, and the sorcerer can cast a buff on you.
+- Their houses are made of mossy oak planks. Bring some back from a village to complete this quest.

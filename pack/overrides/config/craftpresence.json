@@ -1,0 +1,466 @@
+{
+  "_schemaVersion": 7,
+  "_lastMCVersionId": 767,
+  "generalSettings": {
+    "detectATLauncherInstance": true,
+    "detectCurseManifest": true,
+    "detectMultiMCManifest": true,
+    "detectMCUpdaterInstance": true,
+    "detectTechnicPack": true,
+    "detectModrinthPack": true,
+    "detectBiomeData": true,
+    "detectDimensionData": true,
+    "detectWorldData": true,
+    "clientId": "450485984333660181",
+    "defaultIcon": "create",
+    "enableJoinRequests": false,
+    "preferredClientLevel": 3,
+    "resetTimeOnInit": false,
+    "autoRegister": false
+  },
+  "biomeSettings": {
+    "fallbackBiomeIcon": "unknown",
+    "biomeData": {
+      "default": {
+        "textOverride": "Playing in {biome.name}"
+      }
+    }
+  },
+  "dimensionSettings": {
+    "fallbackDimensionIcon": "create",
+    "dimensionData": {
+      "default": {
+        "textOverride": "In the {dimension.name}"
+      },
+      "minecraft:overworld": {
+        "textOverride": "Exploring the Overworld",
+        "iconOverride": "overworld"
+      },
+      "overworld": {
+        "textOverride": "Exploring the Overworld",
+        "iconOverride": "overworld"
+      },
+      "Overworld": {
+        "textOverride": "Exploring the Overworld",
+        "iconOverride": "overworld"
+      },
+      "minecraft:the_nether": {
+        "textOverride": "Crossing the Nether",
+        "iconOverride": "the_nether"
+      },
+      "the_nether": {
+        "textOverride": "Crossing the Nether",
+        "iconOverride": "the_nether"
+      },
+      "The Nether": {
+        "textOverride": "Crossing the Nether",
+        "iconOverride": "the_nether"
+      },
+      "minecraft:the_end": {
+        "textOverride": "Facing the End",
+        "iconOverride": "the_end"
+      },
+      "the_end": {
+        "textOverride": "Facing the End",
+        "iconOverride": "the_end"
+      },
+      "The End": {
+        "textOverride": "Facing the End",
+        "iconOverride": "the_end"
+      },
+      "rocketnautics:moon": {
+        "textOverride": "Walking on the Moon"
+      },
+      "moon": {
+        "textOverride": "Walking on the Moon"
+      },
+      "Moon": {
+        "textOverride": "Walking on the Moon"
+      },
+      "rocketnautics:deep_space": {
+        "textOverride": "Drifting in deep space"
+      },
+      "deep_space": {
+        "textOverride": "Drifting in deep space"
+      },
+      "Deep Space": {
+        "textOverride": "Drifting in deep space"
+      },
+      "create_abyss:abyss": {
+        "textOverride": "Diving into the Abyss"
+      },
+      "abyss": {
+        "textOverride": "Diving into the Abyss"
+      },
+      "Abyss": {
+        "textOverride": "Diving into the Abyss"
+      },
+      "deeperdarker:otherside": {
+        "textOverride": "Wandering the Otherside"
+      },
+      "otherside": {
+        "textOverride": "Wandering the Otherside"
+      },
+      "Otherside": {
+        "textOverride": "Wandering the Otherside"
+      },
+      "irons_spellbooks:pocket_dimension": {
+        "textOverride": "Inside a pocket dimension"
+      },
+      "pocket_dimension": {
+        "textOverride": "Inside a pocket dimension"
+      },
+      "Pocket Dimension": {
+        "textOverride": "Inside a pocket dimension"
+      },
+      "thaumaturge:outer_lands": {
+        "textOverride": "Exploring the Outer Lands"
+      },
+      "outer_lands": {
+        "textOverride": "Exploring the Outer Lands"
+      },
+      "Outer Lands": {
+        "textOverride": "Exploring the Outer Lands"
+      },
+      "thaumictinkerer:bedrock": {
+        "textOverride": "Far below the bedrock"
+      },
+      "bedrock": {
+        "textOverride": "Far below the bedrock"
+      },
+      "Bedrock": {
+        "textOverride": "Far below the bedrock"
+      },
+      "planetary_expansion:cerulea": {
+        "textOverride": "Exploring Cerulea"
+      },
+      "cerulea": {
+        "textOverride": "Exploring Cerulea"
+      },
+      "Cerulea": {
+        "textOverride": "Exploring Cerulea"
+      },
+      "planetary_expansion:ferra": {
+        "textOverride": "Exploring Ferra"
+      },
+      "ferra": {
+        "textOverride": "Exploring Ferra"
+      },
+      "Ferra": {
+        "textOverride": "Exploring Ferra"
+      },
+      "planetary_expansion:fulgor": {
+        "textOverride": "Exploring Fulgor"
+      },
+      "fulgor": {
+        "textOverride": "Exploring Fulgor"
+      },
+      "Fulgor": {
+        "textOverride": "Exploring Fulgor"
+      },
+      "planetary_expansion:ice_world": {
+        "textOverride": "Exploring the Ice World"
+      },
+      "ice_world": {
+        "textOverride": "Exploring the Ice World"
+      },
+      "Ice World": {
+        "textOverride": "Exploring the Ice World"
+      },
+      "planetary_expansion:ignis": {
+        "textOverride": "Exploring Ignis"
+      },
+      "ignis": {
+        "textOverride": "Exploring Ignis"
+      },
+      "Ignis": {
+        "textOverride": "Exploring Ignis"
+      },
+      "planetary_expansion:mars": {
+        "textOverride": "Exploring Mars"
+      },
+      "mars": {
+        "textOverride": "Exploring Mars"
+      },
+      "Mars": {
+        "textOverride": "Exploring Mars"
+      },
+      "planetary_expansion:thalassa": {
+        "textOverride": "Exploring Thalassa"
+      },
+      "thalassa": {
+        "textOverride": "Exploring Thalassa"
+      },
+      "Thalassa": {
+        "textOverride": "Exploring Thalassa"
+      },
+      "planetary_expansion:titan": {
+        "textOverride": "Exploring Titan"
+      },
+      "titan": {
+        "textOverride": "Exploring Titan"
+      },
+      "Titan": {
+        "textOverride": "Exploring Titan"
+      },
+      "planetary_expansion:velo": {
+        "textOverride": "Exploring Velo"
+      },
+      "velo": {
+        "textOverride": "Exploring Velo"
+      },
+      "Velo": {
+        "textOverride": "Exploring Velo"
+      },
+      "planetary_expansion:venus": {
+        "textOverride": "Exploring Venus"
+      },
+      "venus": {
+        "textOverride": "Exploring Venus"
+      },
+      "Venus": {
+        "textOverride": "Exploring Venus"
+      },
+      "createlanterns:oa": {
+        "textOverride": "Visiting Oa"
+      },
+      "oa": {
+        "textOverride": "Visiting Oa"
+      },
+      "Oa": {
+        "textOverride": "Visiting Oa"
+      },
+      "createlanterns:oa_orbit": {
+        "textOverride": "Orbiting Oa"
+      },
+      "oa_orbit": {
+        "textOverride": "Orbiting Oa"
+      },
+      "Oa Orbit": {
+        "textOverride": "Orbiting Oa"
+      },
+      "createlanterns:korugar": {
+        "textOverride": "Visiting Korugar"
+      },
+      "korugar": {
+        "textOverride": "Visiting Korugar"
+      },
+      "Korugar": {
+        "textOverride": "Visiting Korugar"
+      },
+      "createlanterns:korugar_orbit": {
+        "textOverride": "Orbiting Korugar"
+      },
+      "korugar_orbit": {
+        "textOverride": "Orbiting Korugar"
+      },
+      "Korugar Orbit": {
+        "textOverride": "Orbiting Korugar"
+      },
+      "createlanterns:ysmault": {
+        "textOverride": "Visiting Ysmault"
+      },
+      "ysmault": {
+        "textOverride": "Visiting Ysmault"
+      },
+      "Ysmault": {
+        "textOverride": "Visiting Ysmault"
+      },
+      "createlanterns:ysmault_orbit": {
+        "textOverride": "Orbiting Ysmault"
+      },
+      "ysmault_orbit": {
+        "textOverride": "Orbiting Ysmault"
+      },
+      "Ysmault Orbit": {
+        "textOverride": "Orbiting Ysmault"
+      },
+      "createlanterns:odym": {
+        "textOverride": "Visiting Odym"
+      },
+      "odym": {
+        "textOverride": "Visiting Odym"
+      },
+      "Odym": {
+        "textOverride": "Visiting Odym"
+      },
+      "createlanterns:odym_orbit": {
+        "textOverride": "Orbiting Odym"
+      },
+      "odym_orbit": {
+        "textOverride": "Orbiting Odym"
+      },
+      "Odym Orbit": {
+        "textOverride": "Orbiting Odym"
+      },
+      "createlanterns:zamaron": {
+        "textOverride": "Visiting Zamaron"
+      },
+      "zamaron": {
+        "textOverride": "Visiting Zamaron"
+      },
+      "Zamaron": {
+        "textOverride": "Visiting Zamaron"
+      },
+      "createlanterns:zamaron_orbit": {
+        "textOverride": "Orbiting Zamaron"
+      },
+      "zamaron_orbit": {
+        "textOverride": "Orbiting Zamaron"
+      },
+      "Zamaron Orbit": {
+        "textOverride": "Orbiting Zamaron"
+      },
+      "createlanterns:okaara": {
+        "textOverride": "Visiting Okaara"
+      },
+      "okaara": {
+        "textOverride": "Visiting Okaara"
+      },
+      "Okaara": {
+        "textOverride": "Visiting Okaara"
+      },
+      "createlanterns:okaara_orbit": {
+        "textOverride": "Orbiting Okaara"
+      },
+      "okaara_orbit": {
+        "textOverride": "Orbiting Okaara"
+      },
+      "Okaara Orbit": {
+        "textOverride": "Orbiting Okaara"
+      },
+      "createlanterns:ryut": {
+        "textOverride": "Visiting Ryut"
+      },
+      "ryut": {
+        "textOverride": "Visiting Ryut"
+      },
+      "Ryut": {
+        "textOverride": "Visiting Ryut"
+      },
+      "createlanterns:ryut_orbit": {
+        "textOverride": "Orbiting Ryut"
+      },
+      "ryut_orbit": {
+        "textOverride": "Orbiting Ryut"
+      },
+      "Ryut Orbit": {
+        "textOverride": "Orbiting Ryut"
+      }
+    }
+  },
+  "serverSettings": {
+    "fallbackServerIcon": "default",
+    "fallbackServerName": "Minecraft Server",
+    "fallbackServerMotd": "A Minecraft Server",
+    "serverData": {
+      "default": {
+        "textOverride": "Playing multiplayer"
+      }
+    },
+    "pingRateInterval": 5,
+    "pingRateUnit": "minutes"
+  },
+  "statusMessages": {
+    "mainMenuData": {
+      "textOverride": "In the Main Menu",
+      "iconOverride": "create"
+    },
+    "loadingData": {
+      "textOverride": "Loading Create: Lantern Skies",
+      "iconOverride": "create"
+    },
+    "lanData": {
+      "textOverride": "Playing on a LAN Server"
+    },
+    "singleplayerData": {
+      "textOverride": "Playing Singleplayer"
+    },
+    "realmData": {
+      "textOverride": "Playing on a Realm"
+    }
+  },
+  "advancedSettings": {
+    "enablePerGui": false,
+    "enablePerItem": false,
+    "enablePerEntity": false,
+    "formatWords": true,
+    "debugMode": false,
+    "verboseMode": false,
+    "refreshRate": 2,
+    "allowPlaceholderPreviews": false,
+    "guiSettings": {
+      "fallbackGuiIcon": "unknown",
+      "guiData": {
+        "default": {
+          "textOverride": "In {screen.name}"
+        }
+      }
+    },
+    "itemMessages": {
+      "default": "Holding {item.message.holding}"
+    },
+    "entitySettings": {
+      "fallbackEntityIcon": "unknown",
+      "targetData": {
+        "default": {
+          "textOverride": "Targeting {entity.target.name}"
+        }
+      },
+      "ridingData": {
+        "default": {
+          "textOverride": "Riding {entity.riding.name}"
+        }
+      }
+    },
+    "allowEndpointIcons": false,
+    "serverIconEndpoint": "https://api.mcsrvstat.us/icon/{server.address.short}",
+    "playerSkinEndpoint": "https://mc-heads.net/avatar/{getOrDefault(player.uuid.short, player.name)}",
+    "allowDuplicatePackets": false,
+    "maxConnectionAttempts": 10,
+    "enableClassGraph": false
+  },
+  "accessibilitySettings": {
+    "languageId": "en_us",
+    "stripTranslationColors": false,
+    "stripTranslationFormatting": false,
+    "stripExtraGuiElements": false,
+    "configKeyCode": 96
+  },
+  "displaySettings": {
+    "presenceData": {
+      "enabled": true,
+      "useAsMain": false,
+      "isInstance": false,
+      "activityType": 0,
+      "statusDisplayType": 0,
+      "partyPrivacy": 1,
+      "details": "{getFirst(menu.message, dimension.message)}",
+      "detailsUrl": "",
+      "gameState": "{getOrDefault(server.message)}",
+      "gameStateUrl": "",
+      "appName": "Create: Lantern Skies",
+      "largeImageKey": "https://media.forgecdn.net/avatars/thumbnails/2261/877/256/256/639317810809474874.png",
+      "largeImageText": "Create: Lantern Skies",
+      "largeImageUrl": "",
+      "smallImageKey": "{getFirst(menu.icon, dimension.icon)}",
+      "smallImageText": "",
+      "smallImageUrl": "",
+      "startTimestamp": "{data.general.time}",
+      "endTimestamp": "",
+      "buttons": {}
+    },
+    "dynamicIcons": {},
+    "dynamicVariables": {
+      "mods": "{general.mods} Mod(s)",
+      "player_info_coordinate": "At {player.position.x}, {player.position.z}",
+      "players": "{server.players.current} / {server.players.max} Players",
+      "player_info_in": "({custom.player_info.health})",
+      "player_info_items": "Items: {item.main_hand.message}",
+      "player_info_out": "As {player.name}",
+      "player_info_health": "Health: {player.health.current}/{player.health.max}",
+      "world_info": "On {world.name}",
+      "pack": "{pack.name}"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+## Encantamento | Apothic Enchanting
+@en_guia | Enchanting, Reworked
+S The old table hides more than three choices.
+- Apothic Enchanting reworks the enchanting table: shelves now give Eterna (the level), Quanta (the randomness) and Arcana (the rarity).
+- Enchantments go higher than in vanilla. Fortune and Looting reach V.
+- Tip: the table shows the stats of the shelves around it. Hover over them to see what each one does.
+@en_estantes | Better Shelves
+S More books, more power.
+- Plain bookshelves still work, but only up to a point. Special shelves push further.
+@en_inferno | Hellshelf
+S Fire from the Nether, bound in a shelf.
+- Hellshelves raise Eterna and Quanta.
+@en_mar | Seashelf
+S The calm of the ocean, bound in a shelf.
+- Seashelves raise Eterna and Arcana.
+@en_infundir | Infusion
+S A shelf enchanted becomes a stronger shelf.
+- Put a shelf on the table and enchant it to infuse it. Infused shelves go past the plain ones.
+- How: this is done on the enchanting table itself, at high Eterna. EMI shows the stats each infusion needs.
+@en_fundo | Deepshelf
+S What sleeps in the deep dark.
+- Deepshelves are made from shelves found in the deep dark, awakened by infusion. EMI shows the recipe.
+@en_fim | Endshelf
+S Pages from beyond the void.
+- Endshelves reach the highest Eterna of all shelves.
+@en_tomos | Tomes
+S Books that take as well as give.
+- The scrap tome breaks an enchanted item and keeps some of its enchantments. Later tomes keep the item too.
+@en_biblioteca | The Library
+S Every enchantment, stored and combined.
+- Feed enchanted books into the library: it stores every level and lets you take books back out at the level you want.
+@en_ender | Ender Library
+S A bigger library for the biggest collections.
+- It stores far more levels than the common library.

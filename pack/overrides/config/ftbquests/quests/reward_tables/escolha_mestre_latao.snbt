@@ -1,0 +1,34 @@
+{
+	id: "7652D05A8309FD8B"
+	order_index: 5
+	loot_size: 1
+	rewards: [
+		{
+			id: "68CFE1B9BFF50D22"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			count: 2
+		}
+		{
+			id: "069DB7C7D1683672"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:sturdy_sheet"
+			}
+			count: 4
+		}
+		{
+			id: "76BFF6A2D21BAD42"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:track"
+			}
+			count: 64
+		}
+	]
+}

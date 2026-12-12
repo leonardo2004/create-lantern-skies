@@ -1,0 +1,421 @@
+{
+	id: "0C22A80205A59638"
+	group: "01532E0CE2ABDF26"
+	order_index: 15
+	filename: "thaum"
+	icon: {
+		count: 1
+		id: "thaumaturge:thaumonomicon"
+	}
+	default_quest_shape: "hexagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3F0D135545F459DC"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "thaumaturge:crystal_aer"
+			}
+			tasks: [
+				{
+					id: "35724507E61E82FF"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "69581A2785184DD9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "49584A970FFF3471"
+			x: 1.75d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "thaumaturge:salis_mundus"
+			}
+			tasks: [
+				{
+					id: "53132305FA485319"
+					type: "item"
+					item: {
+						count: 1
+						id: "thaumaturge:salis_mundus"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "2863562C5C654AF5"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"3F0D135545F459DC"
+			]
+		}
+		{
+			id: "2B0A0C42958EF2F3"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "thaumaturge:thaumonomicon"
+			}
+			tasks: [
+				{
+					id: "3B6C7F0E46DF483C"
+					type: "item"
+					item: {
+						count: 1
+						id: "thaumaturge:thaumonomicon"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "215A6B12F71B8B20"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"49584A970FFF3471"
+			]
+		}
+		{
+			id: "3EAAAE7A447C2704"
+			x: 5.25d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "thaumaturge:arcane_workbench"
+			}
+			tasks: [
+				{
+					id: "2B94FE7363102870"
+					type: "item"
+					item: {
+						count: 1
+						id: "thaumaturge:arcane_workbench"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "06B9ED82F07EC817"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"2B0A0C42958EF2F3"
+			]
+		}
+		{
+			id: "6C079F30A42B81CF"
+			x: 7.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "thaumaturge:thaumometer"
+			}
+			tasks: [
+				{
+					id: "004A994032363044"
+					type: "item"
+					item: {
+						count: 1
+						id: "thaumaturge:thaumometer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "36BAE3A38574A37D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"3EAAAE7A447C2704"
+			]
+		}
+		{
+			id: "62C2DB509C3F07F4"
+			x: 8.75d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "thaumaturge:research_table"
+			}
+			tasks: [
+				{
+					id: "1CF147ADFDA9DB7D"
+					type: "item"
+					item: {
+						count: 1
+						id: "thaumaturge:scribing_tools"
+					}
+				}
+				{
+					id: "59A25DEB535E4162"
+					type: "item"
+					item: {
+						count: 1
+						id: "thaumaturge:table_wood"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "578CE545C268458C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"6C079F30A42B81CF"
+			]
+		}
+		{
+			id: "3896E4DC5A295ADC"
+			x: 5.25d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "thaumaturge:crucible"
+			}
+			tasks: [
+				{
+					id: "7351E106469512EA"
+					type: "item"
+					item: {
+						count: 1
+						id: "thaumaturge:crucible"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "143F5776C235FC3B"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"2B0A0C42958EF2F3"
+			]
+		}
+		{
+			id: "070E6E252BB8982C"
+			x: 7.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "thaumaturge:nitor_yellow"
+			}
+			tasks: [
+				{
+					id: "1B8EB751FB82F853"
+					type: "item"
+					item: {
+						count: 1
+						id: "thaumaturge:nitor_yellow"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "67EF6CF757E23B17"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"3896E4DC5A295ADC"
+			]
+		}
+		{
+			id: "603E4B5BB17403E0"
+			x: 8.75d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "thaumaturge:ingot_thaumium"
+			}
+			tasks: [
+				{
+					id: "70EE50C4E5850533"
+					type: "item"
+					item: {
+						count: 1
+						id: "thaumaturge:ingot_thaumium"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "47F1F21DD42C4F60"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"3896E4DC5A295ADC"
+			]
+		}
+		{
+			id: "090616FCFA89D615"
+			x: 7.0d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "thaumaturge:goggles_revealing"
+			}
+			tasks: [
+				{
+					id: "482E15F994CBA684"
+					type: "item"
+					item: {
+						count: 1
+						id: "thaumaturge:goggles_revealing"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1828E19E64BED84D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+		}
+		{
+			id: "069B8DE78A7C1477"
+			x: 3.5d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "thaumaturge:wand"
+			}
+			tasks: [
+				{
+					id: "6B483D175013E405"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "651515EC73FC52EA"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"2B0A0C42958EF2F3"
+			]
+		}
+		{
+			id: "224B8F46E03A4177"
+			x: 1.75d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "thaumaturge:flux_goo_bucket"
+			}
+			tasks: [
+				{
+					id: "7B745C16CCC8BA7E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "524DF6BE42F30E06"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "7466C87D02A9DCB5"
+			x: 3.5d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "thaumaturge:sanity_soap"
+			}
+			tasks: [
+				{
+					id: "262429C9608AF31C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4682222BBDB5F6E8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "14851F0CD6BAF7D7"
+			linked_quest: "76C9FC12DA3CC8A2"
+			x: 8.75d
+			y: 2.75d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				3CC9278295F28B33: false
+			}
+		}
+		{
+			id: "1F2B9119F624DC4D"
+			linked_quest: "00C0AE2F37DA547C"
+			x: 5.25d
+			y: -0.25d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				76C9FC12DA3CC8A2: false
+				237F40A899A01FC2: false
+			}
+		}
+		{
+			id: "0411B17853BEB02B"
+			linked_quest: "4B32B9D7B50B1228"
+			x: 7.0d
+			y: -0.25d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				1B5FEAF59AF7906A: false
+			}
+		}
+	]
+	images: [
+		{
+			x: 4.375d
+			y: -5.45d
+			width: 14.1562d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_thaum.png"
+			order: 0
+		}
+	]
+}

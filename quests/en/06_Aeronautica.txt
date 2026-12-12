@@ -1,0 +1,83 @@
+## Aeronautica | Aeronautics and Vehicles
+@eng_voo | Takeoff
+S One pull of the lever and what was a building becomes a vehicle.
+- The physics assembler turns blocks into a vehicle with weight and physics.
+- How: glue the structure, hold right click on the assembler and pull the lever. Any assembler can take it apart later.
+- Warning: try something small first, in a test world or with a backup.
+@aer_cola | Honey Glue
+S Sweet in the recipe, steady in flight.
+- Glue made for simulated vehicles. It avoids the unwanted connections of super glue.
+- How: fill an iron sheet with honey in a spout. Click two corners to mark the area; Ctrl plus scroll adjusts it.
+@aer_diagrama | Weight and Balance
+S Before blaming the wind, look at where the weight is.
+- The diagram shows the forces acting on the vehicle.
+- How: click the assembled vehicle with it.
+- Tip: blocks have different weights. If the vehicle tips over, spread the load again.
+@aer_balao | Hot Air
+S The first time the ground drops away, nobody stays unmoved.
+- The balloon is the simplest way to fly.
+- How: enclose a volume with envelope blocks, with no gaps, and put the burner underneath. Power the burner with redstone.
+- Tip: lift depends on volume. A stronger signal means more hot air.
+@aer_vapor | Steam Balloon
+S The same steam that drives engines now holds you in the sky.
+- The steam vent keeps balloons up using a boiler.
+- How: it needs heat, water and boiler space, just like a steam engine.
+@aer_altitude | Altitude
+S The air is thin up there, and the balloon feels it.
+- The higher you go, the weaker the lift. The vehicle settles where lift and weight are equal.
+- How: the sensor emits redstone based on height. With goggles, it shows the air pressure.
+@eng_helice | Wings
+S Sails in a circle, forced wind: now you choose the direction.
+- The propeller bearing turns rotation into thrust.
+- How: build a propeller with at least 2 sails in front of it. More sails work better.
+- Tip: reversing the rotation reverses the thrust.
+@aer_motor | Power on Board
+S There is no river or socket in the sky. A ship carries its own heart.
+- The vehicle needs its own source of rotation.
+- How: the portable engine burns fuel and can be fed by automation. A blaze cake super heats it.
+- Tip: search for Portable Engine in EMI. Check this off once your vehicle spins on its own.
+@aer_velas | Lift
+S A bird does not flap all the time. It glides.
+- Plain sails produce lift while the vehicle moves: that is how you make a plane.
+- How: symmetric sails attach on their own and work well for propellers and windmills.
+@aer_leme | At the Helm
+S Flying is easy. Getting where you want is another story.
+- The steering wheel and throttle lever give precise control.
+- How: the wheel produces limited rotation for rudders. The throttle lever sends a gradual redstone signal: drag it with right click.
+@aer_articulacao | Moving Parts
+S A ship with parts that move looks alive.
+- The swivel bearing makes rudders, flaps and turrets that move even on an assembled vehicle.
+- How: rotation through the shaft passes through the bearing; through the cogwheel, it turns the part.
+@aer_giro | Gyroscope
+S A little disc that insists on staying level.
+- The core part of stable airships.
+- How: sequenced assembly on an iron sheet: cogwheel, shaft and brass nugget, repeated 5 times.
+@aer_helicoptero | Helicopter
+S Rise straight up, hover and land wherever you fit.
+- Keeps the propeller upright, which the ordinary bearing does not.
+- Tip: pointed down, it also steadies structures that are heavy on top. Redstone removes the tilt.
+@aer_navegacao | Flying by Instruments
+S The best pilots trust their instruments when the clouds close in.
+- The navigation table emits redstone toward the destination. The gimbal sensor measures how the vehicle is tilted.
+@aer_porto | Sky Dock
+S Two ships meet mid-air and trade cargo like old friends.
+- A pair of docking connectors joins two vehicles and lets items and fluids through.
+- How: extend both. When they line up, they lock. Retract one to release.
+@aer_levitita | Levitite
+S A stone that refuses to fall.
+- Levitite keeps vehicles suspended. It is an end-game goal.
+- How: crush end stone, prepare the blend in a heated mixer (check EMI) and crystallize the liquid with heat.
+- Warning: it holds altitude but does not make you climb. Crystallization cannot be undone.
+@eng_rodas | Hit the Road
+S Not every engineer dreams of the sky.
+- Prefer the ground? Build a car or a truck.
+- How: place the wheel mounts and click them with tires. Redstone from above brakes; from the sides, it steers.
+@aer_tunel | Tunnel Borer
+S The mountain was in the way. It was.
+- A giant drill that opens tunnels and keeps what it mines.
+- How: put the rockcutting wheels in front of the bearing and a chest on the contraption.
+- Tip: the more blocks it breaks at once, the slower it gets. Empty it when it fills up.
+@mestre_voo | Commander
+S When your fleet passes, its shadow covers the village.
+- Goal of your choice: complete any 4 of the 8 quests connected here.
+- Airship, plane, helicopter or land vehicle: they all count.

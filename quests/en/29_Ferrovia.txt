@@ -1,0 +1,61 @@
+## Ferrovia | Steam 'n' Rails
+@fv_guia | Beyond the Rails
+S Create gave you a train. This gives it a railway.
+- Steam 'n' Rails adds more track types, bogeys, track switches, signals, boilers, smokestacks and conductors on top of Create's trains.
+- The pack uses an unofficial NeoForge port of the mod, and it is still in beta.
+- Tip: finish All Aboard! first. These quests assume you can already run a train.
+@fv_chave | Track Switch
+S A railway that never branches is only a loop.
+- Select a train track, then place the switch nearby. It directs any train that passes over the marker.
+- How: use the switch to cycle it to the right.
+- There is an andesite switch and a brass switch. Craft both.
+@fv_engate | Coupler
+S Trains that part ways without a wrench.
+- Select a train track, then place the coupler nearby. It couples and decouples trains without taking them apart.
+- How: scroll with a wrench to change the gap between the coupling pads.
+@fv_semaforo | Semaphore
+S Trains read signals. People like to see them too.
+- Semaphores sit on poles above Train Signals and show the current state of the signal below the pole.
+- The pole can be made of different materials.
+@fv_fantasma | Phantom Track
+S Rails you can only see when you want to.
+- Phantom tracks work with every kind of bogey.
+- In the world they are visible only while you hold a phantom track in your hand, and invisible otherwise.
+- The monorail track is another new track type.
+@fv_maquinista | Conductors
+S Somebody has to look out of the window.
+- A conductor presses buttons and toggles levers when a player looks at it. It ignores players wearing a cap of a different color.
+- Toolboxes work normally when equipped on a conductor.
+- How: a conductor is built with an andesite casing. Ponder the whistle and the vent block for the details.
+@fv_lente | Remote Lens
+S Ride along without leaving your chair.
+- Use the lens on a conductor that wears goggles to bind it.
+- Afterwards, use the bound lens to see through that conductor's eyes.
+@fv_caldeira | Boiler
+S No fire, no steam.
+- Steam 'n' Rails adds locometal boilers in many colors, made with mechanical crafting. Use a wrench on a boiler face to change its door style, and sneak while placing to raise it half a block.
+- The boiler feeds Create steam engines. You met steam power in Steam Power.
+@fv_fumaca | Smokestack
+S A locomotive without a chimney is just a kettle on wheels.
+- Smokestacks come in several styles, such as coal burner, oil burner, wood burner, diesel, streamlined, caboose and long.
+- How: hold the cycle menu key (Alt by default) to pick a variant.
+@fv_combustivel | Fuel Tank
+S Locomotives get hungry at the worst moment.
+- The mod adds a Fuel Tank and a Portable Fuel Interface for keeping a locomotive supplied.
+- Tip: read each block's tooltip and Ponder scene in EMI. Beta ports change.
+@fv_locomotiva | Iron Horse
+S Everything on one set of rails.
+- A boiler with a smokestack, steam engines, a fuel supply, bogeys on a track and a coupler for the cars behind.
+- Confirm here when your locomotive pulls a train.
+@fv_navegador | Navigator
+S Where is the next train to the Moon base? Ask.
+- The Navigator shows possible train connections with extra information such as stopovers and real-time data.
+- How: craft a Navigator and search for a route from one train station to another.
+@fv_painel | Advanced Display
+S Not quite 4K.
+- Advanced displays work on trains as destination or passenger information displays, and at stations as improved platform displays.
+- How: right click one with a wrench to configure it.
+@fv_relogio | Station Clock
+S Departure at 14:05. Do not be late.
+- The Train Station Clock shows the current time. Right click it to see the time above your hotbar.
+- Right click it on another clock to show the time on all four sides.

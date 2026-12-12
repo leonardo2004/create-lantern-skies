@@ -1,0 +1,33 @@
+{
+	id: "5FFED904E5C3606F"
+	order_index: 3
+	loot_size: 1
+	rewards: [
+		{
+			id: "0964DBFB0B6E9048"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			count: 32
+		}
+		{
+			id: "5C7D60BF2DE53F38"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			count: 8
+		}
+		{
+			id: "09C4AE4F25F5E5D7"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:super_glue"
+			}
+		}
+	]
+}

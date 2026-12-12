@@ -1,0 +1,52 @@
+## Abismo | Create: Deep Seas
+@ab_guia | Beneath the Surface
+S The sea does not care about your plans. It only cares about depth.
+- Create: Deep Seas adds submarines, diving gear, pressure and sailing to Create.
+- On first launch the mod asks how realistic pressure should be: Classic, Hybrid or Realistic. Hybrid is the default. It changes how deep each hull can go.
+- Warning: the mod has flashing lights and strong screen effects. The Industrial Alarm can flash bright red several times a second.
+@ab_mergulho | Copper Diving Suit
+S Copper keeps the sea from crushing your chest.
+- The suit is the Create copper diving helmet and boots plus the Deep Seas chestplate and leggings.
+- How: the chestplate and leggings are crafted from copper ingots and andesite alloy. See EMI.
+@ab_ar | Air Supply
+S A dive is mostly a matter of how long the air lasts.
+- The Electrolyzer turns water into oxygen. It needs power, either from a shaft you spin or from an energy network.
+- The Oxygen Diffuser spreads it through the submarine. It needs a redstone signal and uses oxygen in proportion to the ship's size.
+- Tip: open their Ponder.
+@ab_descompressao | Airlock
+S So you can get out without letting the sea in.
+- Two Decompression Chambers, one inside the ship and one facing the sea, linked by pipes and a Mechanical Pump, flood and empty a small room.
+- Warning: never open the outer door deep underwater while the airlock still holds air. The sea crushes it in.
+@ab_oculos | Pressure Goggles
+S See where the water leans on your ship.
+- Engineer's goggles that also show where the water presses on the hull of every ship nearby.
+- How: craft them from goggles, red stained glass panes and an electron tube.
+@ab_alarme | Industrial Alarm
+S It only sounds when something is wrong.
+- The alarm warns the crew when the hull is pushed past what it can take. The Barometer shows the pressure on the submarine against the maximum its weakest block can stand.
+- Warning: the alarm flashes bright red up to five times per second. If you are sensitive to flashing lights, change the settings first.
+@ab_vidro | Pressurized Glass
+S A window you can trust.
+- Pressurized glass lets a submarine have pressure-resistant windows. There are copper and iron versions.
+- How: surround a copper block or an industrial iron block with glass.
+@ab_lastro | Ballast
+S To go down, get heavier.
+- The Ballast Vent is the submarine's sea valve. At least one of its faces must touch the sea. Pipe it through a pump to the Ballast Tanks.
+- A pump pulling from the vent fills the ballasts and the submarine dives. Reverse the pump and the ballasts empty and it rises.
+@ab_helice | Going Forward
+S Excellent in water, useless outside.
+- Place four submarine propellers in a 2 by 2 square facing the same way and they merge into one big propeller.
+- The Water Thruster uses pressurized water for thrust. Give it water and rotation, and the faster the pressure and speed, the faster you go.
+@ab_computador | Onboard Electronics
+S Let the computer do the diving.
+- Aim at the Onboard Computer's screen and click to set a target depth and a speed. Pump Controllers anywhere on the ship are found automatically.
+- Pipe a Pump Controller between the Ballast Vent and the Ballast Tanks. With rotation on the pumps, the computer fills the ballasts to dive and drains them to rise.
+- With a Sonar on board, the autopilot follows the sea floor and keeps the keel about 4 m above it.
+@ab_vela | Sailing
+S Or you could just use the wind.
+- The sail, wind vane, rudder and anchor are for surface ships. A Floater lets a boat float on the surface.
+- How: the sails are shapeless crafts, and the rest follow EMI.
+@ab_submarino | First Dive
+S Down is a direction, and now you have a way to go there.
+- Assemble your submarine, with the ballast, propulsion, air and pressure windows done right, dive with the Onboard Computer and come back up. Then confirm here.
+- Warning: test at shallow depth first, and keep watching the Barometer.

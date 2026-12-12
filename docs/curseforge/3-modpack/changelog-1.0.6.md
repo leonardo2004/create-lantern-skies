@@ -1,0 +1,54 @@
+# Create Lantern Skies 1.0.6
+
+## Updating an existing instance? Do this first (once)
+Updating from 1.0.5 or older can fail on Windows with "Failed to remove old conflicting files". With the game closed, open the instance folder and:
+1. **Delete the folder** `minecraft/config/createlanterns/recipes` (the game recreates it).
+2. **Copy `minecraft/options.txt` somewhere safe** and put it back after updating, or your keybinds and video settings reset.
+
+Then update. If an update already failed, do the same two steps and run it again. From 1.0.6 on, neither file is part of the pack. New installs need nothing.
+
+## New mods
+- **Ribbits**: frog villages in swamps, with their own traders.
+- **EMI Loot**: EMI now shows what mobs drop, what chests hold and what blocks drop.
+- **Applied Energistics 2** (with GuideME), fully tied to Create:
+  - **Applied Create**: power the ME network with rotation (Kinetic Energy Acceptor), turn stress into ME energy and back (ME Gearbox), store stress in ME cells, and andesite and brass pattern providers.
+  - **Create Package**: AE2 autocrafting runs processing patterns on real Create machines, including sequenced assembly.
+  - **Schematic Energistics**: the Schematicannon takes its blocks from the ME network and asks it to craft what is missing.
+
+## Fixes
+- **Updating on Windows failed.** The pack shipped Create: Lanterns recipe copies that the game turns read-only, which Windows refuses to remove during an update. They are no longer shipped.
+- The pack no longer ships `options.txt`: after this update your keybinds, video and sound settings are never overwritten again. (New installs start with Minecraft's default options.)
+- Mending on Tinkers tools works.
+- Purple and black textures on Tinkers tools with Luck, Experienced and other modifiers are fixed.
+- Experienced works on all armor pieces.
+- Tinkers tools with enchantment modifiers no longer glow; each modifier has its own texture.
+
+## Tinkers (Modern Foundry)
+- Upgrades and defenses take a slot only at level 1, like enchanting with Apotheosis. Tools made before this update get their extra slots back.
+- Defense modifiers are capped at Apothic's levels and each point protects 2.5%, like Apothic's protection.
+- Metals rebalanced by cost: Prometheum is now the best metal of the pack by far (its Tinkers tools beat Oritech's promethium tools), Duratium matches Manyullyn, Adamant sits a little below it, and similar metals differ in handle, bow and armor.
+- Ars Nouveau: Mana Boost and Mana Regen modifiers for Tinkers armor (up to 7).
+- The pack's netherite-tier metals now show in the Fantastic Foundry book, with new pages for the Electric Heater and the pack's metals.
+- Iron's Spells upgrade orbs work as Tinkers modifiers, and the arcane anvil imbues spells into Tinkers tools and armor.
+- Thaumaturge: Vis Attunement (vis discount) on Tinkers armor, Goggles of Revealing on Tinkers helmets, runic shielding on Tinkers armor.
+
+## Smeltery
+- **Electric Heater tiers:** it now needs a heating coil inside (never used up). Heating Coil: 1000 degrees; Blazing Heating Coil (made from the first): 1500 degrees. Existing heaters stop heating until you put a coil in.
+- **Casting follows the heat:** the hotter the metal, the faster it pours from the faucet and the faster it sets in the table or basin.
+- The Tinkers fork now carries the pack's lantern on its logo and book covers.
+
+## Create style
+- AE2, the Tinkers smeltery and foundry, and Oritech's machines now match Create's look (built-in "Lantern Skies: Create Style" pack, always on). The AE2 textures are Create Energistics by Halex (MIT).
+
+## Lanterns
+- **Fixed: a ring bearer could not move in space.** The ring's own space travel put them on an orbit at thousands of blocks a second, where the keys did almost nothing. It is off now (`cosmonautics.spaceFlight`): the ring keeps you breathing and flying freely in space, and ships and rockets do the travelling between worlds.
+- **Crash explosions and craters are off.** Hitting the ground at speed while flying still hurts and is still shielded, but no longer blows up or digs anything.
+- **Calling rebalanced:** blue (Hope), indigo (Compassion) and violet (Love) were much harder to earn than the others, harder even than black, because their deeds were worth little and the common combat and treasure deeds of their opposites drained them. Their bars are lower (blue 85%, indigo 75%, violet 65%) and their deeds are worth more (taming, breeding, naming, giving flowers, tending, freeing, rescuing...). Black and white stay the rarest.
+
+## Quests
+- New chapter **Tinkers' Material Rankings**: the best materials for mining, weapons, durability, handles, armor and bows, and one quest for every material (91) with its stats, traits, where it comes from and what sets it apart.
+- New quests: Spell-Forged, A Blade That Casts, Thaumic Smithing, Source-Woven Plates (Tinkers' Forge) and Frogs in the Swamp (Explorer).
+- New chapter **Applied Energistics**: from the first meteorite to Create machines answering AE2 crafting jobs (19 quests). 847 quests in 41 chapters.
+
+## Server owners
+Replace `mods/lantern-skies-core-2.4.0.jar` with `lantern-skies-core-2.5.0.jar` and `mods/TinkersConstruct-Unofficial-Port-1.21.1-1.6.2.1-NeoForge.jar` with `TinkersConstruct-Unofficial-Port-1.21.1-1.6.3-NeoForge.jar`, add `mods/Ribbits-1.21.1-NeoForge-4.1.6.jar`, `mods/emi_loot-0.7.10-1.21-neoforge.jar`, `mods/appliedenergistics2-19.2.20.jar`, `mods/guideme-21.1.22.jar`, `mods/appliedcreate-1.21.1-1.1.8.jar`, `mods/createpackage-1.0.0.jar` and `mods/schematicenergistics-1.21.1-1.5.6.jar` and replace `config/ftbquests` and `config/createlanterns-server.toml` (or set `crashExplosions`, `craters` and `spaceFlight` to false and copy `deedWorths` and the `callBar` values of blue, indigo and violet).

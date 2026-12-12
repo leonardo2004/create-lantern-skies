@@ -1,0 +1,116 @@
+## Armazenamento | Storage
+@arm_mochila | Backpack
+S Your pockets fill up right when the cave gets interesting.
+- Extra inventory you can also place down like a chest.
+- How: string, leather and a chest.
+@arm_mochila_up | Smart Backpack
+S A plain backpack carries. A good backpack thinks for you.
+- Upgrades make the backpack work on its own: pick up, attract items, feed you or craft.
+- How: craft the upgrade base and turn it into the one you want. Place it inside the backpack.
+@inicio_inventario | A Tidy Home
+S Ten chests, not one label and the certainty that the iron is in there somewhere. Time to fix that.
+- The Tom's Storage terminal shows many chests on a single screen, with search.
+- How: it needs a connector attached to the chests; see the next quest.
+@arm_conector | Chest Network
+S Every chest is an island until someone links them all.
+- The connector gathers every inventory touching it or joined to it by cables.
+- How: place the terminal against the connector.
+@arm_fabricar | Crafting Terminal
+S Grab, walk, craft, put back: cut three of those steps.
+- Craft straight from the network's stock.
+- Tip: EMI fills the grid with its + button.
+@inicio_gavetas | Drawers
+S Once cobblestone arrives by the thousand, chests can no longer cope.
+- Each drawer holds a huge amount of a single item.
+- How: craft drawers and a controller to treat many of them as one inventory.
+@arm_ligar | Linking Drawers
+S A wall of drawers listens better when it speaks with one voice.
+- The linking tool tells the controller which drawers belong to its network.
+- How: click the controller, then the drawers.
+@arm_melhorias | More Capacity
+S The farm grew faster than the warehouse.
+- Upgrades multiply the space. The void upgrade destroys overflow, which is handy on farms.
+- Warning: with the void upgrade, whatever does not fit is gone.
+@arm_compactar | Compacting Drawer
+S Nine nuggets make an ingot, nine ingots make a block. Let the drawer do the math.
+- Converts between nuggets, ingots and blocks on its own.
+@arm_organizar | A Clutter-Free Inventory
+S A few seconds saved on every click add up to hours by the end of a world.
+- Time-saving tricks: hold the button and drag to spread items, and scroll to move them one at a time (Mouse Tweaks).
+- Tip: the trash slot deletes unwanted items, and Polymorph lets you pick between conflicting recipes.
+@arm_guia | What Goes Where?
+S Before stacking chests, think about what each thing needs.
+- Backpack: carries things with you. Sophisticated Storage chests and barrels: hold more and take upgrades.
+- Drawers: huge amounts of a few items, like ores. Tom's Storage: one searchable screen over many inventories.
+- To move items between buildings and automate your stock, see the Logistics chapter.
+- Tip: start simple. Every track in this chapter stands on its own.
+@arm_mochila_pilha | Bigger Stacks
+S The same room, twice the cobblestone.
+- The stack upgrade multiplies how much fits in each backpack slot.
+- How: check EMI; there are higher tiers.
+@arm_mochila_ima | Magnet
+S Things come to you.
+- Pulls nearby items into the backpack.
+- Tip: open the upgrade tab to switch it on or off and to filter it.
+@arm_mochila_despejo | Deposit and Restock
+S You get home, and one click later the backpack is ready again.
+- Sneak and right click a chest: the deposit upgrade empties into it, and the restock upgrade pulls from it into the backpack.
+- Tip: use filters so you do not dump what you want to keep on you.
+@arm_mochila_ferro | Reinforced Backpack
+S Leather is a good start; metal holds more.
+- A better material gives more item slots and upgrade slots.
+- How: look up in EMI the recipe that starts from the backpack you already have.
+@arm_soph_bau | Better Chests and Barrels
+S A chest that grows with you.
+- Sophisticated Storage adds chests, barrels and shulker boxes that take upgrades like the backpack ones.
+- Tip: barrels still open with blocks on top, which is great for storage walls.
+@arm_soph_nivel | Tier Up
+S No emptying, no hauling everything back and forth.
+- Copper, iron, gold, diamond and netherite add space.
+- How: some tier upgrades work on a placed chest without emptying it. Check EMI.
+@arm_soph_up | Chest Filter
+S Every chest knows what it accepts.
+- The filter upgrade controls what pipes and hoppers can put in or take out.
+- How: place the upgrade in its own area of the chest screen.
+@arm_soph_auto | Transferring Chest
+S Items trickle down on their own, like water.
+- Pulls from the block above and pushes to the block below. The advanced version lets you choose the sides.
+@arm_soph_compactar | Auto Compacting
+S Fewer stacks, the same riches.
+- Turns items into their compact forms. The basic one uses 2 by 2 recipes; the advanced one also 3 by 3.
+@arm_soph_controle | Storage Controller
+S One front door for the whole wall.
+- The controller forms a group with the connected storages. Pipes and hoppers can then deposit everything through a single block.
+- How: place the chests against each other and the controller. The storage tool links and locks; sneak and scroll to switch modes.
+@arm_soph_elo | Remote Link
+S Distance is no longer an excuse for a mess.
+- Brings a separate group of chests into the controller.
+- How: use the storage tool to link the storage link to the controller.
+@arm_soph_fita | Moving House
+S Change bases without unpacking.
+- Packing tape seals a storage so you can carry it without spilling what is inside.
+@arm_toms_cabos | Distant Chests
+S The invisible wiring of your warehouse.
+- Cables carry the network further; the cable connector attaches each inventory to it.
+- Warning: the network still needs an inventory connector.
+@arm_toms_config | Priorities and Filters
+S Everything in its proper place, first time.
+- The configurator sets how each inventory takes part: filter, priority, or staying out of the network.
+@arm_toms_semfio | Pocket Terminal
+S Your stock one tap away, even far from the wall.
+- Extends the range at which you can use the terminal. Check the item description for the distance.
+- Tip: there is an advanced version that binds to a terminal when you sneak and click it. Its key is Alt plus B.
+@arm_toms_alerta | Stock Alarm
+S The warehouse warns you before you run out.
+- Emits redstone when stock is above or below the amount you set. Great for switching farms on and off.
+@arm_gaveta_config | Lock and Display
+S An empty drawer that remembers what it held.
+- With this tool you lock a drawer so it keeps its item type even when empty, and choose what its front shows.
+- How: sneak and click the air to change mode; click a drawer to apply it.
+@arm_gaveta_automacao | Active Drawers
+S The drawer stops waiting around.
+- One upgrade pulls items from the chosen side and the other pushes them out, so a drawer can feed machines without a hopper.
+@arm_mestre | Everything in Its Place
+S Finding anything now takes seconds.
+- Goal of your choice: complete any 3 of the 7 quests connected here.
+- Build your system your way; you do not need to use them all.

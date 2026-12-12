@@ -1,0 +1,66 @@
+## Ferro | Iron's Spells
+@irn_essencia | Arcane Essence
+S In the ruins, a glowing dust gathers where someone once cast.
+- The raw material of Iron's Spells. Exploring is the best way to get it.
+- How: search structure chests: dungeons, libraries, ancient cities, the Nether and the End.
+@irn_livro | Your Spellbook
+S A copper cover and blank pages, waiting for the first spell.
+- The spellbook goes in its own accessory slot (Curios) and holds spells for casting.
+- How: copper, paper and string.
+@arc_ferro | Inscription Table
+S A scroll wears out. What goes into the book stays.
+- Here you move spells from scrolls into your book.
+- Tip: find scrolls in chests. You can also cast them directly.
+@irn_cajado | Staff
+S Old, crooked and stronger than it looks.
+- A staff lets you cast and improves your magic.
+- How: arcane essence, a wooden shovel and iron.
+@irn_tinta | Inks
+S The strength of a written spell starts in the inkwell.
+- Inks set the rarity of the scrolls you make.
+@irn_caldeirao | Alchemist Cauldron
+S It bubbles, changes color and smells odd: it is working.
+- Brews better inks.
+- How: refine ink with copper, then iron, gold and amethyst to raise its rarity. EMI shows every step.
+- Tip: the cauldron asks for cinder essence. It comes from the mod's dangerous structures and from a fire boss.
+@irn_forja | Scroll Forge
+S No more depending on whatever the chest feels like giving.
+- Make any scroll you like, without relying on luck.
+- How: ink, paper and a focus item of the school of magic.
+@irn_tecido | Magic Cloth
+S Threads that seem to move when nobody is looking.
+- The base of better books and robes.
+- How: 8 arcane essence around a block of wool.
+@arc_bigorna | Arcane Anvil
+S Hammer and runes work together here.
+- Upgrades scrolls and infuses equipment.
+- How: amethyst blocks, diamonds, polished deepslate and an anvil.
+@irn_ouro | Apprentice Spellbook
+S More pages, more options in the middle of a fight.
+- More room for spells.
+- How: gold, arcane essence and hoglin hide (Nether).
+@arc_grimorio | Grand Grimoire
+S A book that commands respect before it is even opened.
+- It counts toward the Arcanist trophy.
+- How: diamonds, hoglin hide, magic cloth and an enchanted book.
+@irn_bussola | Wayward Compass
+S The needle does not point north. It points at something that would rather not be found.
+- Points to a dangerous place full of secrets.
+- How: arcane essence, iron and a soul lantern.
+@irn_catacumbas | The Catacombs
+S Down below, a king who refused to die still keeps his court.
+- Follow the compass. There is a boss inside, the Dead King.
+- Warning: bring good armor and food.
+@irn_orbe | Upgrade Orb
+S A sphere of concentrated power, ready to change a piece of gear.
+- Strengthens equipment at the arcane anvil. Each school has its own orbs.
+@irn_anel_mana | Mana Ring
+S Discreet on the finger, decisive at the end of a fight.
+- More mana to cast more spells.
+@irn_vestes | School Robes
+S Fire, ice, holy: the cloth tells whose side you are on.
+- Magic robes raise mana and power. Start with the wandering magician set and then pick a school.
+@mestre_ferro | Spell Collector
+S Whoever gathers spells from many sources is never left without an answer.
+- Goal of your choice: complete any 3 of the 7 quests connected here.
+- Explore or craft: both roads lead to power.

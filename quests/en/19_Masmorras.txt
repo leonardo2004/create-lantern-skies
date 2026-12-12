@@ -1,0 +1,90 @@
+## Masmorras | Dungeons and Ruins
+@mas_guia | Before You Go In
+S Every ruin was once somebody's home. Some still are.
+- There are many new structures, several with enemies and chests. They only generate in unexplored terrain.
+- How to find them: the Explorer's Compass searches for a structure by name and shows the distance.
+- Warning: bring food, a shield, blocks and a waystone or your home coordinates. Check this off when you are ready.
+@mas_acampamento | Illager Campsite
+S Burning campfires and hostile voices.
+- An illager camp: a good first target.
+- Danger: low to moderate.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_torres | Bandit Towers
+S Rope bridges and watching eyes.
+- Linked towers held by bandits.
+- Danger: moderate. Wear good armor.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_fundicao | The Foundry
+S The furnaces went cold long ago, or almost.
+- An old metal workshop.
+- Danger: moderate. Wear good armor.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_mosteiro | Monastery
+S Corridors that are far too quiet.
+- A monastery to explore room by room.
+- Danger: moderate. Wear good armor.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_coliseu | Coliseum
+S The stands are empty. The arena is not.
+- A huge arena. Expect a fight.
+- Danger: high. Go well equipped or in a group.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_kayra | Keep Kayra
+S Walls that have already held off armies.
+- A great fortress for the well prepared.
+- Danger: high. Go well equipped or in a group.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_palacio | Shiraz Palace
+S Ancient luxury and new dangers.
+- A palace full of rooms.
+- Danger: high. Go well equipped or in a group.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_dirigivel | Blimp
+S Something floats among the clouds.
+- A small blimp in the sky. Think about how to get up there.
+- Danger: moderate. Wear good armor.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_farol | Lighthouse
+S A light in the distance, calling.
+- A lighthouse in the landscape, a great landmark.
+- Danger: low to moderate.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_navio | Undead Pirate Ship
+S The torn sails still move.
+- A pirate ship with a crew that never rests.
+- Danger: high. Go well equipped or in a group.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_peste | Plague Asylum
+S Nobody left here to tell the tale.
+- A grim and dangerous place.
+- Danger: high. Go well equipped or in a group.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_templo | Infested Temple
+S Something crawls on the walls.
+- A temple overrun by pests.
+- Danger: high. Go well equipped or in a group.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_t_deserto | Remade Desert Temple
+S Under the sand there is far more than meets the eye.
+- Much bigger than the original, with traps.
+- Danger: moderate. Wear good armor.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_t_selva | Remade Jungle Temple
+S Watch your step.
+- Corridors and traps beneath the jungle.
+- Danger: moderate. Wear good armor.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_bruxas | Witch Hut
+S A cauldron boils in the middle of the swamp.
+- Swamp huts have been given new life.
+- Danger: low to moderate.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mas_ancestral | Nether Citadel
+S In the heat of the Nether, someone raised walls.
+- A citadel in the Nether, tied to the Wildfire (see Creatures).
+- Danger: high. Go well equipped or in a group.
+- How: search for it with the Explorer's Compass. The quest completes when you enter the place.
+@mestre_masmorras | Ruin Delver
+S Your map is full of marks.
+- Goal of your choice: complete any 5 of the 16 quests connected here.
+- Pick whatever places you like.

@@ -1,0 +1,490 @@
+{
+	id: "3BBC20C3EEBAD626"
+	group: "7B6CFABB884CB868"
+	order_index: 31
+	filename: "ferrovia"
+	icon: {
+		count: 1
+		id: "railways:track_switch_brass"
+	}
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "2760AE21EAF050BB"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "railways:smokestack_coalburner"
+			}
+			tasks: [
+				{
+					id: "66E701C3DC4DCEE3"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "37EC22B62B22BE2A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"599B834A7C85B76E"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "3278E3C4179E8DEA"
+			x: 3.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "railways:track_switch_brass"
+			}
+			tasks: [
+				{
+					id: "450B97D9CF3DC467"
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:track_switch_andesite"
+					}
+				}
+				{
+					id: "6665E353B932E937"
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:track_switch_brass"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3493E40575E6BA9B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"2760AE21EAF050BB"
+			]
+		}
+		{
+			id: "602223B713390A39"
+			x: 7.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "railways:track_coupler"
+			}
+			tasks: [
+				{
+					id: "6ED615CA3570EC9D"
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:track_coupler"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6D80DEC216AC73FD"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"3278E3C4179E8DEA"
+			]
+		}
+		{
+			id: "7C854056B4C4EFF2"
+			x: 10.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "railways:semaphore"
+			}
+			tasks: [
+				{
+					id: "4C8FE7E8484026D1"
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:semaphore"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "71390EA5E7153274"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"3278E3C4179E8DEA"
+			]
+		}
+		{
+			id: "7EC65FEB9DD057C8"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "railways:track_phantom"
+			}
+			tasks: [
+				{
+					id: "19142BE14FB09F6D"
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:track_phantom"
+					}
+				}
+				{
+					id: "5180B63BD7FF76D9"
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:track_monorail"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "199179C0635CF0A3"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"2760AE21EAF050BB"
+			]
+			optional: true
+		}
+		{
+			id: "6717E8A583933F48"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "railways:conductor_whistle"
+			}
+			tasks: [
+				{
+					id: "57E5DB8290B9D479"
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:conductor_whistle"
+					}
+				}
+				{
+					id: "26C57E9E2AC94BDC"
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:conductor_vent"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1AE4570F592E2E6C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"2760AE21EAF050BB"
+			]
+		}
+		{
+			id: "36BFC804D538ECCF"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "railways:remote_lens"
+			}
+			tasks: [
+				{
+					id: "14B2B26F2F607144"
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:remote_lens"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "28083F854458159B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"6717E8A583933F48"
+			]
+			optional: true
+		}
+		{
+			id: "7FDC24295A1DC2A2"
+			x: 3.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "railways:black_locometal_boiler"
+			}
+			tasks: [
+				{
+					id: "5C891CC02BBB161F"
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:black_locometal_boiler"
+					}
+				}
+				{
+					id: "047E76E0A35BC896"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:steam_engine"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2C6DD018B1B534F7"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"2760AE21EAF050BB"
+				"41F8A0992EC420AE"
+			]
+		}
+		{
+			id: "0D81E903B2E14247"
+			x: 7.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "railways:smokestack_coalburner"
+			}
+			tasks: [
+				{
+					id: "3C30084B16A09DDF"
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:smokestack_coalburner"
+					}
+				}
+				{
+					id: "56D654AF5CB05D70"
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:smokestack_oilburner"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7983747FB4323011"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"7FDC24295A1DC2A2"
+			]
+		}
+		{
+			id: "3DF3444B4921D183"
+			x: 10.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "railways:fuel_tank"
+			}
+			tasks: [
+				{
+					id: "575F0F71E7CF2A2B"
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:fuel_tank"
+					}
+				}
+				{
+					id: "24486F6703F93BE8"
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:portable_fuel_interface"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "506DF89EF39FCB41"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"7FDC24295A1DC2A2"
+			]
+		}
+		{
+			id: "0E5A9F904038B4E0"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "railways:smokestack_coalburner"
+			}
+			tasks: [
+				{
+					id: "21CC19BF19E9A1DB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3E3A2D38D67181E6"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+			dependencies: [
+				"0D81E903B2E14247"
+				"3DF3444B4921D183"
+				"602223B713390A39"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "03A4A5FB397CD348"
+			x: 3.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "createrailwaysnavigator:navigator"
+			}
+			tasks: [
+				{
+					id: "41DB80920DD45739"
+					type: "item"
+					item: {
+						count: 1
+						id: "createrailwaysnavigator:navigator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "357B669065577EE4"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"2760AE21EAF050BB"
+			]
+		}
+		{
+			id: "2EBEC0B25D38D4E9"
+			x: 7.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "createrailwaysnavigator:advanced_display"
+			}
+			tasks: [
+				{
+					id: "5D73FD78B19C0D3B"
+					type: "item"
+					item: {
+						count: 1
+						id: "createrailwaysnavigator:advanced_display"
+					}
+				}
+				{
+					id: "7CF7375A5A8621F9"
+					type: "item"
+					item: {
+						count: 1
+						id: "createrailwaysnavigator:advanced_display_small"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2D3D3125A063C062"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"03A4A5FB397CD348"
+			]
+		}
+		{
+			id: "10A24350430437C7"
+			x: 10.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "createrailwaysnavigator:train_station_clock"
+			}
+			tasks: [
+				{
+					id: "461AF9C33297AA81"
+					type: "item"
+					item: {
+						count: 1
+						id: "createrailwaysnavigator:train_station_clock"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5AF696A728222A7E"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"2EBEC0B25D38D4E9"
+			]
+			optional: true
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 7.0d
+			y: -3.95d
+			width: 10.7812d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_ferrovia.png"
+			order: 0
+		}
+	]
+}

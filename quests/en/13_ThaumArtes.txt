@@ -1,0 +1,77 @@
+## ThaumArtes | Thaumaturge: Arts
+@th_fundidor | Essentia Smeltery
+S Everything can be reduced to what it is made of.
+- Melts items and separates their essentia.
+- How: it needs brass plates, the crucible and a furnace. The alembic collects the essentia.
+- Tip: you need research from the Thaumonomicon (Secrets chapter).
+@th_jarras | Warded Jars
+S Glass shelves full of bottled elements.
+- Store essentia safely.
+- How: glass panes and wooden slabs on the arcane workbench.
+- Warning: exposed essentia turns into flux.
+@th_tubos | Essentia Tubes
+S A plumbing system that runs with pure magic.
+- Carry essentia between machines and jars.
+@th_catalise | Thaumatorium
+S The alchemist's bench that works by itself.
+- Automated alchemy from a multiblock.
+- How: the journal shows how to build it; salis mundus activates it.
+- Check this off once it works.
+@th_bau | Hungry Chest
+S It does not bite. Almost never.
+- Swallows items that fall onto it.
+@th_broca | Arcane Bore
+S A fixed stare that goes through rock.
+- Mines on its own using magical energy.
+@th_espelho | Magic Mirror
+S Put your hand through the glass and it comes out across the world.
+- Linked mirrors carry items at a distance.
+@th_ferramenta | Thaumium Gear
+S Magic steel for serious work.
+- Sturdy tools that enchant well.
+@th_matriz | Runic Matrix
+S Floating cubes spin, and the whole altar holds its breath.
+- The heart of the infusion altar.
+- How: build the altar as the journal shows and activate it with salis mundus.
+- Warning: unstable infusions cause accidents. Stabilizers and symmetry help.
+@th_botas | Boots of the Traveller
+S Every step counts as two.
+- Make walking quick and light.
+@th_elemental | Elemental Tool
+S Air, water, earth or fire at the tip of your tool.
+- Tools with the power of an element.
+@th_arreio | Thaumostatic Harness
+S Who needs wings when you have alchemy?
+- Flight powered by essentia.
+@th_focos | Focal Manipulator
+S A cut crystal holds the exact shape of a spell.
+- Writes spells onto foci for your wand.
+- Tip: start with the wand (Secrets chapter).
+@th_recarga | Recharge Pedestal
+S Let it rest and come back when it is full.
+- Recharges items that hold vis.
+@th_bateria | Vis Battery
+S Vis saved for the lean days.
+- Stores vis for later.
+@th_golem | Golemancer's Bell
+S One ring of the bell and a clay helper looks at you.
+- Golems work for you.
+- How: research golemancy; the golem press is a multiblock activated with salis mundus.
+@th_selos | Work Seals
+S Small marks, big orders.
+- Seals tell a golem what to do: harvest, store, guard and more.
+@th_limpeza | Flux Cleanup
+S Every good mage cleans up their own mess.
+- Removes magical dirt before it becomes a problem.
+@th_vazio | Void Metal
+S Cold to the touch and far too quiet.
+- A metal of a dark nature.
+- Warning: the road to it usually brings warp.
+@th_alem | The Outer Lands
+S Beyond the portal, corridors built by someone who is no longer here. Or so one hopes.
+- An ancient dimension with maze-like halls and guardians.
+- Tip: the journal leads you to the portal. Go well prepared.
+@mestre_thaum | Thaumaturge
+S The journal is full of notes in your handwriting.
+- Goal of your choice: complete any 4 of the 10 quests connected here.
+- Alchemy, artifice, infusion, auromancy or golems: pick your arts.

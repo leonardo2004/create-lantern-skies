@@ -1,0 +1,78 @@
+## Latao | Create: Brass and Trains
+@lat_chama | Catching a Flame
+S Taming a blaze is dangerous. Putting it to work is genius.
+- The blaze burner heats the mixer and boilers.
+- How: craft the empty burner with iron sheets and netherrack. Click a blaze or a blaze spawner with it.
+- Tip: feed it coal or wood. A blaze cake gives super heating.
+@eng_latao | The Brass Age
+S Warm copper, bright zinc, and the metal that changes everything is born.
+- Brass opens the door to advanced machines.
+- How: copper plus zinc in a basin under a mixer, with a lit burner below.
+- Tip: zinc is an ore added by Create.
+@lat_carcaca | Brass Casing
+S Golden and precise: smart machines wear brass.
+- The base of the smart machines.
+- How: click a stripped log while holding a brass ingot.
+@lat_quartzo | Rose Quartz
+S A crystal that carries signals: the dawn of Create electronics.
+- Electron tubes are the circuits of Create.
+- How: quartz plus 8 redstone, then polish it with sandpaper or a deployer. Combine the polished quartz with an iron sheet.
+@eng_precisao | Master Engineer
+S Five loops of sheer patience produce the part that separates the curious from the engineers.
+- Your first great sequenced assembly. It counts toward the Engineer trophy.
+- How: a golden sheet goes 5 times through three deployers: cogwheel, large cogwheel and iron nugget.
+- Warning: sometimes the part turns into scrap. Build a belt line.
+@lat_braco | Mechanical Arm
+S It picks up here, drops over there and never asks for a day off.
+- The arm moves items between several points, in the order you choose.
+- How: before placing the arm, click the inputs and outputs with it to mark them.
+@lat_velocidade | Exact Speed
+S Not too fast, not too slow: exactly what you asked for.
+- Sets rotation to any value you like, without stacks of gears.
+- How: place a large cogwheel on top of the controller.
+@lat_fabricador | Automatic Crafting
+S Some recipes are too big for an ordinary crafting table.
+- Several mechanical crafters form a giant crafting table for special recipes.
+- How: lay out the grid in the shape of the recipe and use the wrench to aim the item path toward the output.
+@lat_rodas | Crushing Wheels
+S Everything that goes in comes out in smaller, more valuable pieces.
+- The richest way to process ores in Create.
+- How: craft them in the mechanical crafters. Leave a gap between the two and spin them in opposite directions, inward.
+- Tip: wash the crushed ore with a fan.
+@lat_cobre | The Copper Age
+S Wherever there is liquid, there is a copper pipe.
+- Pipes, pumps and tanks move liquids.
+- How: pipes use copper. The pump needs rotation and its arrow shows the direction.
+@lat_bica | Filling and Draining
+S A well-aimed squirt fills whatever passes on the belt.
+- The spout fills items with liquid. The item drain empties them.
+- How: the spout goes two blocks above the depot or belt.
+@lat_vapor | Steam Power
+S The boiler roars and the whole base catches its breath.
+- A boiler makes far more power than water wheels.
+- How: engines on the sides of a tank, blaze burners underneath and water pumped in.
+- Tip: the boiler level depends on heat, water and size. Use goggles to see what is missing.
+@lat_obsidiana | Sturdy Sheet
+S Strong enough to carry the weight of a train.
+- Needed for railway parts.
+- How: crush obsidian. In the sequenced assembly, fill the dust with lava and press it twice.
+@lat_trilhos | On the Rails
+S Every sleeper you lay brings two places closer.
+- Trains carry you and your cargo across great distances.
+- How: tracks use sleepers and nuggets in a sequenced assembly. Apply a sturdy sheet to a brass casing.
+@lat_trem | All Aboard!
+S The first whistle of your train is a sound you keep.
+- The station assembles the train on the tracks.
+- How: place a station linked to the track, enter assembly mode, add bogeys, blocks, a seat and the controls. Glue and assemble.
+- Tip: with a conductor and a schedule, the train drives itself.
+@lat_pacotes | Package Logistics
+S A mail room inside the factory.
+- The packager bundles items from a stock into addressed packages.
+- How: place it against a chest or vault. The stock link connects the inventory to the logistics network.
+@lat_pedidos | Automatic Orders
+S Order at the counter and watch the delivery arrive.
+- The stock ticker lets you place orders. Frogports grab and drop packages along chain conveyors.
+@mestre_latao | A Real Factory
+S The workshop has become an industry.
+- Goal of your choice: complete any 4 of the 7 quests connected here.
+- Steam, trains or logistics: pick your specialty.

@@ -1,0 +1,313 @@
+{
+	id: "5BF7213EB96D4646"
+	group: "32DE4A75B9F69180"
+	order_index: 37
+	filename: "estrogen"
+	icon: {
+		count: 1
+		id: "createestrogen:centrifuge"
+	}
+	default_quest_shape: "pentagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "14B75AAF3394DB5E"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "estrogen:estrogen_pill"
+			}
+			tasks: [
+				{
+					id: "6B800337C470E37F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5EE3707F2607FA9E"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"5584EEF4AE5B213C"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "1843499681912280"
+			x: 3.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "estrogen:cookie_jar"
+			}
+			tasks: [
+				{
+					id: "65AAAC4011AB3181"
+					type: "item"
+					item: {
+						count: 1
+						id: "estrogen:cookie_jar"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "34F5E3381C990AFE"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"14B75AAF3394DB5E"
+			]
+		}
+		{
+			id: "58BA4E336EF34AFC"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createestrogen:centrifuge"
+			}
+			tasks: [
+				{
+					id: "398334D510F66023"
+					type: "item"
+					item: {
+						count: 1
+						id: "createestrogen:centrifuge"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "67F0F94D6F321D63"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"14B75AAF3394DB5E"
+			]
+		}
+		{
+			id: "50D17733F9A45CCB"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "estrogen:estrogen_pill"
+			}
+			tasks: [
+				{
+					id: "7EF5B113B330EE94"
+					type: "item"
+					item: {
+						count: 1
+						id: "estrogen:estrogen_pill"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6460F572ED4FB790"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"58BA4E336EF34AFC"
+			]
+		}
+		{
+			id: "445531F926DB9181"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "estrogen:estrogen_patch"
+			}
+			tasks: [
+				{
+					id: "007A46DD2AA53D7D"
+					type: "item"
+					item: {
+						count: 1
+						id: "estrogen:estrogen_patch"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "65F2653695C75795"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"50D17733F9A45CCB"
+			]
+			optional: true
+		}
+		{
+			id: "070C30DC42E78386"
+			x: 3.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "estrogen:moth_fuzz"
+			}
+			tasks: [
+				{
+					id: "68C9B94AF63448AA"
+					type: "item"
+					item: {
+						count: 1
+						id: "estrogen:moth_fuzz"
+					}
+				}
+				{
+					id: "7AAF32625C79AF65"
+					type: "item"
+					item: {
+						count: 1
+						id: "estrogen:moth_wool"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3BE5209B50915425"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"14B75AAF3394DB5E"
+			]
+		}
+		{
+			id: "11834C4D73EF29F3"
+			x: 7.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "estrogen:moth_bed"
+			}
+			tasks: [
+				{
+					id: "1D766A92295B4311"
+					type: "item"
+					item: {
+						count: 1
+						id: "estrogen:moth_bed"
+					}
+				}
+				{
+					id: "26992E678C101516"
+					type: "item"
+					item: {
+						count: 1
+						id: "estrogen:moth_wool_carpet"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "20E1F87B2423AD73"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"070C30DC42E78386"
+			]
+			optional: true
+		}
+		{
+			id: "2F28B95D7EE62675"
+			x: 10.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "estrogen:thigh_highs"
+			}
+			tasks: [
+				{
+					id: "41D17261B1A4B500"
+					type: "item"
+					item: {
+						count: 1
+						id: "estrogen:thigh_highs"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2FB7F99B91096378"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"070C30DC42E78386"
+			]
+			optional: true
+		}
+		{
+			id: "1FACF9AB53135B8B"
+			x: 7.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "estrogen:dreamcatcher"
+			}
+			tasks: [
+				{
+					id: "488A2423907A1C33"
+					type: "item"
+					item: {
+						count: 1
+						id: "estrogen:dreamcatcher"
+					}
+				}
+				{
+					id: "35B60B9DC3EBA5BB"
+					type: "item"
+					item: {
+						count: 1
+						id: "estrogen:dream_bottle"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "568924FC8E8A7488"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"1843499681912280"
+			]
+			optional: true
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 5.05d
+			y: -3.95d
+			width: 11.9062d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_estrogen.png"
+			order: 0
+		}
+	]
+}

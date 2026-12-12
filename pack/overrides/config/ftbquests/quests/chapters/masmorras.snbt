@@ -1,0 +1,481 @@
+{
+	id: "0CDD94E298AF8913"
+	group: "32DE4A75B9F69180"
+	order_index: 22
+	filename: "masmorras"
+	icon: {
+		count: 1
+		id: "minecraft:spawner"
+	}
+	default_quest_shape: "pentagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "0B2D2FB24042BC6D"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:shield"
+			}
+			tasks: [
+				{
+					id: "3A96C375AE0C7A14"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3161A0969F371E0E"
+					type: "item"
+					item: {
+						count: 1
+						id: "explorerscompass:explorerscompass"
+					}
+				}
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "35C30171DC7A24A1"
+			x: -7.0d
+			y: -2.7d
+			icon: {
+				count: 1
+				id: "minecraft:crossbow"
+			}
+			tasks: [
+				{
+					id: "3BE89485EAF886B3"
+					type: "structure"
+					structure: "dungeons_arise:illager_campsite"
+				}
+			]
+			rewards: [
+				{
+					id: "755B2551DDE78BC3"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			optional: true
+		}
+		{
+			id: "3BED02C7EC80301A"
+			x: -4.2d
+			y: -2.7d
+			icon: {
+				count: 1
+				id: "minecraft:iron_sword"
+			}
+			tasks: [
+				{
+					id: "7C67D7BC0149A851"
+					type: "structure"
+					structure: "dungeons_arise:bandit_towers"
+				}
+			]
+			rewards: [
+				{
+					id: "67FDC6FF63D97C43"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			optional: true
+		}
+		{
+			id: "716F4D8E79E52D30"
+			x: -1.4d
+			y: -2.7d
+			icon: {
+				count: 1
+				id: "minecraft:blast_furnace"
+			}
+			tasks: [
+				{
+					id: "6BD227D65DD23961"
+					type: "structure"
+					structure: "dungeons_arise:foundry"
+				}
+			]
+			rewards: [
+				{
+					id: "0DF2175BDF73FE03"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			optional: true
+		}
+		{
+			id: "32E0BDCF3EF80F63"
+			x: 1.4d
+			y: -2.7d
+			icon: {
+				count: 1
+				id: "minecraft:bell"
+			}
+			tasks: [
+				{
+					id: "6A286C76F92A54E9"
+					type: "structure"
+					structure: "dungeons_arise:monastery"
+				}
+			]
+			rewards: [
+				{
+					id: "40996A10696845B6"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			optional: true
+		}
+		{
+			id: "1D344CFB9ECC3D79"
+			x: 4.2d
+			y: -2.7d
+			icon: {
+				count: 1
+				id: "minecraft:golden_helmet"
+			}
+			tasks: [
+				{
+					id: "5700974B496C99EB"
+					type: "structure"
+					structure: "dungeons_arise:coliseum"
+				}
+			]
+			rewards: [
+				{
+					id: "23EC25B759076DF9"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			optional: true
+		}
+		{
+			id: "2C447758F84815AB"
+			x: 7.0d
+			y: -2.7d
+			icon: {
+				count: 1
+				id: "minecraft:iron_door"
+			}
+			tasks: [
+				{
+					id: "6B5B505194045FD9"
+					type: "structure"
+					structure: "dungeons_arise:keep_kayra"
+				}
+			]
+			rewards: [
+				{
+					id: "7F986D2686E6E55F"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			optional: true
+		}
+		{
+			id: "0F69860A14E96AC5"
+			x: -7.0d
+			y: 2.7d
+			icon: {
+				count: 1
+				id: "minecraft:gold_block"
+			}
+			tasks: [
+				{
+					id: "62B01AB43DCBE8D3"
+					type: "structure"
+					structure: "dungeons_arise:shiraz_palace"
+				}
+			]
+			rewards: [
+				{
+					id: "13355D71853C0483"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			optional: true
+		}
+		{
+			id: "4BC84E908A7C8E9F"
+			x: -4.2d
+			y: 2.7d
+			icon: {
+				count: 1
+				id: "minecraft:white_wool"
+			}
+			tasks: [
+				{
+					id: "438B6234C3ED4970"
+					type: "structure"
+					structure: "dungeons_arise:small_blimp"
+				}
+			]
+			rewards: [
+				{
+					id: "19CA434ACC29DFEA"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			optional: true
+		}
+		{
+			id: "085E69AC852F349F"
+			x: -1.4d
+			y: 2.7d
+			icon: {
+				count: 1
+				id: "minecraft:lantern"
+			}
+			tasks: [
+				{
+					id: "5C83F86D4AC47136"
+					type: "structure"
+					structure: "dungeons_arise:lighthouse"
+				}
+			]
+			rewards: [
+				{
+					id: "6AE936816A4E0B44"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			optional: true
+		}
+		{
+			id: "18F8B3AE18F12B34"
+			x: 1.4d
+			y: 2.7d
+			icon: {
+				count: 1
+				id: "minecraft:skeleton_skull"
+			}
+			tasks: [
+				{
+					id: "796CD97BAE0B09EB"
+					type: "structure"
+					structure: "dungeons_arise:undead_pirate_ship"
+				}
+			]
+			rewards: [
+				{
+					id: "751D740517042064"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			optional: true
+		}
+		{
+			id: "12A5E076E58A1999"
+			x: 4.2d
+			y: 2.7d
+			icon: {
+				count: 1
+				id: "minecraft:fermented_spider_eye"
+			}
+			tasks: [
+				{
+					id: "370B70B5274AF28F"
+					type: "structure"
+					structure: "dungeons_arise:plague_asylum"
+				}
+			]
+			rewards: [
+				{
+					id: "56F481CC62BAFC70"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			optional: true
+		}
+		{
+			id: "175A020E94283A8A"
+			x: 7.0d
+			y: 2.7d
+			icon: {
+				count: 1
+				id: "minecraft:cobweb"
+			}
+			tasks: [
+				{
+					id: "67D02D06753FB810"
+					type: "structure"
+					structure: "dungeons_arise:infested_temple"
+				}
+			]
+			rewards: [
+				{
+					id: "447914D28C922792"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			optional: true
+		}
+		{
+			id: "554801F177A18F1A"
+			x: -4.2d
+			y: 5.4d
+			icon: {
+				count: 1
+				id: "minecraft:sandstone"
+			}
+			tasks: [
+				{
+					id: "0F6D5055FA152E86"
+					type: "structure"
+					structure: "betterdeserttemples:desert_temple"
+				}
+			]
+			rewards: [
+				{
+					id: "76639E806231DF36"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			optional: true
+		}
+		{
+			id: "6B30EF7B9A6D4C1C"
+			x: -1.4d
+			y: 5.4d
+			icon: {
+				count: 1
+				id: "minecraft:mossy_cobblestone"
+			}
+			tasks: [
+				{
+					id: "1EA53C3014CA1B23"
+					type: "structure"
+					structure: "betterjungletemples:jungle_temple"
+				}
+			]
+			rewards: [
+				{
+					id: "3561B0D11091058A"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			optional: true
+		}
+		{
+			id: "05F4188B05987985"
+			x: 1.4d
+			y: 5.4d
+			icon: {
+				count: 1
+				id: "minecraft:cauldron"
+			}
+			tasks: [
+				{
+					id: "4EA522B387652703"
+					type: "structure"
+					structure: "betterwitchhuts:witch_hut"
+				}
+			]
+			rewards: [
+				{
+					id: "1381BAFE9CC1A8EC"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			optional: true
+		}
+		{
+			id: "7191971C084CCEA5"
+			x: 4.2d
+			y: 5.4d
+			icon: {
+				count: 1
+				id: "minecraft:blackstone"
+			}
+			tasks: [
+				{
+					id: "28F23CCB2EDA365F"
+					type: "structure"
+					structure: "friendsandfoes:citadel"
+				}
+			]
+			rewards: [
+				{
+					id: "4C8B559668BE797B"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			optional: true
+		}
+		{
+			id: "4B5D61CC393798DE"
+			x: 11.375d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:filled_map"
+			}
+			tasks: [
+				{
+					id: "0C8D2D5105E78BA4"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7A48B96C8E5CA1F9"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+			dependencies: [
+				"35C30171DC7A24A1"
+				"3BED02C7EC80301A"
+				"716F4D8E79E52D30"
+				"32E0BDCF3EF80F63"
+				"1D344CFB9ECC3D79"
+				"2C447758F84815AB"
+				"0F69860A14E96AC5"
+				"4BC84E908A7C8E9F"
+				"085E69AC852F349F"
+				"18F8B3AE18F12B34"
+				"12A5E076E58A1999"
+				"175A020E94283A8A"
+				"554801F177A18F1A"
+				"6B30EF7B9A6D4C1C"
+				"05F4188B05987985"
+				"7191971C084CCEA5"
+			]
+			min_required_dependencies: 5
+			size: 1.8d
+			shape: "gear"
+			optional: true
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 2.3875d
+			y: -4.4d
+			width: 13.2188d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_masmorras.png"
+			order: 0
+		}
+	]
+}

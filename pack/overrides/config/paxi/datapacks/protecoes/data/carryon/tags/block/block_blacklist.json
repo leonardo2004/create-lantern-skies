@@ -1,0 +1,229 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "simulated:physics_assembler",
+   "required": false
+  },
+  {
+   "id": "simulated:swivel_bearing",
+   "required": false
+  },
+  {
+   "id": "simulated:rope_winch",
+   "required": false
+  },
+  {
+   "id": "simulated:rope_connector",
+   "required": false
+  },
+  {
+   "id": "#simulated:handles",
+   "required": false
+  },
+  {
+   "id": "simulated:directional_gearshift",
+   "required": false
+  },
+  {
+   "id": "simulated:torsion_spring",
+   "required": false
+  },
+  {
+   "id": "simulated:auger_shaft",
+   "required": false
+  },
+  {
+   "id": "simulated:auger_cog",
+   "required": false
+  },
+  {
+   "id": "simulated:white_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:orange_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:magenta_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:light_blue_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:yellow_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:lime_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:pink_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:gray_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:light_gray_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:cyan_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:purple_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:blue_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:brown_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:green_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:red_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:black_portable_engine",
+   "required": false
+  },
+  {
+   "id": "simulated:laser_pointer",
+   "required": false
+  },
+  {
+   "id": "simulated:laser_sensor",
+   "required": false
+  },
+  {
+   "id": "simulated:velocity_sensor",
+   "required": false
+  },
+  {
+   "id": "simulated:altitude_sensor",
+   "required": false
+  },
+  {
+   "id": "simulated:gimbal_sensor",
+   "required": false
+  },
+  {
+   "id": "simulated:navigation_table",
+   "required": false
+  },
+  {
+   "id": "simulated:optical_sensor",
+   "required": false
+  },
+  {
+   "id": "simulated:docking_connector",
+   "required": false
+  },
+  {
+   "id": "simulated:analog_transmission",
+   "required": false
+  },
+  {
+   "id": "simulated:steering_wheel",
+   "required": false
+  },
+  {
+   "id": "simulated:throttle_lever",
+   "required": false
+  },
+  {
+   "id": "simulated:linked_typewriter",
+   "required": false
+  },
+  {
+   "id": "simulated:directional_linked_receiver",
+   "required": false
+  },
+  {
+   "id": "simulated:modulating_linked_receiver",
+   "required": false
+  },
+  {
+   "id": "simulated:redstone_accumulator",
+   "required": false
+  },
+  {
+   "id": "simulated:redstone_inductor",
+   "required": false
+  },
+  {
+   "id": "simulated:redstone_magnet",
+   "required": false
+  },
+  {
+   "id": "#simulated:symmetric_sails",
+   "required": false
+  },
+  {
+   "id": "#simulated:nameplate_blocks",
+   "required": false
+  },
+  {
+   "id": "simulated:spring",
+   "required": false
+  },
+  {
+   "id": "aeronautics:adjustable_burner",
+   "required": false
+  },
+  {
+   "id": "aeronautics:steam_vent",
+   "required": false
+  },
+  {
+   "id": "aeronautics:propeller_bearing",
+   "required": false
+  },
+  {
+   "id": "aeronautics:gyroscopic_propeller_bearing",
+   "required": false
+  },
+  {
+   "id": "aeronautics:smart_propeller",
+   "required": false
+  },
+  {
+   "id": "aeronautics:andesite_propeller",
+   "required": false
+  },
+  {
+   "id": "aeronautics:wooden_propeller",
+   "required": false
+  },
+  {
+   "id": "aeronautics:mounted_potato_cannon",
+   "required": false
+  },
+  {
+   "id": "offroad:borehead_bearing",
+   "required": false
+  },
+  {
+   "id": "offroad:rockcutting_wheel",
+   "required": false
+  },
+  {
+   "id": "offroad:wheel_mount",
+   "required": false
+  }
+ ]
+}

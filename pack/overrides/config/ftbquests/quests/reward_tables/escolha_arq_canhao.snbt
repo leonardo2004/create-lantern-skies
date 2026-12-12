@@ -1,0 +1,34 @@
+{
+	id: "47A6324E181151A3"
+	order_index: 13
+	loot_size: 1
+	rewards: [
+		{
+			id: "45B3C17D3F39FB98"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:gunpowder"
+			}
+			count: 64
+		}
+		{
+			id: "7582C395385EE0CB"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:quartz_block"
+			}
+			count: 64
+		}
+		{
+			id: "1587A5D7ABCA527A"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 3
+		}
+	]
+}

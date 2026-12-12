@@ -1,0 +1,61 @@
+## Thaum | Thaumaturge: Secrets
+@th_cristais | Vis Crystals
+S At the bottom of a cave, something glows with a color stone should not have.
+- Vis crystals are the first clue on this path.
+- How: explore underground and look for colored crystals. Collect different kinds and keep them.
+- Tip: Thaumaturge has a journal of its own. It explains each step; these quests only show the way.
+- Check this off once you have your first ones.
+@th_po | Salis Mundus
+S A pinch of dust that makes ordinary things remember they can be extraordinary.
+- The dust that awakens ordinary objects.
+- How: a bowl, flint, redstone and vis crystals. See the recipe in EMI.
+@th_livro | Thaumonomicon
+S You wake up feeling you read something while you slept.
+- Your research journal.
+- How: after finding the crystals, sleep until you have a strange dream. Then use the dust on a bookshelf.
+- Tip: if the dust says you lack knowledge, there is still an earlier step.
+@th_bancada | Arcane Workbench
+S The same old workbench, now crossed by invisible currents.
+- Crafts items that ask for vis.
+- How: use salis mundus on an ordinary crafting table.
+- Tip: many recipes ask for crystals besides the ingredients.
+@th_lupa | Thaumometer
+S Look through the glass: everything is made of more than it seems.
+- Scans blocks, items and creatures and reveals the aspects of each.
+- How: gold, glass and the six primal crystals on the arcane workbench.
+- Tip: in this pack, raw materials from several other mods also have aspects to scan.
+@th_pesquisa | Research Table
+S Among scribbles, flasks and theories, the secrets fall into place.
+- Research unlocks recipes. Scanning the world earns points to study with.
+- How: scribing tools use a phial, a feather and black dye. Follow the journal to set up the research table.
+@th_cadinho | Crucible
+S The water boils, the colors swirl and matter forgets what it was.
+- Alchemy transforms matter through aspects.
+- How: with the alchemy research done, use the dust on a cauldron.
+- Tip: light a fire below, fill it with water, wait for it to boil, throw in items with the needed aspects and add the catalyst last.
+@th_nitor | Nitor
+S A flame that fits in your hand and does not burn.
+- A cold flame that gives light and heats the crucible.
+- How: Potentia, Ignis and Lux, with glowstone dust as the catalyst.
+@th_taumio | Thaumium
+S Iron that learned magic.
+- The first magic metal.
+- How: in the crucible, combine Praecantatio and Terra and use iron as the catalyst.
+@th_oculos | Goggles of Revealing
+S With them on, the world stops keeping certain secrets.
+- They reveal hidden things and lower vis costs.
+- How: brass (the Create kind works), leather and two thaumometers.
+@th_varinha | Your First Wand
+S Plain wood, iron caps and the start of real power.
+- Wands hold vis and channel foci.
+- How: first, get to know the depths and the highest peaks of the world, as the journal asks. The starter wand takes two iron caps and a stick.
+- Check this off when you make yours.
+@th_aura | Aura and Flux
+S Magic is a lake. Stir it carelessly and the mud rises.
+- The world has an aura, concentrated in nodes. Careless magic turns into flux, which is dirty vis.
+- Warning: spilled essentia and accidents make flux. Too much of it opens rifts and spreads the taint.
+- Tip: the thaumometer shows flux as a dark bar.
+@th_distorcao | Warp
+S Some pages look back.
+- Studying the forbidden leaves marks: warp affects your mind and body.
+- Warning: some of it fades with time, some may stay. Read the journal before researching anything that looks dangerous.

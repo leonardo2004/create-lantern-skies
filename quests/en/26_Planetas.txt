@@ -1,0 +1,132 @@
+## Planetas | Planetary Expansion
+@pl_guia | A Sky Full of Worlds
+S Ten worlds, two suns and a long list of things that want you gone.
+- Planetary Expansion adds landable worlds to Cosmonautics, each with its own terrain, weather and creatures: Mars, Venus, Thalassa, Ignis, the Ice World and Titan around the Sun, and Cerulea, Velo, Ferra and Fulgor around a second star called Amber.
+- Saturn and Aurelia are gas giants. You can see and orbit them, but they have no surface.
+- How: reach space as you did for the Moon, then fly to the world and descend. Later, a Warp Drive lets you jump straight into orbit.
+- Warning: the addon is in beta and every world is dangerous without the right suit. Back up your world.
+@pl_traje | Basic Space Suit
+S You can breathe in space. That is all it promises.
+- The basic suit lets you breathe in space and nothing more. Each world adds its own danger on top, and the next quests show the upgrades.
+- How: the helmet needs tinted glass, iron and sheets. The chestplate carries a fluid tank and a titanium nozzle. Titanium alloy sheets are the key part. See the recipes in EMI.
+@pl_kits | Survival Kits
+S Three minutes of borrowed time.
+- Cooling Gel, Chemical Heater and Dust Filter make a first trip survivable: for 3 minutes they cut by 60 percent the heat of Venus, the cold of the Ice World and Thalassa, and the dust storms of Mars.
+- They do not replace the suit.
+- How: all three are cheap. Gel is packed ice, slime and bottles. The heater is iron nuggets, coal and paper. The filter is wool, charcoal, string and an iron nugget.
+@pl_marte | Mars
+S A cold red desert under a rust sky.
+- Canyons, polar caps and meteorite craters. Dust storms push loose entities and pelt you with debris.
+- Rich in zinc, iron, crimsite and ochrum. Meteorite fragments here are the key to the Impact upgrade.
+- Warning: the dust storms are the main danger. A dust filter helps.
+@pl_impacto | Impact Armor
+S A suit made of what fell from the sky.
+- How: craft the Impact Upgrade template from meteorite fragments and a titanium alloy sheet. Then upgrade each piece of the basic suit at a smithing table with the template and a netherite ingot.
+- Tip: templates can be copied with diamonds and more meteorite fragments.
+@pl_venus | Venus
+S Under the amber clouds the ground is a furnace.
+- Scorching basalt plains, shield volcanoes and lava rivers. The heat damages your armor before it damages you.
+- Acid rain eats wool, wood and plants left outside, so build with stone and metal.
+- This is where the Create: Nuclear ores are found: uranium, thorium and lead.
+- Tip: cooling gel makes the first trip easier.
+@pl_perigo | Hazard Armor
+S Sulfur in the weave.
+- How: the Hazard Upgrade template is made from venusian sulfur and a titanium alloy sheet. Upgrade each piece at a smithing table with a netherite ingot.
+@pl_thalassa | Thalassa
+S An ice crust over a deep, pitch-dark sea.
+- An ocean moon with huge underwater caves and hydrothermal vents. Blizzards and the pressure of the deep are the dangers.
+- Creatures: lantern fish, vent crabs, the Blue King Crab and the eyeless Abyssal Stalker.
+- Rich in titanium, iron and diamond. Pockets of nitrogen are hidden here.
+- Warning: do not dive without the Sea Diver armor.
+@pl_mergulho | Sea Diver Armor
+S The deep belongs to those who bring a shell.
+- How: the template uses king shells and abyssal fangs, dropped by Thalassa's creatures, and a titanium alloy sheet. Upgrade each piece with a netherite ingot.
+@pl_ignis | Ignis
+S A moon of lava seas and ash.
+- Ash plains, sulfur fields and volcanic peaks. There is no air, and there is lava everywhere.
+- Rich in gold, copper, ochrum and veridium. Creatures: magma snails and the giant Magma Titan.
+@pl_termico | Thermal Suit
+S Walk on the fire and call it a Tuesday.
+- How: the template uses igneous shells and magma cores from Ignis's creatures, plus a titanium alloy sheet. Upgrade each piece with a netherite ingot.
+@pl_gelo | The Ice World
+S The farthest planet. It has never had a day.
+- Endless ice under an eternal night, with blizzards and strong gravity.
+- Rich in asurine, zinc and diamond. Pockets of nitrogen are hidden here too.
+- Warning: bring the means to stay warm. The Chemical Heater helps on the first trip.
+@pl_glacial | Glacial Armor
+S Cold is a matter of layers.
+- How: the Glacial Upgrade template uses cryo crystals from the Ice World and a titanium alloy sheet. Upgrade each piece with a netherite ingot.
+- Tip: Titan asks for this armor as well.
+@pl_titan | Titan
+S Saturn's moon, under a permanent orange haze.
+- Tholin dunes, ice highlands and lakes of liquid methane. There is no air, and the cold is far worse in the methane.
+- Creatures: tholin ruminants, which defend their calves, methane eels, and the Mist Stalker. Light draws it in, it is almost invisible in the haze and its bite freezes you.
+- Rich in coal, redstone, lapis, sulfur and bitumen.
+- Warning: wear the Glacial armor.
+@pl_metano | Liquid Methane
+S The lakes of Titan are rocket fuel.
+- Liquid methane burns in Cosmonautics' direct thruster with 30 percent more specific impulse and 40 percent less consumption. Any rocket fuel tank accepts it.
+- How: scoop a bucket from one of Titan's methane lakes. Be careful: it is very cold there.
+@pl_helio | Helium-3
+S The Moon was hiding fuel for the stars.
+- Helium-3 goes into the Stellar Warp Core and into several ship machines.
+- How: crush loose lunar regolith with Create crushing wheels. A crystal drops now and then, so crush a lot of it.
+- Tip: loose regolith comes from milling shattered regolith. See Lunar Samples.
+@pl_console | Navigation Console
+S A map of two star systems on a single desk.
+- Pick any world or star on the console's system map, read its info card and jump straight into orbit.
+- How: craft it from a hologram block, a brass casing, precision mechanisms, netherite, titanium alloy sheets and an ender eye.
+@pl_motor | Warp Drive
+S Not faster than light. Just rude to it.
+- A Warp Drive jumps your ship into the orbit you choose on the console. It is charged with rotation and liquid nitrogen. Carry several on one ship and the console picks the right one.
+- How: mechanical crafting with netherite, fluid tanks, precision mechanisms, a nether star and an end crystal.
+- Tip: Create: Nuclear makes nitrogen, and pockets of it generate on Thalassa and the Ice World.
+@pl_nucleo | Stellar Warp Core
+S One piece from every world.
+- Right-click a Warp Drive with the core to let it jump between stars.
+- How: the recipe takes Helium-3, a meteorite fragment from Mars, venusian sulfur from Venus, a cryo crystal from the Ice World, a king shell from Thalassa, a magma core from Ignis, netherite and a nether star.
+@pl_cerulea | Cerulea
+S A living world under a second sun.
+- Amber is an orange dwarf far beyond the Sun. Reach it with the upgraded Warp Drive.
+- Cerulea is breathable, with turquoise meadows, giant blue forests, glowing mires, oceans and rivers. There is hardly any danger.
+- Rich in every Minecraft ore, zinc, cerulean crystal, new woods and food. The Ironjaw hunts in the ocean.
+@pl_velo | Velo
+S A silent moon of white dust.
+- White dust to the horizon and fields of glowing cerulean crystal. There is no air.
+- Rich in cerulean crystal, iron, gold, diamond and titanium.
+- Warning: bring your air supply.
+@pl_fulgor | Fulgor
+S The storm that never ends, and it is looking at you.
+- Aurelia's moon: dark basalt, ash flats and spires under a violet sky. There is no air.
+- Real lightning strikes around you and goes for the highest ground. A lightning rod within 128 blocks pulls the bolt to itself, and a Storm Rod within 256.
+- Creatures: Arc Crawlers shock whoever hits them, harder if you wear metal armor. Spire Catchers keep away from lightning rods.
+- Rich in copper, zinc and redstone, and fulgurite.
+@pl_ferra | Ferra
+S Rust, canyons and something that hunts by sound.
+- Cerulea's hostile rust moon: canyons, iron chimneys and green copper pools. Rust storms roll through.
+- Creatures: Rust Worms hunt by sound from under the dust and burst out to bite, and packs of Blind Stalkers scream to alert the pack.
+- Rich in iron, titanium, copper, redstone and gold.
+- Tip: sneak.
+@pl_transportador | Space Transporter
+S No engines needed.
+- It lifts your ship from a planet's surface straight into orbit, at the altitude you pick on the map, and brings it back down. The ship arrives upright, with everyone inside.
+- It runs on rotation and liquid nitrogen.
+- How: titanium alloy sheets, a precision mechanism, ender pearls, a brass casing and Helium-3.
+@pl_congelador | Space Time Freezer
+S Time out.
+- With a redstone signal, it holds your ship still relative to the body it orbits. It stays held even if the chunks unload or the world is closed.
+- You can still turn the ship, and thrust changes the speed it leaves with when you release it.
+- How: titanium alloy sheets, precision mechanisms, Helium-3 and a clock.
+@pl_gravidade | Gravity Generator
+S Your own little Earth.
+- Normal gravity on your whole ship, powered by rotation and switched with redstone.
+- How: brass sheets, a precision mechanism, shafts, a brass casing and an ender eye.
+@pl_amortecedor | Inertial Dampener
+S Stop. Right now.
+- A 3 by 3 by 3 multiblock that stops your ship dead. In space it leaves you in a stable orbit.
+- Charge it with rotation and cool it with water or nitrogen.
+- How: it needs a core and casings, among other parts. See the recipes in EMI.
+@mestre_planetas | Cartographer
+S You have a name on every map in two star systems.
+- Goal of your choice: complete any 8 of the 10 quests connected here.
+- Visit the worlds in any order you like.

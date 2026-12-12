@@ -1,0 +1,317 @@
+{
+	id: "74E1DBB35059BB84"
+	group: "32DE4A75B9F69180"
+	order_index: 39
+	filename: "spawners"
+	icon: {
+		count: 1
+		id: "minecraft:spawner"
+	}
+	default_quest_shape: "pentagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "38A3EE3546B24ED2"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:spawner"
+			}
+			tasks: [
+				{
+					id: "73164A829DAF6610"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2007F298BF3914CA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "3C074EE70874DB77"
+			x: 3.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "minecraft:spawner"
+			}
+			tasks: [
+				{
+					id: "0DA0D517023A0309"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spawner"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6C16979F16597044"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"38A3EE3546B24ED2"
+			]
+			size: 1.4d
+		}
+		{
+			id: "5DC76C4B24A319E9"
+			x: 7.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "minecraft:sugar"
+			}
+			tasks: [
+				{
+					id: "348CB959B800325E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "041FE6459FC57528"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"3C074EE70874DB77"
+			]
+		}
+		{
+			id: "7F286B9F2DF49650"
+			x: 10.5d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "minecraft:chorus_fruit"
+			}
+			tasks: [
+				{
+					id: "2B7259D60E269D15"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2B0D8C9194EA65CB"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"5DC76C4B24A319E9"
+			]
+		}
+		{
+			id: "1D8E489A0BF8AF34"
+			x: 10.5d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "minecraft:nether_star"
+			}
+			tasks: [
+				{
+					id: "09CD16048018BA50"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "192312DC949F2972"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			dependencies: [
+				"5DC76C4B24A319E9"
+			]
+			optional: true
+		}
+		{
+			id: "10E5C0C110424EBD"
+			x: 3.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			tasks: [
+				{
+					id: "326D2B275BFA3A2A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "633B171B1241BCA7"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"3C074EE70874DB77"
+			]
+		}
+		{
+			id: "530C8481EBAD662E"
+			x: 7.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "apotspawner:tool_upgrade"
+			}
+			tasks: [
+				{
+					id: "4E0CBB17CBC73C22"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotspawner:tool_upgrade"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "031F04681598CF85"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			dependencies: [
+				"10E5C0C110424EBD"
+			]
+			size: 1.4d
+		}
+		{
+			id: "7BA89BFE46378B24"
+			x: 10.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "modernfoundry:cleaver"
+			}
+			tasks: [
+				{
+					id: "3F40AFFD8AB52275"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "24AC878E7746CF0D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"530C8481EBAD662E"
+				"52F72DC610FD8B9D"
+			]
+		}
+		{
+			id: "6CC1EAE857C0182D"
+			x: 3.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "thaumaturge:jar_normal"
+			}
+			tasks: [
+				{
+					id: "7B7615AFA9AF203D"
+					type: "item"
+					item: {
+						count: 1
+						id: "thaumaturge:jar_normal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "57D4EF812F05E0DF"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"10E5C0C110424EBD"
+			]
+			optional: true
+		}
+		{
+			id: "134885101BE579B7"
+			x: 7.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "apotspawner:storage_upgrade"
+			}
+			tasks: [
+				{
+					id: "7455E9382D4D7FFA"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotspawner:storage_upgrade"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "13359A8C1D00DCA3"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"10E5C0C110424EBD"
+			]
+			optional: true
+		}
+		{
+			id: "53C308DBA608FB6C"
+			x: 10.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "apotspawner:stack_upgrade"
+			}
+			tasks: [
+				{
+					id: "6A08F5C5526996FA"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotspawner:stack_upgrade"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "61D56DE62A6B35FA"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"134885101BE579B7"
+			]
+			optional: true
+		}
+	]
+	quest_links: []
+	images: []
+}

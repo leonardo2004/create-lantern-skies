@@ -1,0 +1,97 @@
+## OritechAvancado | Oritech: The Frontier
+@ora_lente | Enderic Lens
+S To bend light, you first need the right crystal.
+- The first step toward lasers. Build the assembler first (Factory chapter).
+- How: adamant, carbon fiber and enderic compound in the assembler.
+@ora_laser | Enderic Laser
+S A beam that cuts the air and makes the ground hum.
+- Uses a lot of energy to mine at a distance or send power without cables.
+- How: aim the laser with the target designator.
+- Warning: on airships, the compatibility patch warns that lasers may still misbehave.
+@ora_fluxita | Fluxite
+S Amethyst touched by the laser holds something that was not there before.
+- An essential material for almost everything from here on.
+- How: aim the laser at grown amethyst. It does not destroy the budding block and speeds up its growth.
+@ora_fluxgate | Flux Gate
+S A dam for rivers of energy.
+- Controls large energy flows.
+- How: processing unit, fluxite and platinum in the assembler.
+- Tip: platinum comes from its own ores and from nickel byproducts.
+@ora_forja_frag | Fragment Forge
+S Every ore hides others inside.
+- Breaks ores into clumps and greatly raises the yield, with byproducts.
+- How: take the clumps to the centrifuge. The yield addon doubles byproducts.
+- Tip: a Create fan can also wash nickel, platinum and uranium clumps.
+@ora_energita | Energite
+S An alloy that seems to pulse.
+- An alloy for storing and distributing lots of energy.
+- How: nickel plus fluxite in the foundry or in a heated mixer.
+@ora_bat_avancada | Advanced Battery
+S A power plant in your pocket.
+- Powers advanced equipment.
+- How: electrum, steel and energite.
+@ora_ferramentas | Powered Tools
+S The stone never stood a chance.
+- The hand drill never breaks and works as pickaxe and shovel, using energy.
+- How: recharge it in the charger. It accepts Efficiency, Fortune and Silk Touch.
+@ora_jetpack | Jetpack
+S A roar, a flash and the roof is far below.
+- Hold jump to fly.
+- Tip: turbofuel makes flight much faster. There is no hover mode.
+@ora_exo | Exosuit
+S Wearing the factory itself.
+- A full set of tech armor.
+- How: machine plating, plus an advanced battery in the chestplate.
+@ora_refinaria | Refinery
+S Towers and pipes turn black sludge into industrial gold.
+- Processes items with fluids and splits several outputs. This is the oil route.
+- Tip: extra modules add outputs. The Oritech pump drains entire pools.
+@ora_combustivel | Fuel Generator
+S The roar of a real power plant.
+- Makes 256 RF/t. Crude oil already works, but refined fuel yields far more.
+- Warning: energy only comes out of the two yellow points on the front.
+@ora_combustiveis | Any Fuel Will Do
+S A power plant should not care where its fuel came from.
+- The fuel generator now burns the fuels of TFMG, Diesel Generators, Create Crafts and Additions, Propulsion and Planetary Expansion: crude oil, heavy oil, gasoline, kerosene, LPG, butane, propane, creosote, hydrogen, ethanol, biodiesel, bioethanol, plant oil, turpentine and methane.
+- Kerosene and gasoline burn the longest of them; plant oil and crude oil the shortest.
+@ora_lava | Blazing Generator
+S Blood of the blaze, heat of the forge.
+- The lava generator also burns Blazing Blood from the smeltery, twice as long as lava, and Quickened Lava from Create: Thaumaturgy.
+@ora_atomica | Atomic Forge
+S Here matter is rearranged by light.
+- Makes top-tier circuits and reinforced materials. It is powered by lasers.
+- How: it needs flux gates and duratium. Your first duratium can come from platinum plus netherite in the foundry.
+@ora_duratina | Duratium
+S Made to withstand what would melt everything else.
+- A dense alloy for reactors and accelerators.
+- How: platinum plus netherite in the foundry, or platinum plus reinforced carbon sheets in the atomic forge.
+@ora_prometeu | Prometheum
+S The metal named after the one who stole fire.
+- The final material of Oritech.
+- How: Heisenberg compensator and overcharged crystals in the atomic forge.
+@ora_extrator | Bedrock Extractor
+S At the bottom of the world are nodes that never run out.
+- Extracts endless resources from nodes embedded in bedrock.
+- Tip: ore boulders on the surface point to a node right below.
+@ora_drones | Cargo Drones
+S Buzzing crosses the sky, carrying your cargo.
+- Carry items and fluids between distant ports.
+- How: link the ports with the designator. They need 50 blocks of distance and loaded chunks.
+@ora_ciber | Augmented Body
+S When your gear is not enough, upgrade whoever wears it.
+- The augmentation center grants permanent upgrades: health, armor, speed and mining.
+- How: the research station sits next to the center and needs 3 cores.
+@ora_reator | Nuclear Reactor
+S A little sun trapped between walls. Treat it with respect.
+- Lots of energy, with a real risk of explosion.
+- How: a box of reactor walls, the controller in a wall, rods inside and a fuel port in the ceiling above them.
+- Warning: use vents, heat pipes and absorbers with ice. Above 2000 °C for a while, it melts down. Test it in a separate world.
+@ora_acelerador | Particle Accelerator
+S Two particles, one collision and something new in the universe.
+- Collides particles to create items that exist no other way.
+- How: build a ring of guides and motors. Accelerate one particle and launch a second, slow one into the same ring.
+- Warning: turns that are too tight let the particle escape and cause damage.
+@mestre_oritech | Pioneer
+S Few explore the frontier. You are building a home on it.
+- Goal of your choice: complete any 4 of the 9 quests connected here.
+- Equipment, power or mining: specialize.

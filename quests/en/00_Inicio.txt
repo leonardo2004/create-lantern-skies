@@ -1,0 +1,128 @@
+## Inicio | Start Here
+@inicio_boas_vindas | Welcome to Lantern Skies
+S A whole world of cogwheels, spells, ruins and stars lies ahead. Nobody will tell you where to start, and that is the fun of it.
+- This pack revolves around Create, airships (Create Aeronautics) and the rings of Create: Lanterns. Around them you will find magic, factories, space travel, exploration and building.
+- Progression is free: no path locks another. Mix them, change course and skip whatever you do not care about.
+- How: on the left is a quick tour of every path; on the right, the essentials to get going; further right, the trophies that lead to Legend of the Skies.
+- Check off the task and pick a starter kit.
+@inicio_jei | Looking Up Recipes
+S Not even the most seasoned adventurer memorizes thousands of recipes. Knowing where to look beats any sword.
+- EMI is your instruction manual. It shows the recipes of every mod, including the ones that come through JEI.
+- How: hover an item and press R to see how it is made, or U to see what it is used for. In the search bar, @create filters by mod.
+- Tip: in EMI you can favorite items (A key) and open a recipe tree to see everything it asks for.
+- Warning: keep JEI installed. It stays hidden, but EMI uses its recipes.
+@inicio_ultimine | Vein Mining
+S Spending an afternoon breaking a vein one block at a time wears anyone out. There is a better way.
+- FTB Ultimine breaks connected blocks all at once.
+- How: hold the grave accent key (above Tab) while breaking a block.
+- Warning: it makes you hungrier.
+@inicio_mapa | Map and Team
+S Unclaimed land is easily lost. Mark your corner of the world and always know the way back.
+- Xaero's is the main map: M opens the world map, = and - zoom the minimap and Insert drops a waypoint. Mark your base and interesting places.
+- How: to protect your base, press End or use the FTB Chunks claim button in your inventory. FTB Chunks is only used for that, and claims show up on its own screen. With FTB Teams, your team shares quest progress.
+@inicio_morte | If You Fall
+S Everyone falls one day: off a cliff, inside a cave, in front of something too big. A fall does not have to be the end.
+- When you die, your items stay in a corpse on the spot instead of scattering.
+- Tip: mark the place on your map and go back for them.
+@inicio_conforto | Sleeping on the Road
+S Night falls halfway through the trip, far from home. A good explorer carries a bed.
+- The sleeping bag skips the night without moving your spawn point. Great for expeditions.
+@trofeu_engenheiro | Trophy: Engineer
+S Whoever masters the machine or the forge stops asking the world for things and starts making them.
+- Complete Master Engineer (Create: Brass) OR Master Smith (Tinkers). Then check it off here.
+@trofeu_arcanista | Trophy: Arcanist
+S The pages of your grimoire already hold things most people cannot imagine.
+- Complete Archmage (Ars Nouveau) OR Grand Grimoire (Iron's). Then check it off here.
+@trofeu_explorador | Trophy: Explorer
+S You walked where the maps end and came back to tell the tale.
+- Complete Beyond the End (Explorer). Then check it off here.
+@trofeu_arquiteto | Trophy: Architect
+S Your build already builds itself. Few get this far.
+- Complete Master Builder (Architect). Then check it off here.
+@inicio_lenda | Legend of the Skies
+S Legends never follow a single road. Yours is the mix you chose.
+- Earn any 2 of the 7 trophies, in whatever order you like.
+- Now build your biggest airship, or head for the stars!
+@trofeu_lanterna | Trophy: Ring Bearer
+S Among so many souls, one light looked at yours and stayed.
+- Get chosen by a ring. Then check it off here.
+@trofeu_astronauta | Trophy: Astronaut
+S From out there, home is only a dot. You went far.
+- Land on the Moon. Then check it off here.
+@trofeu_chef | Trophy: Chef
+S A camp with good food is a place everyone wants to come back to.
+- Complete the Full Table goal (Kitchen). Then check it off here.
+@inicio_tour_tecnologia | Path: Technology
+S Wherever there is a repeated chore, there is a machine waiting to be invented.
+- Create: spinning machines you can watch at work. Oritech: a high-tech electric factory. Tinkers' Construct: tools assembled from parts.
+- Aeronautics: build airships and vehicles with real physics.
+- Where to read: the Engineering group. Start with Create: Basics.
+@inicio_tour_magia | Path: Magic
+S Three schools, three ways of bending the impossible.
+- Ars Nouveau: you assemble your own spells and automate with magical creatures. Iron's Spells: spellbooks and combat. Thaumaturge: aspect research, essentia and infusion.
+- Tip: they do not depend on each other. Pick the style that suits you.
+- Where to read: the Arcane Arts group.
+@inicio_tour_lanternas | Path: Lanterns
+S Somewhere out there, a ring is looking for someone like you.
+- Power rings of the nine lantern corps, each color tied to an emotion. The ring picks whoever shows that emotion.
+- Fly, build with solid light, recharge at your lantern and combine colors: blue strengthens green.
+- Where to read: the Lantern Corps group. Start with The Calling.
+@inicio_tour_espaco | Path: Space
+S The sky is not the limit; it is where the journey starts.
+- With Create Cosmonautics, ships you build yourself really fly up into space. The Moon and the corps worlds, such as Oa, are out there.
+- Warning: the mod is in beta. Back up your world before you travel.
+- Where to read: the Beyond the Sky group.
+@inicio_tour_exploracao | Path: Exploration
+S Past that hill there is something nobody has described yet.
+- New biomes (Terralith), dungeons, villages, creatures, bosses and a dimension under the bedrock.
+- Tip: the Nature's Compass finds biomes; the Explorer's Compass finds structures. Waystones link your travel points.
+- Where to read: the Frontier group.
+@inicio_tour_construcao | Path: Building
+S An empty world is a plot waiting for a project.
+- Furniture, roofs, windows, bridges and decoration blocks, plus ready-made shapes, mirroring, randomizers and hologram blueprints.
+- Where to read: the Master Builders group. The Block Palettes tab suggests easy combinations.
+@inicio_tour_armazenamento | Base: Storage
+S Explore a lot and you will pile up a lot.
+- Every path gathers heaps of stuff. There are four answers: backpacks, upgraded chests, drawers and searchable networks. Create and Ars Nouveau also have logistics of their own.
+- Where to read: the Storage and Logistics chapters in this group.
+@inicio_tour_cozinha | Base: Food and Farming
+S No journey goes far on an empty stomach.
+- Farmer's Delight brings meals that help on expeditions and in fights. Create can automate harvesting and cooking.
+- Where to read: the Kitchen and Farm chapter.
+@inicio_rumo | Where Are You Heading?
+S Now that you have seen the horizon, choose where to take the first step.
+- Read at least 3 of the introductions, any of them. Then pick one to begin with; you can change whenever you like.
+@inicio_livro | How to Read This Book
+S This book is a map, not an order.
+- Open it with the button in your inventory. Chapter groups are on the left; arrows show what comes first.
+- Check-off quests are marked by you. Item quests complete when you hold the item, and it is not consumed.
+- Gears are goals of your choice: just complete the number asked for. Claim rewards in each quest.
+- The Crossroads chapter links the mods together. Its quests open as you advance in the other chapters, and the small linked quests in a chapter point there.
+@inicio_primeiros_passos | First Night
+S Before the stars, you have to make it to sunrise.
+- Before any path: wood, food, shelter, stone tools and a chest.
+- Tip: an early backpack and sleeping bag change exploration a lot. Copper, zinc and andesite unlock Create.
+@inicio_teclas | Important Keys
+S Your hands need to know the way.
+- B opens your backpack. M opens the map. Insert marks a spot and End claims land. Hold W over an item to open Create's Ponder. Z zooms.
+- N uses your ring's power and H forms the suit. F9 toggles shaders and O picks a shader pack. Ctrl+M mutes a sound you just heard.
+- If a key does nothing, check Options, Controls; you can search by name.
+@inicio_desempenho | Performance and Shaders
+S A beautiful world only charms when it runs well.
+- The pack ships with optimization mods and no shader pack. Shaders are very demanding on integrated graphics.
+- If it stutters: turn shaders off (F9) and lower the render distance before touching other settings.
+- Tip: new terrain is the heaviest moment. Explore at your own pace.
+@inicio_viagem | Fast Travel
+S Mark the way and you can come back whenever you like.
+- Waystones are teleport landmarks. Touch the ones you find to activate them, or build one at your base.
+- How: details are in the Explorer chapter. Check this off after activating your first one.
+@inicio_cosmetico | Dress the Part
+S Good armor does not have to look like armor.
+- Cosmetic Armor adds a second set of armor slots. Open them with the button in your inventory.
+- Whatever is in a cosmetic slot is what others see; your real armor keeps protecting you. Toggle each slot to show your real piece or nothing at all.
+- Check this off once you have tried it.
+@inicio_sons | Peace and Quiet
+S Some machines are louder than they need to be.
+- Sounds Be Gone lists every sound you heard in the last minute. Press Ctrl+M and mute the ones you are tired of.
+- Muting only affects you. Change your mind in the same screen.
+- Check this off once you have muted something.

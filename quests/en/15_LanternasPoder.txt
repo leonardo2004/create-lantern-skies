@@ -1,0 +1,128 @@
+## LanternasPoder | Lanterns: Power and Recharge
+@lan_energia | Ring Charge
+S Even the strongest light goes out if nobody feeds it.
+- Keeping the ring lit and using powers spends charge. At rest it only recovers a small reserve.
+- There are three ways out: a lantern, a fueled Central Power Battery or a friendly light (see Interactions).
+- In this pack, the Central Power Battery recharges rings and lanterns in any dimension.
+- How: the liquid light of every color is made with Moon rock. Follow the columns below.
+@lan_voar | First Flight
+S No wings, no propeller, without asking gravity for permission.
+- With the ring lit you can fly, and flight has speed gears.
+- How: see and adjust the Create: Lanterns keys in Options, Controls.
+- Warning: crashing at high speed deals damage and blows out craters.
+@lan_construtos | Solid Light
+S If you can picture it hard enough, the light takes that shape.
+- The ring makes constructs: structures of light that you design, save and summon from a selection wheel.
+- Tip: the stronger the emotion, the more blocks and the more constructs at once.
+@lan_traje | The Ring Is a Suit
+S In vacuum, the only thing between you and the cold is your light.
+- On the worlds of Create Cosmonautics, Create: Lanterns itself provides life support to a ring wearer.
+- Warning: do not rely on the ring alone. Bring a space helmet and a backup air supply.
+@lan_lanterna | The Lantern
+S A humble vessel for an immense force.
+- A lantern stores the energy of your light. It starts empty. This quest uses the green one; the other colors are below.
+- How: gold, stained glass, an eye of ender and the key block of the color (an emerald block for green).
+@lan_nucleo | Power Core
+S The heart of a power source that feeds a whole base.
+- The heart of the Central Power Battery. Once assembled, the battery recharges nearby lanterns and rings, keeps blaze burners lit and even drives machines.
+- How: brass blocks, 4 precision mechanisms and a beacon.
+- Tip: engineer's goggles show the missing piece. The small battery needs 1 full tank of liquid light of its color.
+@lan_arsenal | Mechanical Arsenal
+S Not every weapon of light comes out of a ring.
+- The mod also has weapons powered by Create: a laser rifle and a boxing glove.
+- How: laser cells are the ammunition, made by sequenced assembly.
+- Tip: open the rifle's Ponder: it needs a mount, its own cogwheel, at least 32 RPM and redstone.
+@lan_rifle | Laser Rifle
+S Cogwheels aim, redstone fires.
+- A laser turret to defend your base or your ship.
+- How: weapon mount, weapon cogwheel and rifle in a line. The shaft enters from behind.
+@lan_luva | Boxing Glove
+S Sometimes the answer is a well-geared punch.
+- A mechanical punch triggered by redstone.
+- How: mount, cogwheel and glove, with at least 16 RPM.
+@luz_green | Green Liquid Light
+S Moondust and the green of emeralds: willpower in liquid form.
+- Fuel for the green Central Power Battery.
+- How: in a heated mixer, combine Shattered Lunar Regolith, an emerald, glowstone dust and water.
+- Tip: each batch makes half a bucket. Collect it from a tank with a bucket.
+@bat_white | White Lantern
+S A lantern that seems to keep the morning inside.
+- The lantern of the white light.
+- How: gold, white stained glass, an eye of ender and a sea lantern.
+@luz_white | White Liquid Light
+S The pale of the Moon, kept in a bucket.
+- Fuel for the white Central Power Battery.
+- How: in a heated mixer, combine Fragmented Lunar Rock, a block of quartz, glowstone dust and water.
+- Tip: each batch makes half a bucket. Collect it from a tank with a bucket.
+@bat_red | Red Lantern
+S Warm to the touch, even when empty.
+- The lantern of the red light.
+- How: gold, red stained glass, an eye of ender and a block of redstone.
+@luz_red | Red Liquid Light
+S Dark lunar basalt that boils without any fire of its own.
+- Fuel for the red Central Power Battery.
+- How: in a heated mixer, combine Aged Basalt from the Moon, a block of redstone, glowstone dust and water.
+- Tip: each batch makes half a bucket. Collect it from a tank with a bucket.
+@bat_orange | Orange Lantern
+S Hide it well: it is yours and nobody else's.
+- The lantern of the orange light.
+- How: gold, orange stained glass, an eye of ender and a block of copper.
+@luz_orange | Orange Liquid Light
+S Thick, bright and nobody wants to share it.
+- Fuel for the orange Central Power Battery.
+- How: in a heated mixer, combine Aged Basalt from the Moon, a block of copper, glowstone dust and water.
+- Tip: each batch makes half a bucket. Collect it from a tank with a bucket.
+@bat_yellow | Yellow Lantern
+S Its shadow is bigger than it should be.
+- The lantern of the yellow light.
+- How: gold, yellow stained glass, an eye of ender and glowstone.
+@luz_yellow | Yellow Liquid Light
+S Gold dissolved into loose, restless moondust.
+- Fuel for the yellow Central Power Battery.
+- How: in a heated mixer, combine Loose Lunar Regolith, a gold ingot, glowstone dust and water.
+- Tip: each batch makes half a bucket. Collect it from a tank with a bucket.
+@bat_black | Black Lantern
+S It does not light the room. It darkens it.
+- The lantern of the black light.
+- How: gold, black stained glass, an eye of ender and a sculk catalyst.
+@luz_black | Black Liquid Light
+S On the side the sun forgets, a light without shine is born.
+- Fuel for the black Central Power Battery.
+- How: in a heated mixer, combine Fragmented Lunar Rock, an echo shard, glowstone dust and water.
+- Tip: each batch makes half a bucket. Collect it from a tank with a bucket.
+@bat_blue | Blue Lantern
+S Just looking at it is a relief.
+- The lantern of the blue light.
+- How: gold, blue stained glass, an eye of ender and a block of lapis lazuli.
+@luz_blue | Blue Liquid Light
+S From a cold gray moon comes the warmest light.
+- Fuel for the blue Central Power Battery.
+- How: in a heated mixer, combine Shattered Lunar Regolith, a block of lapis lazuli, glowstone dust and water.
+- Tip: each batch makes half a bucket. Collect it from a tank with a bucket.
+@bat_indigo | Indigo Lantern
+S As quiet as someone who is listening.
+- The lantern of the indigo light.
+- How: gold, purple stained glass, an eye of ender and crying obsidian.
+@luz_indigo | Indigo Liquid Light
+S A cold, patient flame.
+- Fuel for the indigo Central Power Battery.
+- How: in a heated mixer, combine Loose Lunar Regolith, crying obsidian, glowstone dust and water.
+- Tip: each batch makes half a bucket. Collect it from a tank with a bucket.
+@bat_violet | Violet Lantern
+S Delicate, and stronger than it looks.
+- The lantern of the violet light.
+- How: gold, magenta stained glass, an eye of ender and a block of amethyst.
+@luz_violet | Violet Liquid Light
+S A violet pulse waiting inside broken Moon rock.
+- Fuel for the violet Central Power Battery.
+- How: in a heated mixer, combine Fragmented Lunar Rock, a block of amethyst, glowstone dust and water.
+- Tip: each batch makes half a bucket. Collect it from a tank with a bucket.
+@lan_central | Central Power Battery
+S When it lights up, the whole base takes on the color of your light.
+- Build the structure around the core and fill the tank on top with liquid light of its color.
+- Tip: it restores its own charge over time. Install it near your workshop.
+- Check this off once your goggles show the battery as assembled.
+@mestre_lanternas | Keeper of the Light
+S You no longer just use the light. You understand it.
+- Goal of your choice: complete any 4 of the 7 quests connected here.
+- Master the uses of your light.

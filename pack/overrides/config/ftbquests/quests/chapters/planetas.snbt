@@ -1,0 +1,926 @@
+{
+	id: "2284C8ED5A8ED28E"
+	group: "008DEE2B8E2ACB1C"
+	order_index: 28
+	filename: "planetas"
+	icon: {
+		count: 1
+		id: "planetary_expansion:warp_drive"
+	}
+	default_quest_shape: "octagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "0E767649FB6E6903"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "planetary_expansion:warp_drive"
+			}
+			tasks: [
+				{
+					id: "636B7DE052656C30"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3ED5093DE93263A2"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"2B8E984E8E32B403"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "2A7734F879A2A0A8"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "planetary_expansion:basic_helmet"
+			}
+			tasks: [
+				{
+					id: "0B7E43691564A16F"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:basic_helmet"
+					}
+				}
+				{
+					id: "690EC633C2008DD3"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:basic_chestplate"
+					}
+				}
+				{
+					id: "24403195E4F7CF46"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:basic_leggings"
+					}
+				}
+				{
+					id: "0389D33E83E8C422"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:basic_boots"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5EEC1AFB07DB26CA"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"0E767649FB6E6903"
+			]
+		}
+		{
+			id: "5BD1DB893E1AEDB4"
+			x: 3.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "planetary_expansion:cooling_gel"
+			}
+			tasks: [
+				{
+					id: "3ACD0C4682368CA2"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:cooling_gel"
+					}
+				}
+				{
+					id: "1AD4B8C38FD9691D"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:dust_filter"
+					}
+				}
+				{
+					id: "4F9FA9D2CB072268"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:chemical_heater"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0570735ED80CF52B"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"0E767649FB6E6903"
+			]
+		}
+		{
+			id: "34B3ED9F4F4F1439"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "planetary_expansion:meteorite_fragment"
+			}
+			tasks: [
+				{
+					id: "536A0B95E9A78AAE"
+					type: "dimension"
+					dimension: "planetary_expansion:mars"
+				}
+			]
+			rewards: [
+				{
+					id: "440303258C477DE8"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			dependencies: [
+				"2A7734F879A2A0A8"
+				"5BD1DB893E1AEDB4"
+			]
+			size: 1.4d
+		}
+		{
+			id: "3EF7C945D0F00E8D"
+			x: 7.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "planetary_expansion:impact_chestplate"
+			}
+			tasks: [
+				{
+					id: "7684D9C72B04CBEA"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:impact_upgrade_template"
+					}
+				}
+				{
+					id: "5A295244809816A5"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:impact_chestplate"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "09BFEC0AB9A09133"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"34B3ED9F4F4F1439"
+			]
+		}
+		{
+			id: "71AEB92EE8114803"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "planetary_expansion:venusian_sulfur"
+			}
+			tasks: [
+				{
+					id: "344C34E25D0E0593"
+					type: "dimension"
+					dimension: "planetary_expansion:venus"
+				}
+			]
+			rewards: [
+				{
+					id: "429E77D0DCE65AF8"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			dependencies: [
+				"34B3ED9F4F4F1439"
+			]
+			size: 1.4d
+		}
+		{
+			id: "050148B33DF750D3"
+			x: 10.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "planetary_expansion:hazard_chestplate"
+			}
+			tasks: [
+				{
+					id: "4C808EEB9EF1957D"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:hazard_upgrade_template"
+					}
+				}
+				{
+					id: "06553845C3691C9B"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:hazard_chestplate"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "20FFD87F961849AD"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"71AEB92EE8114803"
+			]
+		}
+		{
+			id: "11FCC63E1E569D00"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "planetary_expansion:lantern_fish"
+			}
+			tasks: [
+				{
+					id: "2DC9AC55BB5E6D5F"
+					type: "dimension"
+					dimension: "planetary_expansion:thalassa"
+				}
+			]
+			rewards: [
+				{
+					id: "6D722C86C84A93BE"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			dependencies: [
+				"71AEB92EE8114803"
+			]
+			size: 1.4d
+		}
+		{
+			id: "6A9F469E7C66AE2F"
+			x: 14.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "planetary_expansion:sea_diver_chestplate"
+			}
+			tasks: [
+				{
+					id: "643E16BFE1309FD4"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:sea_diver_upgrade_template"
+					}
+				}
+				{
+					id: "1D066171514894D8"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:sea_diver_chestplate"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6ECBF6F83132A2F9"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"11FCC63E1E569D00"
+			]
+		}
+		{
+			id: "57BA6E623EE4D283"
+			x: 17.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "planetary_expansion:magma_core"
+			}
+			tasks: [
+				{
+					id: "492AE0224F127534"
+					type: "dimension"
+					dimension: "planetary_expansion:ignis"
+				}
+			]
+			rewards: [
+				{
+					id: "6C1E7FEAFB4DD5D8"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			dependencies: [
+				"11FCC63E1E569D00"
+			]
+			size: 1.4d
+		}
+		{
+			id: "1E60865FFBDBBD7A"
+			x: 17.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "planetary_expansion:thermal_chestplate"
+			}
+			tasks: [
+				{
+					id: "6A7C2BC17EFDC9ED"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:thermal_upgrade_template"
+					}
+				}
+				{
+					id: "0D7FC024952A5D6E"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:thermal_chestplate"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "58A6872B4914E042"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"57BA6E623EE4D283"
+			]
+		}
+		{
+			id: "6866082477232C50"
+			x: 21.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "planetary_expansion:cryo_crystal"
+			}
+			tasks: [
+				{
+					id: "0599CECBA7E6A59C"
+					type: "dimension"
+					dimension: "planetary_expansion:ice_world"
+				}
+			]
+			rewards: [
+				{
+					id: "4479D8F3CBC08AD6"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			dependencies: [
+				"57BA6E623EE4D283"
+			]
+			size: 1.4d
+		}
+		{
+			id: "264DFAB5F27329F7"
+			x: 21.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "planetary_expansion:glacial_chestplate"
+			}
+			tasks: [
+				{
+					id: "6DFF88AA56591ED7"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:glacial_upgrade_template"
+					}
+				}
+				{
+					id: "0B386AFFFAA33F6E"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:glacial_chestplate"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "40136DE5F577BED9"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"6866082477232C50"
+			]
+		}
+		{
+			id: "2F49DC5A3668EBE1"
+			x: 24.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "planetary_expansion:tholin_plate"
+			}
+			tasks: [
+				{
+					id: "635DE03E146BC646"
+					type: "dimension"
+					dimension: "planetary_expansion:titan"
+				}
+			]
+			rewards: [
+				{
+					id: "1FF142572A057736"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+			dependencies: [
+				"264DFAB5F27329F7"
+			]
+			size: 1.4d
+		}
+		{
+			id: "2C06BED536B6AD65"
+			x: 24.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "planetary_expansion:methane_bucket"
+			}
+			tasks: [
+				{
+					id: "7B9CF4C9ECC48C31"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:methane_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2BF475C8C9AA43CD"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"2F49DC5A3668EBE1"
+			]
+			optional: true
+		}
+		{
+			id: "2E0BAA6A03D6857B"
+			x: 7.0d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "planetary_expansion:helium3_crystal"
+			}
+			tasks: [
+				{
+					id: "43468D23828D5689"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:helium3_crystal"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "54EC8DC6DE5B4CAB"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"17DD2B8873B92011"
+				"2A7734F879A2A0A8"
+			]
+		}
+		{
+			id: "7D966625E8181D02"
+			x: 10.5d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "planetary_expansion:nav_console"
+			}
+			tasks: [
+				{
+					id: "4DE51CCF84E4DEEC"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:nav_console"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "63B25F6D300386FD"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"2E0BAA6A03D6857B"
+			]
+		}
+		{
+			id: "2221F9B33553227C"
+			x: 14.0d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "planetary_expansion:warp_drive"
+			}
+			tasks: [
+				{
+					id: "71A43288F20A4A47"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:warp_drive"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4A5385C1C8513662"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			dependencies: [
+				"7D966625E8181D02"
+			]
+			size: 1.4d
+		}
+		{
+			id: "34C74B3872228335"
+			x: 17.5d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "planetary_expansion:stellar_warp_core"
+			}
+			tasks: [
+				{
+					id: "016C08F192CC334D"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:stellar_warp_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0C737F46AA1AA226"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+			dependencies: [
+				"2221F9B33553227C"
+				"264DFAB5F27329F7"
+			]
+			size: 1.4d
+		}
+		{
+			id: "75784601AFB813C1"
+			x: 21.0d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "planetary_expansion:cerulean_crystal"
+			}
+			tasks: [
+				{
+					id: "656EC67490FDC3E8"
+					type: "dimension"
+					dimension: "planetary_expansion:cerulea"
+				}
+			]
+			rewards: [
+				{
+					id: "3F21B6CE9433A6C2"
+					type: "xp_levels"
+					xp_levels: 60
+				}
+			]
+			dependencies: [
+				"34C74B3872228335"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "0DB06A40ED7A7539"
+			x: 24.5d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "planetary_expansion:velo_dust"
+			}
+			tasks: [
+				{
+					id: "612702E662B9958E"
+					type: "dimension"
+					dimension: "planetary_expansion:velo"
+				}
+			]
+			rewards: [
+				{
+					id: "6D1F9B20618C1DF3"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			dependencies: [
+				"75784601AFB813C1"
+			]
+			size: 1.4d
+		}
+		{
+			id: "340259AB2B15B684"
+			x: 21.0d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "planetary_expansion:fulgurite"
+			}
+			tasks: [
+				{
+					id: "61691C7624D83E44"
+					type: "dimension"
+					dimension: "planetary_expansion:fulgor"
+				}
+			]
+			rewards: [
+				{
+					id: "329F1E0E945F6F24"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			dependencies: [
+				"75784601AFB813C1"
+			]
+			size: 1.4d
+		}
+		{
+			id: "46DD06B86ADF001C"
+			x: 24.5d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "planetary_expansion:ferra_dust"
+			}
+			tasks: [
+				{
+					id: "076672D25387D125"
+					type: "dimension"
+					dimension: "planetary_expansion:ferra"
+				}
+			]
+			rewards: [
+				{
+					id: "52FFAA913E2F994F"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			dependencies: [
+				"75784601AFB813C1"
+			]
+			size: 1.4d
+		}
+		{
+			id: "44B669A4D3435C7F"
+			x: 7.0d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "planetary_expansion:space_transporter"
+			}
+			tasks: [
+				{
+					id: "3906B12FA1E1EF41"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:space_transporter"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "47D43A082214E2AA"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"2E0BAA6A03D6857B"
+			]
+			optional: true
+		}
+		{
+			id: "46C88A624086E42A"
+			x: 10.5d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "planetary_expansion:time_freezer"
+			}
+			tasks: [
+				{
+					id: "0D172DAE82E45DDD"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:time_freezer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5BDB2FEE5C527D92"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"2E0BAA6A03D6857B"
+			]
+			optional: true
+		}
+		{
+			id: "17005357723F9906"
+			x: 14.0d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "planetary_expansion:gravity_generator"
+			}
+			tasks: [
+				{
+					id: "7D3AB8C07AB4EC85"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:gravity_generator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2E2AD7A2FCEA4C00"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"7D966625E8181D02"
+			]
+			optional: true
+		}
+		{
+			id: "791D535667F4CDDA"
+			x: 17.5d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "planetary_expansion:inertial_dampener_core"
+			}
+			tasks: [
+				{
+					id: "537D59EE4EDA4611"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:inertial_dampener_core"
+					}
+				}
+				{
+					id: "10B347B1C8925DA1"
+					type: "item"
+					item: {
+						count: 1
+						id: "planetary_expansion:inertial_dampener_casing"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "07B97E1DE4C8FC3A"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"2221F9B33553227C"
+			]
+			optional: true
+		}
+		{
+			id: "1CC131E6BCD2325F"
+			x: 28.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "planetary_expansion:warp_drive"
+			}
+			tasks: [
+				{
+					id: "2D91D7B6DC4A6418"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7727A49963093CAB"
+					type: "xp_levels"
+					xp_levels: 60
+				}
+			]
+			dependencies: [
+				"34B3ED9F4F4F1439"
+				"71AEB92EE8114803"
+				"11FCC63E1E569D00"
+				"57BA6E623EE4D283"
+				"6866082477232C50"
+				"2F49DC5A3668EBE1"
+				"75784601AFB813C1"
+				"0DB06A40ED7A7539"
+				"46DD06B86ADF001C"
+				"340259AB2B15B684"
+			]
+			min_required_dependencies: 8
+			size: 1.8d
+			shape: "gear"
+			optional: true
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 14.0d
+			y: -3.95d
+			width: 13.9688d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_planetas.png"
+			order: 0
+		}
+	]
+}

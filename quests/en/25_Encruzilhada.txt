@@ -1,0 +1,76 @@
+## Encruzilhada | Crossroads
+@enc_hub | Where Paths Meet
+S Cogwheels, spells, steel and starlight were never meant to stay apart.
+- Each quest around this one is a bridge: it joins two paths and opens as soon as you finish the quests on both ends, even if you did them long ago.
+- The small quests beside each bridge are links to its two ends. Click one to see where it comes from.
+- Cross any 9 bridges to complete the goal at the bottom. The five in the middle column are older bridges and count too.
+@enc_taumico | Thaumic Mechanism
+S A precision mechanism learns to dream of essentia.
+- Create: Thaumaturgy builds essentia into Create parts. This mechanism is the heart of most of its machines.
+- How: research it in the Thaumonomicon. On an assembly line, a Precision Mechanism gets Potentia from a Warded Spout, a thaumium nugget from a Deployer, Machina from a Warded Spout and a press.
+@enc_montador | Arcane Assembler
+S The arcane workbench grows arms of brass.
+- A machine that crafts arcane workbench recipes for you, driven by rotation.
+- How: write an Arcane Formula and insert it. It needs rotation, ingredients and vis from a vis relay; it can use crystals too.
+@enc_sapo | Mail Through the Mirror
+S The package frog found a shortcut that needs no chain.
+- The Mirror Frogport sends packages straight to other Mirror Frogports, with no chain conveyor.
+- How: research it, then infuse a Package Frogport with a mirror. Give it an address like any frogport.
+- Warning: every package takes some Aer vis from a vis relay near the sender and leaves a little flux.
+@enc_latao_forja | Brass Poured Hot
+S Create makes brass with patience. The smeltery pours it by the river.
+- The smeltery alloys brass on its own from molten copper and zinc, and Create parts work as Tinkers' materials.
+- Try it: alloy brass in the smeltery, or build a tool with a brass or andesite alloy part.
+- Check this off once you have done it.
+@enc_trituradores | Twin Crushers
+S Where one ore went in, two come out.
+- In this pack, Create's crushing wheels and Oritech's pulverizer turn cobalt ore into two raw cobalt.
+- How: mine cobalt ore with Silk Touch and crush it.
+@enc_corrente | One Current, Two Grids
+S Brass wire and steel cable carry the very same spark.
+- Create Crafts and Additions and Oritech share the same energy unit, FE.
+- Try it: power an Oritech machine from a Create alternator, or charge Create accumulators from an Oritech generator.
+- Check this off once the current has crossed.
+@enc_titanio | Titanium Doubled
+S The metal of the stars goes through the factory twice as rich.
+- Pulverizing titanium ore in Oritech gives two raw titanium, in this pack.
+- How: mine titanium ore with Silk Touch and run it through the pulverizer.
+@enc_luar | Moonlight in a Basin
+S Grind a piece of the Moon into your own kind of light.
+- Liquid light is brewed in a heated Create mixer from lunar rock, glowstone dust, water and the item of your color.
+- Try it: build a small line that makes liquid light without you, from basin to tank.
+- Check this off once your first batch comes out of the mixer.
+@enc_nucleo | The Light That Drives
+S The same glow that charges your ring can turn a factory.
+- Once assembled, the Central Power Battery keeps nearby Blaze Burners lit and turns a drive under its core that Create machines can use, besides recharging rings and lanterns.
+- Try it: run one machine on the light of your corps.
+- Check this off once it turns.
+@enc_orbita | From the Hangar to Orbit
+S The first ship you built yourself that leaves the sky behind.
+- Create Aeronautics assembles the ship; Create Cosmonautics takes it to space.
+- Try it: assemble a ship with thrusters, bring a helmet and air, and fly it up into deep space.
+- Warning: Cosmonautics is in beta. Back up your world first.
+@enc_porto | A Waystone on Deck
+S Your home can travel, and you can always find your way back to it.
+- Waystones: Sable makes waystones work on assembled vehicles.
+- Try it: place a waystone on your ship, move it and travel to it from somewhere else.
+- Check this off once you have arrived on board.
+@enc_combustivel | Diesel in the Clouds
+S Black gold, burning a thousand blocks above the ground.
+- A diesel engine is compact enough to travel with an airship and turn its propellers.
+- Try it: fly a ship whose propeller runs on diesel. Test close to the ground first.
+- Check this off after a safe flight.
+@enc_aspectos | Reading the Machines
+S Even factory metal remembers what it is made of.
+- In this pack, raw materials from other mods have Thaumaturge aspects: Create zinc, Oritech nickel, cobalt, titanium, lunar rock, Ars source gems and more.
+- Try it: scan five materials from other mods with your thaumometer.
+- Check this off once you have scanned them.
+@enc_masmorra | Light in the Dark
+S A ring bearer in a ruin is no longer just a visitor.
+- Take your ring's flight, shields and constructs into a dungeon.
+- Try it: clear any dungeon while wearing a power ring.
+- Check this off when the last room falls.
+@enc_nove | Nine Bridges, Nine Lights
+S Nine bridges for the nine lights. Whoever crosses them all weaves the paths into one.
+- Goal of your choice: complete any 9 of the 19 bridges in this chapter, whichever you like.
+- Claim your reward and pick a gift.

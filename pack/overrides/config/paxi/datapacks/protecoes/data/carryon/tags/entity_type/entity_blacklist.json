@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "simulated:contraption_diagram",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+## Comida | Create: Food
+@cf_guia | Dinner by Machine
+S If a machine can build a ship, it can build a pie.
+- Create: Food adds hundreds of foods made with Create's machines.
+- Tip: use it with Industrial Kitchen and Create Central Kitchen for longer chains.
+@cf_gordura | Tallow
+S The base of many recipes.
+- Tallow is rendered fat. Many of the mod's recipes use it.
+@cf_biscoito | Shortbread
+S Simple, and the base of the sweeter ones.
+- Shortbread cookies are the base of several desserts, such as the caramel and ganache variants.
+@cf_waffle | Waffles
+S Breakfast, in a factory.
+- Waffles come in plain versions and with several toppings.
+@cf_torta | Custard Tart
+S A shell, a filling, patience.
+- Tarts start from a tart shell and take fillings such as custard, berries or chocolate.
+@cf_conserva | Rations
+S Food that survives a long trip.
+- Pemmican and protein bars are made to travel.
+@cf_sacola | Ration Box
+S Everything in a bag.
+- The cloth sack and the ration box store food in a compact form. Handy before a launch.
+@cf_banquete | A Machine Kitchen
+S A table that fills itself.
+- Make one of the large cakes with your machines.
+- Confirm here when your kitchen is automated.

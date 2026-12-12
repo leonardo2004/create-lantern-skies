@@ -1,0 +1,720 @@
+{
+	id: "72ED7D83A5ACD85D"
+	group: "7B6CFABB884CB868"
+	order_index: 34
+	filename: "artilharia"
+	icon: {
+		count: 1
+		id: "createbigcannons:cannon_mount"
+	}
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "668114AE1C50F353"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createbigcannons:cannon_mount"
+			}
+			tasks: [
+				{
+					id: "53334A786252EE3C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7FFB318547031C33"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"3CC9278295F28B33"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "113C6141D1F96471"
+			x: 3.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "createbigcannons:basin_foundry_lid"
+			}
+			tasks: [
+				{
+					id: "55A2B94B953F6906"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:basin_foundry_lid"
+					}
+				}
+				{
+					id: "74D56302620A68E0"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:casting_sand"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6420F0261F0FF643"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"668114AE1C50F353"
+			]
+		}
+		{
+			id: "70A577743412BBAC"
+			x: 7.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "createbigcannons:cannon_drill"
+			}
+			tasks: [
+				{
+					id: "1E45DAD15F259C93"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_drill"
+					}
+				}
+				{
+					id: "59CC1ADFC1E0D4EB"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_drill_bit"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3143B099018D0C9B"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"113C6141D1F96471"
+			]
+		}
+		{
+			id: "2C6073052CDF7123"
+			x: 10.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "createbigcannons:cannon_builder"
+			}
+			tasks: [
+				{
+					id: "3A2F8E74D4E523A5"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_builder"
+					}
+				}
+				{
+					id: "61CFD5E50E98DAA5"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_welder"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "011A0B77D145B50C"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"70A577743412BBAC"
+			]
+			optional: true
+		}
+		{
+			id: "745C342127C24EE5"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createbigcannons:cannon_mount"
+			}
+			tasks: [
+				{
+					id: "029A0593B6ECE15B"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_mount"
+					}
+				}
+				{
+					id: "776418A70E1C3B67"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_cannon_barrel"
+					}
+				}
+				{
+					id: "7AD7D70595074BF5"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_cannon_chamber"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2D6D7C28D9271FF8"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"668114AE1C50F353"
+			]
+		}
+		{
+			id: "45D1415823FD134F"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createbigcannons:cannon_loader"
+			}
+			tasks: [
+				{
+					id: "38D69D5636608D5F"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_loader"
+					}
+				}
+				{
+					id: "1A1F3A2F402D6C5F"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:ram_head"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6DAE917D1D2F3151"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"745C342127C24EE5"
+			]
+		}
+		{
+			id: "7853D96F82F0E8E7"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createbigcannons:powder_charge"
+			}
+			tasks: [
+				{
+					id: "52AB867FF0249103"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:powder_charge"
+					}
+				}
+				{
+					id: "157ACF1DEFD6480A"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:solid_shot"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0B21695358E06C1B"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"45D1415823FD134F"
+			]
+		}
+		{
+			id: "67BBD2585A95C102"
+			x: 14.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "createbigcannons:he_shell"
+			}
+			tasks: [
+				{
+					id: "65A4BF907E8534DD"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:he_shell"
+					}
+				}
+				{
+					id: "040FF2B85272D890"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:delayed_impact_fuze"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6C94059339D5453E"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"7853D96F82F0E8E7"
+			]
+			optional: true
+		}
+		{
+			id: "71A95D7021008EBA"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createbigcannons:autocannon_ammo_container"
+			}
+			tasks: [
+				{
+					id: "6A6677BA90C68A78"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:autocannon_ammo_container"
+					}
+				}
+				{
+					id: "48E828FAFE0C1714"
+					type: "item"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_autocannon_barrel"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "610E594700A059BD"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"7853D96F82F0E8E7"
+			]
+			optional: true
+		}
+		{
+			id: "3BBC383FFC538BD1"
+			x: 3.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "create_radar:radar_receiver_block"
+			}
+			tasks: [
+				{
+					id: "2B24DECB512AC0F9"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:radar_bearing"
+					}
+				}
+				{
+					id: "5670D9266E7DADDD"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:radar_receiver_block"
+					}
+				}
+				{
+					id: "16C4735A545A651B"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:radar_dish_block"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "007FD786182DD61E"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"668114AE1C50F353"
+			]
+		}
+		{
+			id: "2712F8BFEEFE4C68"
+			x: 7.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "create_radar:monitor"
+			}
+			tasks: [
+				{
+					id: "4F153EC32A09F1DF"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:monitor"
+					}
+				}
+				{
+					id: "271ED6DD2FAD3739"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:data_link"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0BBB3D1B61017BAB"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"3BBC383FFC538BD1"
+			]
+		}
+		{
+			id: "31DD0F6FA1A8CC02"
+			x: 10.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "create_radar:network_filterer"
+			}
+			tasks: [
+				{
+					id: "73F1A0944E4A0D6E"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:network_filterer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7C5B667757FF59DA"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"2712F8BFEEFE4C68"
+			]
+		}
+		{
+			id: "543F491F486EEBC7"
+			x: 14.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "create_radar:auto_yaw_controller"
+			}
+			tasks: [
+				{
+					id: "28B33D5CBBC33497"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:auto_yaw_controller"
+					}
+				}
+				{
+					id: "5580BB4DA490A6D4"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:auto_pitch_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4F56F366B23CB8F8"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"31DD0F6FA1A8CC02"
+				"745C342127C24EE5"
+			]
+		}
+		{
+			id: "7B7D2366F498AA47"
+			x: 3.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create_radar:radar_warning_receiver"
+			}
+			tasks: [
+				{
+					id: "0AD445CB53AA2B48"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:radar_warning_receiver"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "284695166FA47F40"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"3BBC383FFC538BD1"
+			]
+			optional: true
+		}
+		{
+			id: "7E17DBE7D050FD7C"
+			x: 7.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create_radar:identification_transponder"
+			}
+			tasks: [
+				{
+					id: "02E5916AACE872DB"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:identification_transponder"
+					}
+				}
+				{
+					id: "2246C25AAFDC415A"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:ident_filter_item"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "23FE627DA175980C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"2712F8BFEEFE4C68"
+			]
+			optional: true
+		}
+		{
+			id: "58E24E22A4028C14"
+			x: 10.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create_radar:sky_radar"
+			}
+			tasks: [
+				{
+					id: "75FE25BF0C1B08E2"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:sky_radar"
+					}
+				}
+				{
+					id: "20219701EF9C71DA"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:plane_radar"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "30338F762F525650"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"3BBC383FFC538BD1"
+			]
+			optional: true
+		}
+		{
+			id: "124A3F3BAAA4526F"
+			x: 14.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create_radar:jammer"
+			}
+			tasks: [
+				{
+					id: "635A3F351C91437D"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:jammer"
+					}
+				}
+				{
+					id: "2D187FCA2CFBFCA4"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:directional_jammer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "27BF7B29FEEF74D4"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"58E24E22A4028C14"
+			]
+			optional: true
+		}
+		{
+			id: "0C58AD1D023B85B3"
+			x: 17.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create_radar:sonar_sensor"
+			}
+			tasks: [
+				{
+					id: "1A6F7896FE83E2E6"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:sonar_sensor"
+					}
+				}
+				{
+					id: "35501F179DF01E8B"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:sonar_bearing"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5089463EB366FCC3"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"3BBC383FFC538BD1"
+				"4182047DC6567BBF"
+			]
+			optional: true
+		}
+		{
+			id: "28A4B16A86DE68C0"
+			x: 17.5d
+			y: 1.125d
+			icon: {
+				count: 1
+				id: "create_radar:radar_dish_block"
+			}
+			tasks: [
+				{
+					id: "10AEDBDE928A147E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "389364F9CE9A34B3"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+			dependencies: [
+				"543F491F486EEBC7"
+				"7853D96F82F0E8E7"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 8.75d
+			y: -3.95d
+			width: 15.2812d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_artilharia.png"
+			order: 0
+		}
+	]
+}

@@ -1,0 +1,50 @@
+## Cozinha | Kitchen and Farm
+@coz_faca | Kitchen Knife
+S The first step of a feast fits on a flint blade.
+- Knives harvest straw from grass and get extra cuts from animals.
+- How: flint plus a stick.
+@coz_palha | Straw
+S What is left over from the harvest keeps half the farm going.
+- Cut grass, wheat or rice with the knife.
+@coz_tabua | Cutting Board
+S Cooking starts with cutting properly.
+- Cuts ingredients.
+- How: place the item and click it with the right tool.
+@arq_cozinha | Pot on the Fire
+S The smell from the pot says the base has become a home.
+- The cooking pot makes meals worth far more than plain food.
+- How: it needs heat underneath, such as a campfire or stove. Dishes need a bowl to be served.
+@coz_fogao | Stove
+S Tamed fire, in the right place.
+- The stove heats the pot. The skillet cooks next to a heat source, even in your hand.
+@coz_composto | Rich Soil
+S A good harvest is built underground.
+- Compost turns into rich soil over time, and crops grow better on it.
+- Tip: sunlight, water and nearby mushrooms speed it up.
+@coz_cultivos | New Crops
+S The world hides seasonings for those who leave the path.
+- Wild onions, cabbages, tomatoes and rice grow around the world.
+- Tip: rice grows in shallow water; tomatoes climb ropes. Right-click harvesting replants on its own.
+@coz_automacao | Industrial Kitchen
+S What if dinner got ready while you mined?
+- With Create: Central Kitchen, Create machines work with the kitchen.
+- Tip: use arms, deployers and belts. Check this off after automating one recipe.
+@coz_torta | Apple Pie
+S Let it cool on the windowsill, if you can wait.
+- A dessert you can set on the table and slice.
+- Tip: see the recipe in EMI with the R key.
+@coz_ensopado | Beef Stew
+S Thick, warm and able to get a tired miner back up.
+- Pot food, good for long expeditions.
+- Tip: see the recipe in EMI with the R key.
+@coz_banquete | Feast
+S Food like this is meant to be shared.
+- A large dish to share with your team.
+- Tip: see the recipe in EMI with the R key.
+@coz_armario | Pantry
+S Every ingredient in its place.
+- Cabinets hold your pantry; the basket picks up dropped items.
+@mestre_cozinha | Full Table
+S From seed to plate, the kitchen is yours.
+- Goal of your choice: complete any 4 of the 8 quests connected here.
+- Grow, cook or automate.

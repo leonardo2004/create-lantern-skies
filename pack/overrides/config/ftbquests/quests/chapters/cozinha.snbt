@@ -1,0 +1,400 @@
+{
+	id: "584452F6A0F11347"
+	group: "32DE4A75B9F69180"
+	order_index: 24
+	filename: "cozinha"
+	icon: {
+		count: 1
+		id: "farmersdelight:cooking_pot"
+	}
+	default_quest_shape: "pentagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "2D7C21F2EA8BBF2A"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "farmersdelight:flint_knife"
+			}
+			tasks: [
+				{
+					id: "4DBD8EC974A7E718"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:flint_knife"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7C3317A04FFD9DDB"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "5AE74E6AA1C2BCC3"
+			x: 1.75d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "farmersdelight:straw"
+			}
+			tasks: [
+				{
+					id: "07BE503F7EE9462B"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:straw"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "059DD3F88FAA40F9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"2D7C21F2EA8BBF2A"
+			]
+		}
+		{
+			id: "66D1006F850E65BF"
+			x: 1.75d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "farmersdelight:cutting_board"
+			}
+			tasks: [
+				{
+					id: "03595216DC16D79A"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "33B8373E3CB98E09"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "6D0E16BD3D0755B1"
+			x: 3.5d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "farmersdelight:cooking_pot"
+			}
+			tasks: [
+				{
+					id: "3BDC5DFA4E000785"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "08B2ECFB90EA8A88"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "680660C43E9FA442"
+			x: 5.25d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "farmersdelight:stove"
+			}
+			tasks: [
+				{
+					id: "0D350EB45A41A29C"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+				}
+				{
+					id: "16970B513196F61C"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "526E11C274972A3B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"6D0E16BD3D0755B1"
+			]
+		}
+		{
+			id: "3511595D0E74B2DF"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "farmersdelight:organic_compost"
+			}
+			tasks: [
+				{
+					id: "42904057415729E1"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "442E3510D062BC53"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "290BBAD18C504B14"
+			x: 5.25d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "farmersdelight:tomato"
+			}
+			tasks: [
+				{
+					id: "426A2FBEF6B2CC56"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0D770508A263AF8E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "4C2613D04610D87F"
+			x: 7.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "create:mechanical_arm"
+			}
+			tasks: [
+				{
+					id: "21450B0B047FE90C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "227DA763AFA4C472"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			dependencies: [
+				"680660C43E9FA442"
+			]
+		}
+		{
+			id: "159A6D21710FB36F"
+			x: 1.75d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "farmersdelight:apple_pie"
+			}
+			tasks: [
+				{
+					id: "0EBCD9FDA092E885"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:apple_pie"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "467A784B89134364"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "07BB10A70CE2B196"
+			x: 3.5d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "farmersdelight:beef_stew"
+			}
+			tasks: [
+				{
+					id: "127F8115932D732C"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "26FBD3A55D0157AD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "730D0D74B07F1F8F"
+			x: 5.25d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "farmersdelight:roast_chicken_block"
+			}
+			tasks: [
+				{
+					id: "3EF9C9DD59122B3E"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:roast_chicken_block"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1DF5E73B45649CEB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "253DBDAEB3534034"
+			x: 0.0d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "farmersdelight:oak_cabinet"
+			}
+			tasks: [
+				{
+					id: "6E6F46363C04E465"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:oak_cabinet"
+					}
+				}
+				{
+					id: "20CD06E783EDEAFA"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:wooden_basket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "65FCA26B44BD422C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "203152FA9845FAAD"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "farmersdelight:apple_pie"
+			}
+			tasks: [
+				{
+					id: "0E8EEE1068D2DF7D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "708EFA680D7C5FF8"
+					type: "choice"
+					table_id: 5775135367715554659L
+				}
+			]
+			dependencies: [
+				"6D0E16BD3D0755B1"
+				"680660C43E9FA442"
+				"3511595D0E74B2DF"
+				"290BBAD18C504B14"
+				"159A6D21710FB36F"
+				"07BB10A70CE2B196"
+				"730D0D74B07F1F8F"
+				"4C2613D04610D87F"
+			]
+			min_required_dependencies: 4
+			size: 1.8d
+			shape: "gear"
+			optional: true
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 5.45d
+			y: -3.2d
+			width: 12.0938d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_cozinha.png"
+			order: 0
+		}
+	]
+}

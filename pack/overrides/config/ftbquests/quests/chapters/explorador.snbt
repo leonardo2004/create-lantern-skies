@@ -1,0 +1,640 @@
+{
+	id: "155D00213229EE1E"
+	group: "32DE4A75B9F69180"
+	order_index: 21
+	filename: "explorador"
+	icon: {
+		count: 1
+		id: "naturescompass:naturescompass"
+	}
+	default_quest_shape: "pentagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "32518B960C0947F3"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "naturescompass:naturescompass"
+			}
+			tasks: [
+				{
+					id: "6BFB2D4F53B51C0F"
+					type: "item"
+					item: {
+						count: 1
+						id: "naturescompass:naturescompass"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2356DEA212E8B1E6"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "15622BA440C643AA"
+			x: 1.75d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "explorerscompass:explorerscompass"
+			}
+			tasks: [
+				{
+					id: "63E54DA67CF9C89A"
+					type: "item"
+					item: {
+						count: 1
+						id: "explorerscompass:explorerscompass"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "05ABDD299A46709B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "7DB737FF7873D201"
+			x: 1.75d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:bell"
+			}
+			tasks: [
+				{
+					id: "724DD72AA25FE0DA"
+					type: "structure"
+					structure: "#minecraft:village"
+				}
+			]
+			rewards: [
+				{
+					id: "0F3CBA78DC0AC3C0"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:warp_stone"
+					}
+				}
+			]
+		}
+		{
+			id: "345655FBF566B7DA"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "waystones:waystone"
+			}
+			tasks: [
+				{
+					id: "4EE7C632B1373E18"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1CFDE6A19AA1F7E5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "656C6310004BAB0E"
+			x: 5.25d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "waystones:warp_scroll"
+			}
+			tasks: [
+				{
+					id: "4C6D4356586F77D6"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:warp_scroll"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "125A0E1835C77089"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"345655FBF566B7DA"
+			]
+		}
+		{
+			id: "41EDE68FB5BB5289"
+			x: 3.5d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "minecraft:chest"
+			}
+			tasks: [
+				{
+					id: "3BC9D41899061BBE"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0137EB8B5405DA4C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "473E23419438464A"
+			x: 5.25d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "artifacts:everlasting_beef"
+			}
+			tasks: [
+				{
+					id: "3A653376FAD79E9E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "68FDC3A6EE7B159C"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"41EDE68FB5BB5289"
+			]
+		}
+		{
+			id: "4B2EA3E7ECD4F38E"
+			x: 1.75d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "minecraft:rail"
+			}
+			tasks: [
+				{
+					id: "1A917908B9FCD2D7"
+					type: "structure"
+					structure: "#minecraft:mineshaft"
+				}
+			]
+			rewards: [
+				{
+					id: "24ABB1F98B7216D6"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "519E02FBA5B4AB6F"
+			x: 3.5d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "minecraft:mossy_cobblestone"
+			}
+			tasks: [
+				{
+					id: "349672EACC925920"
+					type: "structure"
+					structure: "betterdungeons:zombie_dungeon"
+				}
+			]
+			rewards: [
+				{
+					id: "47C5CDDAE896B72E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "4D4FF95F72D9BEF3"
+			x: 3.5d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "minecraft:prismarine"
+			}
+			tasks: [
+				{
+					id: "31FAF52A54A7A499"
+					type: "structure"
+					structure: "betteroceanmonuments:ocean_monument"
+				}
+			]
+			rewards: [
+				{
+					id: "02E2988154D2AF3D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "3D9087FEB68F6EB7"
+			x: 5.25d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "minecraft:ender_eye"
+			}
+			tasks: [
+				{
+					id: "133ED3486BA667F6"
+					type: "structure"
+					structure: "betterstrongholds:stronghold"
+				}
+			]
+			rewards: [
+				{
+					id: "7F999282AAE70C8F"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					count: 3
+				}
+			]
+			dependencies: [
+				"519E02FBA5B4AB6F"
+			]
+		}
+		{
+			id: "63015E317920F2CA"
+			x: 1.75d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "minecraft:obsidian"
+			}
+			tasks: [
+				{
+					id: "357D9F78827849AE"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+			]
+			rewards: [
+				{
+					id: "395FD0C55447B5F9"
+					type: "item"
+					item: {
+						count: 1
+						id: "comforts:sleeping_bag_red"
+					}
+				}
+			]
+		}
+		{
+			id: "38E4F65C4B5B6001"
+			x: 3.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "minecraft:nether_bricks"
+			}
+			tasks: [
+				{
+					id: "032268D470CFE3EE"
+					type: "structure"
+					structure: "betterfortresses:fortress"
+				}
+			]
+			rewards: [
+				{
+					id: "75AEBA6B794242F1"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"63015E317920F2CA"
+			]
+		}
+		{
+			id: "0208C83504006F56"
+			x: 3.5d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "minecraft:sculk"
+			}
+			tasks: [
+				{
+					id: "4773E924AA113D49"
+					type: "structure"
+					structure: "minecraft:ancient_city"
+				}
+			]
+			rewards: [
+				{
+					id: "5F979AFDEFA95516"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			optional: true
+		}
+		{
+			id: "55744148A66D0C75"
+			x: 7.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "minecraft:end_stone"
+			}
+			tasks: [
+				{
+					id: "4CCC3483AACBEB23"
+					type: "dimension"
+					dimension: "minecraft:the_end"
+				}
+				{
+					id: "0C952401269BEAD8"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:end_stone"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3B4BB5514A5A05B7"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4AD9F3AAC1336412"
+					type: "choice"
+					table_id: 7349962301349827449L
+				}
+			]
+			dependencies: [
+				"3D9087FEB68F6EB7"
+			]
+		}
+		{
+			id: "0CC75A130258347A"
+			x: 0.0d
+			y: 9.0d
+			icon: {
+				count: 1
+				id: "minecraft:crossbow"
+			}
+			tasks: [
+				{
+					id: "15DEAD6D9755BFC3"
+					type: "structure"
+					structure: "minecraft:pillager_outpost"
+				}
+			]
+			rewards: [
+				{
+					id: "7D843039CD4DF328"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			optional: true
+		}
+		{
+			id: "358EAA3DF7694318"
+			x: 1.75d
+			y: 9.0d
+			icon: {
+				count: 1
+				id: "minecraft:dark_oak_log"
+			}
+			tasks: [
+				{
+					id: "3112E2BC207D7B38"
+					type: "structure"
+					structure: "minecraft:mansion"
+				}
+			]
+			rewards: [
+				{
+					id: "5D5DD901564B36C1"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			optional: true
+		}
+		{
+			id: "28BEF62D1B0B29AC"
+			x: 3.5d
+			y: 9.0d
+			icon: {
+				count: 1
+				id: "minecraft:gilded_blackstone"
+			}
+			tasks: [
+				{
+					id: "159378BB133C0C7D"
+					type: "structure"
+					structure: "minecraft:bastion_remnant"
+				}
+			]
+			rewards: [
+				{
+					id: "71B79491B5A5C2C3"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			optional: true
+		}
+		{
+			id: "5073BCE7361E485D"
+			x: 5.25d
+			y: 9.0d
+			icon: {
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			tasks: [
+				{
+					id: "63F7B9F09089C8B6"
+					type: "structure"
+					structure: "minecraft:trial_chambers"
+				}
+			]
+			rewards: [
+				{
+					id: "733348380D1417D9"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			optional: true
+		}
+		{
+			id: "002D2454E543849D"
+			x: 7.0d
+			y: 9.0d
+			icon: {
+				count: 1
+				id: "minecraft:purpur_block"
+			}
+			tasks: [
+				{
+					id: "2E08B6260EF6F5AF"
+					type: "structure"
+					structure: "minecraft:end_city"
+				}
+			]
+			rewards: [
+				{
+					id: "7943A23A100C2EE5"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			optional: true
+		}
+		{
+			id: "77DEEE87C3F185E7"
+			x: 10.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "minecraft:filled_map"
+			}
+			tasks: [
+				{
+					id: "60A6B5990E55C69C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "135905853FA64B83"
+					type: "choice"
+					table_id: 8847229365351093847L
+				}
+			]
+			dependencies: [
+				"7DB737FF7873D201"
+				"4B2EA3E7ECD4F38E"
+				"519E02FBA5B4AB6F"
+				"4D4FF95F72D9BEF3"
+				"38E4F65C4B5B6001"
+				"0208C83504006F56"
+				"0CC75A130258347A"
+				"358EAA3DF7694318"
+				"28BEF62D1B0B29AC"
+				"5073BCE7361E485D"
+				"002D2454E543849D"
+			]
+			min_required_dependencies: 6
+			size: 1.8d
+			shape: "gear"
+			optional: true
+		}
+		{
+			id: "7B1FA71EB2140807"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "ribbits:swamp_lantern"
+			}
+			tasks: [
+				{
+					id: "73222BD7396BC934"
+					type: "item"
+					item: {
+						count: 1
+						id: "ribbits:mossy_oak_planks"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "571E3282E2210BC5"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"32518B960C0947F3"
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "1BC3E17EFF3C62D6"
+			linked_quest: "77E9DBDB70524F58"
+			x: 6.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				74A8324F51C4C7C3: false
+			}
+		}
+		{
+			id: "78DAEF8002C87766"
+			linked_quest: "19006C74DFCDD2A7"
+			x: 1.3d
+			y: 3.0d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				095853B2F9FAFC5B: false
+			}
+		}
+	]
+	images: [
+		{
+			x: 5.45d
+			y: -3.2d
+			width: 7.9688d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_explorador.png"
+			order: 0
+		}
+	]
+}

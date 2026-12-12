@@ -1,0 +1,54 @@
+## Oficina | Aero Workshop
+@ao_guia | More Than Balloons
+S Lift is only half of flying.
+- Create Propulsion adds thrusters, wings and engines for Aeronautics ships. Create: Aeroworks adds control desks and modules, and Aeronautics Camera Sync tilts the camera with your ship.
+- Tip: finish Takeoff first. These quests build on a ship that already flies.
+@ao_propulsor | Thruster
+S Push, rather than float.
+- The thruster pushes a ship in the direction it faces. It takes fluid fuel through its inputs, and larger thrusters have more of them.
+@ao_combustivel | Thruster Fuel
+S What goes into the tank decides how hard it pushes.
+- Turpentine is the mod's own fuel, and pine resin is its raw material.
+- Thrusters also burn fuels from Diesel Generators and TFMG, such as diesel, gasoline, ethanol, biodiesel, kerosene and naphtha. Each has its own thrust and consumption multipliers.
+- This pack adds Blazing Blood to the list, as a better fuel than lava is for rockets.
+@ao_solido | Solid Fuel Thruster
+S No pump, no pipes.
+- The solid fuel thruster burns coal, charcoal, logs, planks, wooden doors, fences, slabs, stairs and trapdoors, and blaze cakes.
+- Tip: the burner blocks use the same fuels.
+@ao_vetorial | Vector Thruster
+S A thruster that can point.
+- The vector thruster needs a vector core and is powered with FE. A liquid vector thruster burns fluid fuel instead.
+@ao_rcs | RCS Thrusters
+S Small nudges for a precise ship.
+- There is a single RCS thruster and a full RCS thruster. Hydrazine boosts both of them.
+@ao_asas | Wings
+S A shape that lifts when moved.
+- Wings and symmetric wings give lift as the ship moves. Copycat versions come in several sizes.
+@ao_stirling | Stirling Engine
+S Heat in, rotation out.
+- The Stirling engine takes heat from a solid fuel burner or from a liquid burner.
+- Tip: New Age has its own Stirling engine, powered by heat systems.
+@ao_cabine | Control Desk
+S A place to sit and drive.
+- Control desks and stands give sockets for control modules. Right click an empty hand to take control and press Escape to let go.
+- When several desks touch they can be controlled together. Only one player can control a deck at a time.
+@ao_modulos | Control Modules
+S Joysticks, throttles and yokes.
+- Right click a socket with a module to mount it. Smaller modules also fit into larger sockets. A wrench removes modules, and they keep their settings.
+- Each direction transmits on its own redstone link frequency, and the power matches how far the control is moved.
+@ao_servo | Servos
+S A motor that knows an angle.
+- Mechanical servos rotate to an angle proportional to the redstone signal. Right click to set the range.
+- The stepper servo does the same job in steps.
+@ao_giroscopio | Aeroworks Gyroscope
+S Steady, with another mod's help.
+- Aeroworks adds its own gyroscope next to the one from Aeronautics.
+@ao_camera | Camera Tilt
+S The horizon moves, and so does your view.
+- Aeronautics Camera Sync adds a dynamic camera tilt for ships from Create Aeronautics.
+- Tip: it has a configuration screen in the mod list. Change the options there if the tilt feels like too much.
+- Confirm here when you have flown with it.
+@ao_piloto | Test Pilot
+S Thrust, controls and a steady hand.
+- A ship with thrusters, a control desk with modules and RCS thrusters for fine control.
+- Confirm here when you have flown it.

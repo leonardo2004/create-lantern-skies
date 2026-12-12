@@ -1,0 +1,482 @@
+{
+	id: "16C797FB26475D39"
+	group: "32DE4A75B9F69180"
+	order_index: 30
+	filename: "abismo"
+	icon: {
+		count: 1
+		id: "create_submarine:ballast_tank"
+	}
+	default_quest_shape: "pentagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "4182047DC6567BBF"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create_submarine:ballast_tank"
+			}
+			tasks: [
+				{
+					id: "6FC4F827DD112CCC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "756C054BAA62582F"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"552C18957E5E2248"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "55BB06D217C28715"
+			x: 3.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "create_submarine:diving_chestplate"
+			}
+			tasks: [
+				{
+					id: "61CD297EF01A4D26"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:copper_diving_helmet"
+					}
+				}
+				{
+					id: "002B6494FD3A88CA"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:diving_chestplate"
+					}
+				}
+				{
+					id: "473CB23E206D9373"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:diving_leggings"
+					}
+				}
+				{
+					id: "0F1F2A6EE82DD510"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:copper_diving_boots"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1D0CA12DB00F51D0"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"4182047DC6567BBF"
+			]
+		}
+		{
+			id: "7A1143A26DA7935B"
+			x: 7.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "create_submarine:electrolyzer"
+			}
+			tasks: [
+				{
+					id: "28AE8A010F48AFD7"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:electrolyzer"
+					}
+				}
+				{
+					id: "5182CFB594D9995C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:oxygene_diffuser"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "498EF8FFD7494A1B"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"55BB06D217C28715"
+			]
+		}
+		{
+			id: "31A9672677B0A724"
+			x: 10.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "create_submarine:decompression_chamber"
+			}
+			tasks: [
+				{
+					id: "2333203BE2860DFC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:decompression_chamber"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7326CF9FBB6BD3C5"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"7A1143A26DA7935B"
+			]
+			optional: true
+		}
+		{
+			id: "0F7A12D47120B544"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create_submarine:pressure_goggles"
+			}
+			tasks: [
+				{
+					id: "4629219FEBB8B8E1"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:pressure_goggles"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35DEEAC298FA3253"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"4182047DC6567BBF"
+			]
+		}
+		{
+			id: "4443321A32C283BA"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create_submarine:industrial_alarm"
+			}
+			tasks: [
+				{
+					id: "5715CC3002918E83"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:industrial_alarm"
+					}
+				}
+				{
+					id: "0C39D709FB990E03"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:barometer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "775E372C1209B30E"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"0F7A12D47120B544"
+			]
+		}
+		{
+			id: "07E31ED5A4DB90F2"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create_submarine:iron_pressurizer"
+			}
+			tasks: [
+				{
+					id: "1B294DDC09BE25BA"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:copper_pressurizer"
+					}
+					count: 4L
+				}
+				{
+					id: "27848BD44D9EC5A8"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:iron_pressurizer"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "144436C5D0AAD642"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"0F7A12D47120B544"
+			]
+		}
+		{
+			id: "3B4FD8CBED54C277"
+			x: 3.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "create_submarine:ballast_tank"
+			}
+			tasks: [
+				{
+					id: "71961FCDDF07186E"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:ballast_tank"
+					}
+				}
+				{
+					id: "074972911FFCBE86"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:ballast_vent"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "42FA137D822113BF"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"07E31ED5A4DB90F2"
+			]
+		}
+		{
+			id: "03906B6D128DA5C5"
+			x: 7.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "create_submarine:submarine_propeller"
+			}
+			tasks: [
+				{
+					id: "0EB6D26CDA228622"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:submarine_propeller"
+					}
+					count: 4L
+				}
+				{
+					id: "795317A2ACEFB2D8"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:water_thruster"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "62DFC7F3A04E2BC6"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"3B4FD8CBED54C277"
+			]
+		}
+		{
+			id: "1F7991E84A2AB05E"
+			x: 10.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "create_submarine:command_sub"
+			}
+			tasks: [
+				{
+					id: "69539BFC8842EA2F"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:command_sub"
+					}
+				}
+				{
+					id: "57A9EDD52F39739C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:pump_controller"
+					}
+				}
+				{
+					id: "3DAD87BCE0532A19"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:sonar"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4A963A22CC3874E2"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"03906B6D128DA5C5"
+			]
+		}
+		{
+			id: "662A41180E830355"
+			x: 3.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create_high_seas:white_sail"
+			}
+			tasks: [
+				{
+					id: "6B40D5D124724332"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_high_seas:white_sail"
+					}
+					count: 2L
+				}
+				{
+					id: "512DC094D00895D6"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_high_seas:rudder"
+					}
+				}
+				{
+					id: "2D216FAAFE6BE239"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_high_seas:wind_vane"
+					}
+				}
+				{
+					id: "66230BFB315B046C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_high_seas:anchor"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0506C9B88724673B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"4182047DC6567BBF"
+			]
+			optional: true
+		}
+		{
+			id: "1357252ED6373A96"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create_submarine:ballast_tank"
+			}
+			tasks: [
+				{
+					id: "03BCF1A45C745F6D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "12BA537F6C6C14E7"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+			dependencies: [
+				"1F7991E84A2AB05E"
+				"7A1143A26DA7935B"
+				"07E31ED5A4DB90F2"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 7.0d
+			y: -3.95d
+			width: 12.2812d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_abismo.png"
+			order: 0
+		}
+	]
+}

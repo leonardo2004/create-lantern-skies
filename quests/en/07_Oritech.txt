@@ -1,0 +1,88 @@
+## Oritech | Oritech: The Factory
+@ori_niquel | Nickel
+S A pale metal, common and indispensable, opens the door to a new technology.
+- Oritech is a mod of electric machines. Nickel shows up in almost everything early on.
+- How: mine and smelt it. Also gather copper, iron, coal and a little gold, redstone and diamond.
+- Warning: new ores only generate in unexplored terrain. In an old world, travel beyond the area you have visited.
+@ori_aco | Steel and Coils
+S Tough and magnetic: the base of an electric factory.
+- Steel and magnetic coils are the foundation of the machines.
+- How: early on, steel comes from iron plus coal on a crafting table. The coil uses nickel and steel.
+- Tip: with Create, a heated mixer makes steel from iron plus coal dust.
+@ori_gerador | First Current
+S It coughs, warms up and then the lights come on.
+- Burns furnace fuel and makes 32 RF/t.
+- How: nickel, copper, 2 coils and a furnace.
+- Tip: one is enough to start with. Build more when machines stall.
+@ori_cabos | Cables and Wrench
+S Energy that stays put is useless.
+- Cables carry energy; the wrench configures connections.
+- How: cables use electrum. Click the end of a cable with the wrench to connect or disconnect it; sneak and click to pick it up.
+@ori_motor | Motors
+S The muscle of every machine still to come.
+- Almost every machine takes motors.
+- How: nickel, steel and coils on a crafting table. Later the assembler is cheaper.
+@ori_triturador | Doubling Ores
+S Why settle for one ingot when the same rock can give more?
+- The pulverizer turns ore into dust and yields more than direct smelting.
+- Tip: it is the first machine worth leaving on all the time. It also crushes Create zinc.
+@ori_minerios | Every Ore Counts
+S The pulverizer is no longer picky.
+- The pulverizer and grinder now take the ores of the other mods too: titanium, cobalt, lithium, thorium, nitrate, cerulean crystal, raw cinnabar and raw zinc.
+- Raw titanium, lithium and zinc become crushed ore plus nuggets (1.33 ingots); the grinder adds a byproduct on top.
+@ori_fornalha | Powered Furnace
+S Silent, clean and with no piles of coal.
+- Smelts using energy. Optional comfort, but handy next to the pulverizer.
+@ori_nucleos | Machine Cores
+S Some machines are bigger than the block they live in.
+- Some machines only work with cores around them.
+- How: click the machine to see the marked spots, or click it while holding a core to place it.
+- Tip: better cores do not speed anything up. They unlock more addons.
+@ori_fundicao | Alloys at Scale
+S Two materials go in, one alloy comes out.
+- The Oritech foundry uses much less material than the crafting table.
+- How: electrum is gold plus redstone; adamant is diamond plus nickel; steel is iron plus coal dust.
+- Tip: it makes Create brass from copper plus zinc without a blaze.
+@ori_adamantina | Adamant
+S As hard as the name promises.
+- An alloy needed for the assembler.
+- How: diamond plus nickel in the foundry or in a heated Create mixer.
+@ori_montador | The Assembler
+S The machine that helps build the other machines.
+- Assembles components on its own in a 2x2 grid, using less material than the crafting table.
+- How: it uses crafters, a blast furnace, motors and adamant.
+- Tip: ingredient order does not matter.
+@ori_centrifuga | Centrifuge
+S Spin fast enough and things reveal what they are made of.
+- Separates and converts materials. It is the door to carbon, plastic and oil.
+- Tip: there is a starter recipe with bottles, copper, motors and iron blocks. For fluids, install the fluid addon.
+@ori_carbono | Carbon Fiber
+S Black strands, light and almost impossible to break.
+- Used in advanced components.
+- How: centrifuge coal dust.
+@ori_plastico | Plastic
+S From wheat or from oil, the age of polymers has arrived.
+- There are two routes; pick the one that suits your base.
+- How (biological): centrifuge packed wheat with water and then the raw biopolymer with water.
+- How (oil): refine oil into naphtha, centrifuge it with sand and smelt the resin.
+@ori_processador | Processing Unit
+S A tiny brain on a board.
+- The brain of the better machines.
+- How: plastic, carbon fiber, electrum and redstone in the assembler.
+@ori_addons | Machine Addons
+S Every slot is a decision: go fast or save power.
+- Addons are blocks that improve a machine: speed, efficiency and other features.
+- How: attach them to the marked spots and click the machine. Blue means connected; pink means disconnected.
+- Tip: the extender opens more spots, limited by the quality of your cores.
+@ori_bateria | Basic Battery
+S Energy you can hold in your hand.
+- An energy storage component.
+- How: plastic, electrum and steel.
+@ori_logistica | Item Transport
+S A good factory never asks you to carry anything.
+- Pipes connect machines and chests.
+- Warning: item pipes store nothing. Set the end to extract from the inventory; funnels cannot push into them.
+@ori_biocombustivel | Green Power
+S What the farm throws away comes back as electricity.
+- Burns biomass from 64 RF/t. Great next to an automatic farm.
+- How: it uses biosteel and a flux gate, so come back after the lasers.

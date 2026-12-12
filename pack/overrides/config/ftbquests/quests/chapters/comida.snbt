@@ -1,0 +1,272 @@
+{
+	id: "178DF4064F044E35"
+	group: "32DE4A75B9F69180"
+	order_index: 36
+	filename: "comida"
+	icon: {
+		count: 1
+		id: "createfood:waffle"
+	}
+	default_quest_shape: "pentagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "162AE67DCE5DA918"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createfood:waffle"
+			}
+			tasks: [
+				{
+					id: "518D07399830F8AD"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "36BF8477C73B0A87"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"4C2613D04610D87F"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "516CF4679F5BF854"
+			x: 3.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "createfood:tallow"
+			}
+			tasks: [
+				{
+					id: "1D2B52C79BE0EE81"
+					type: "item"
+					item: {
+						count: 1
+						id: "createfood:tallow"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2A662F8EA9624ADD"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"162AE67DCE5DA918"
+			]
+		}
+		{
+			id: "5D5F69337D0B5614"
+			x: 7.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "createfood:shortbread_cookie"
+			}
+			tasks: [
+				{
+					id: "66B52858315421DC"
+					type: "item"
+					item: {
+						count: 1
+						id: "createfood:shortbread_cookie"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "22D7E9F2AAD72CA0"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"162AE67DCE5DA918"
+			]
+		}
+		{
+			id: "5F308E1776AE84BE"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createfood:waffle"
+			}
+			tasks: [
+				{
+					id: "64673744B29D2EB1"
+					type: "item"
+					item: {
+						count: 1
+						id: "createfood:waffle"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7D8E93B1459B5DF4"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"162AE67DCE5DA918"
+			]
+		}
+		{
+			id: "67B3B92096FAF94D"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createfood:custard_tart"
+			}
+			tasks: [
+				{
+					id: "4F56D374558A4516"
+					type: "item"
+					item: {
+						count: 1
+						id: "createfood:custard_tart"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "67936E53EDCD0A2D"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"5D5F69337D0B5614"
+			]
+		}
+		{
+			id: "35586BA533C21372"
+			x: 3.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "createfood:pemmican"
+			}
+			tasks: [
+				{
+					id: "300799533A52EF51"
+					type: "item"
+					item: {
+						count: 1
+						id: "createfood:pemmican"
+					}
+				}
+				{
+					id: "379FCF3C16EF8700"
+					type: "item"
+					item: {
+						count: 1
+						id: "createfood:protein_bar"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "611BE414D63F41DF"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"516CF4679F5BF854"
+			]
+		}
+		{
+			id: "4880444C474C1350"
+			x: 7.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "createfood:ration_box"
+			}
+			tasks: [
+				{
+					id: "57227DFABF0DDAD2"
+					type: "item"
+					item: {
+						count: 1
+						id: "createfood:ration_box"
+					}
+				}
+				{
+					id: "2D4F8F52110C03AB"
+					type: "item"
+					item: {
+						count: 1
+						id: "createfood:cloth_sack"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "723AB16B8B63BC31"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"35586BA533C21372"
+			]
+		}
+		{
+			id: "55572CAAE7D43733"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createfood:apple_cream_cake"
+			}
+			tasks: [
+				{
+					id: "458E92ACB2184781"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "012B6FA46ACE6060"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+			dependencies: [
+				"67B3B92096FAF94D"
+				"5F308E1776AE84BE"
+				"4880444C474C1350"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 5.25d
+			y: -3.95d
+			width: 9.6562d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_comida.png"
+			order: 0
+		}
+	]
+}

@@ -1,0 +1,105 @@
+## Arcanista | Ars Nouveau
+@arc_inicio | The Call of Magic
+S The world has a current nobody can see. Some learn to pull on it.
+- There are two schools here. In Ars you assemble your own spells; in Iron's (another chapter) you collect ready-made ones. Take one or both.
+- Check this off to begin.
+@ars_caderno | Worn Notebook
+S The first pages are worn: someone walked this road before you.
+- It is the in-game Ars guide. Consult it often.
+- How: a book plus lapis lazuli.
+@arc_ars | First Spellbook
+S The right words, in the right order, and the air obeys.
+- A spell combines a Form (how it is cast), an Effect (what happens) and optional Augments.
+- How: the notebook or a book, plus an iron shovel, pickaxe, axe and sword.
+- Tip: every glyph raises the mana cost.
+@ars_mesa | Learning Glyphs
+S Every glyph is a new word in your vocabulary.
+- New glyphs widen what your magic can do.
+- How: use your spellbook on the scribe's table, choose the glyph, drop the requested items on it and pay with experience. Use the new glyph to learn it.
+@ars_imbuir | Source Gems
+S Magic needs matter to live in too.
+- Source is the magical energy of Ars machines.
+- How: make the imbuement chamber with archwood planks and gold. Put in amethyst or lapis lazuli to turn it into a source gem.
+- Tip: archwood trees are colorful and grow in forests of their own.
+@ars_jarra | Storing Source
+S Whoever saves a little every day never runs short at ritual time.
+- Jars store source. The imbuement chamber draws from nearby jars and gets faster.
+@ars_gerar | Generating Source
+S Nature overflows with energy. You only need to know where to put the bucket.
+- Sourcelinks produce source and send it to nearby jars.
+- How: the agronomic one feeds on plants and trees growing within 15 blocks. There is also the volcanic one, which burns fuel.
+- Tip: magical plants give bonuses.
+@ars_pedestais | Essences
+S Fire, water, earth and air can be harvested like any fruit.
+- With items on nearby pedestals, the chamber makes essences, which many glyphs use.
+- Tip: the items on the pedestals are not consumed.
+@arc_aparato | Enchanting Apparatus
+S In the middle, the object. Around it, the offerings. Then, the light.
+- The ritual workbench of Ars: it makes equipment, helpers and enchantments.
+- How: put the arcane core under it and pedestals with the ingredients within 3 blocks. Click the apparatus with the central item. Keep a jar of source nearby.
+@ars_magebloom | Magebloom
+S A flower that lets itself be spun.
+- The fiber of this flower is the cloth of mages.
+- How: make the seed in the apparatus from an ordinary seed and source gems.
+@ars_vestes | Mage Robes
+S A mage is recognized from afar by what they wear.
+- Magic armor regenerates mana and accepts threads with special powers.
+- Tip: it has three tiers. The alteration table fits the threads.
+@ars_ajudante | Starbuncle
+S Small, furry and incredibly devoted to logistics.
+- A creature that carries items between chests.
+- How: get shards from a wild starbuncle and craft the charm in the apparatus.
+- Tip: the dominion wand sets where to take items from and where to deliver them.
+@ars_wixie | Crafting Wixie
+S She grumbles, but she crafts all night long.
+- The wixie crafts on her own using nearby inventories.
+@ars_drygmy | Drygmy
+S Some hunt. Some just ask a drygmy nicely.
+- A helper that obtains mob drops without any fighting.
+@ars_torre | Automatic Magic
+S A spell that does not need you around.
+- The turret casts a spell when it receives redstone. It accepts the touch and projectile forms.
+- How: write the spell onto a spell parchment and apply it to the turret.
+@ars_aprendiz | Mage Spellbook
+S The novice book can no longer hold what you want to do.
+- Unlocks tier 2 glyphs and keeps your spells.
+- How: upgrade the novice book with obsidian, 3 diamonds, 2 quartz blocks and 2 blaze rods.
+@ars_ritual | Rituals
+S Some effects are too big to fit in a spellbook.
+- The brazier performs rituals with wide-reaching effects, using ritual tablets.
+@ars_quimera | The Chimera
+S Three trophies from wild creatures summon something that unites them all.
+- A strong and destructive boss.
+- How: add a wilden spike, horn and wing to the Wilden summoning ritual. Take the tribute it leaves behind.
+- Warning: fight it far from your base.
+@arc_arquimago | Archmage
+S The last cover of the last book. Few ever get to open it.
+- The ultimate spellbook, with tier 3 glyphs. It counts toward the Arcanist trophy.
+- How: 3 ender pearls, 2 emeralds, a totem of undying, a nether star and a wilden tribute.
+@ars_varinha | Wand
+S One quick gesture, without turning a single page.
+- Holds a ready spell and fires it as an accelerated projectile.
+- How: write a spell with no form at the scribe's table.
+@ars_estoque | Storage Lectern
+S Even mages lose things in their chests.
+- Magical access to several chests in one place.
+- How: a lectern plus 4 chests in the apparatus.
+@ars_pocoes | Potion Jar
+S For when one bottle at a time is no longer enough.
+- Stores potions in bulk for machines and for the wixie.
+@ars_portal | Arcane Leap
+S Distance is a detail for those who know how to fold it.
+- A scroll saves a location so you can return to it or open a portal.
+@ars_whirlisprig | Whirlisprig
+S A woodland spirit that repays those who care for greenery.
+- A nature helper that produces resources from the plants around it.
+@ars_golem | Amethyst Golem
+S Patient as stone, and the same shade of purple.
+- Tends your amethyst farm for you.
+@ars_amuleto | Mana Amulet
+S A small weight on your neck, a big magical second wind.
+- An accessory that speeds up mana recovery. It goes in the Curios slots.
+@mestre_ars | Arcane Circle
+S No two archmages are alike: each gathers their own circle.
+- Goal of your choice: complete any 4 of the 9 quests connected here.
+- Every mage has a style: helpers, equipment or automation.

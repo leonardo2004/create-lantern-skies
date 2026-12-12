@@ -1,0 +1,34 @@
+{
+	id: "26055AE26B3F81AF"
+	order_index: 9
+	loot_size: 1
+	rewards: [
+		{
+			id: "6DCDC5347A824BC3"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			count: 16
+		}
+		{
+			id: "5B404D670262EBF0"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 3
+		}
+		{
+			id: "3AB37A75995B93A3"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			count: 8
+		}
+	]
+}

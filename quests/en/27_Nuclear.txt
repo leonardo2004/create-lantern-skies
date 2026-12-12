@@ -1,0 +1,72 @@
+## Nuclear | Create: Nuclear
+@nu_uranio | Uranium
+S Heavy, green and not something to keep in your pocket.
+- Create: Nuclear adds uranium, thorium and lead, and a reactor that turns them into power.
+- How: mine uranium ore and smelt it into raw uranium. Venus is rich in these ores too.
+- Warning: radiation is real here. Irradiated animals exist, and a Geiger counter warns you. Build the anti-radiation suit before you handle fuel in bulk.
+@nu_po | Uranium Powder
+S Smaller, and therefore worse.
+- How: crush raw uranium with Create crushing wheels, then crush the result again to get uranium powder.
+@nu_yellowcake | Yellowcake
+S The least appetizing cake in the game.
+- How: mix the powder into uranium fluid in a mixer, then compact the fluid into yellowcake in a press with a basin.
+@nu_enriquecido | Enriching Fire
+S Ordinary fuel will not do.
+- Yellowcake has to be enriched before it can fuel a reactor. The Enriching Campfire does it.
+- How: craft the campfire, then enrich the yellowcake on it. See the recipes in EMI.
+@nu_barra | Fuel Rod
+S Five pieces, one diagonal.
+- How: assemble enriched yellowcake into a uranium rod in the Create mechanical crafter, laid in a diagonal line.
+@nu_torio | Thorium
+S The other fuel.
+- Thorium makes rods too, with ingots laid in a diagonal line in the mechanical crafter.
+- How: mine thorium ore on Venus or underground, and smelt it. Check its recipes in EMI.
+@nu_chumbo | Lead
+S Heavy metal, in the useful sense.
+- Lead is the shield of this mod. It goes into glass, suits and more.
+- How: mine lead ore and smelt it. Venus is rich in lead too.
+@nu_vidro | Reinforced Glass
+S Glass that has seen things.
+- How: craft it from glass and lead ingots. It shows up in the reactor's frame and cooler, and in the anti-radiation helmet.
+@nu_traje | Anti-Radiation Suit
+S The only fashion that matters near a reactor.
+- How: the helmet uses lead, brass and reinforced glass. The rest of the set follows the same idea. See EMI.
+- Tip: at a smithing table, cloth of any color recolors the set.
+@nu_aco | Steel
+S Iron with ambitions.
+- How: mix coal dust and an iron ingot in a Create mixer.
+- Steel casings, rods and plates make up most of a reactor.
+@nu_grafite | Graphite Rods
+S Carbon, pressed and then stacked.
+- How: press coal dust into graphene, then assemble graphene and steel ingots in the mechanical crafter. See the grid in EMI.
+@nu_casco | Reactor Casing
+S The skin of the reactor.
+- How: apply a steel ingot to a brass casing. A reactor takes a lot of them, so make plenty.
+@nu_nucleo | Reactor Core
+S Where the heat is born.
+- How: mechanical crafting. The recipe takes reactor casings, precision mechanisms, steel and a bucket of uranium.
+@nu_estrutura | Reactor Frame
+S The cage around the sun you are building.
+- How: mechanical crafting with reactor casings, reinforced glass, steel and a bucket.
+@nu_resfriador | Reactor Cooler
+S Blue ice, and a lot of respect for physics.
+- How: mechanical crafting with reactor casings, reinforced glass, steel and blue ice.
+@nu_planta | Reactor Blueprint
+S A diagram you will check twice.
+- The blueprint designs the layout of fuel and cooling rods inside the reactor.
+- How: right click to fill it with cooling and fuel rods. Right click the controller of an assembled reactor to open it.
+- Tip: press the key shown in its tooltip to get a link to the official wiki.
+@nu_controle | Reactor Controller
+S The most important block of the reactor.
+- It handles every calculation to generate energy and needs a blueprint with a pattern to work.
+- How: mechanical crafting with reactor casings, netherite, a content observer, an electron tube, an item vault and a nether star.
+@nu_conexoes | Reactor Connections
+S Rods in, coolant in, power out.
+- How: apply a hopper to a reactor casing for the rod input, a fluid pipe for the fluid input and a shaft for the output.
+@nu_alarme | Reactor Alarm
+S Because you will need one.
+- How: mechanical crafting with reactor casings, a clock, note blocks and repeaters.
+@nu_reator | Reactor Online
+S A tiny star, on purpose.
+- Assemble the core, frame, cooler, controller and connections, fill the blueprint, load the rods and start it up. Then confirm here.
+- Warning: wear the suit, keep the cooler running and watch the heat value on the controller.

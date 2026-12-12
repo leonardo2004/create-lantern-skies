@@ -1,0 +1,48 @@
+## Gourmet | Kitchen Gourmet
+@gm_guia | Gourmet
+S A good kitchen keeps a crew alive, and a varied menu makes it stronger.
+- Cooking for Blockheads builds a connected kitchen that knows what you can cook.
+- Spice of Life: Carrot Edition rewards eating different foods with extra hearts.
+@gm_livro | Recipe Book
+S Every cook starts by reading.
+- It shows the food you can make with what you carry.
+@gm_craftbook | Crafting Book
+S From reading to doing.
+- It crafts food straight from the book, using your ingredients.
+@gm_mesa | Cooking Table
+S The heart of the kitchen.
+- Kitchen blocks placed together work as one kitchen around the table.
+- Tip: connectors and kitchen floor link blocks around corners and over distances.
+@gm_forno | Oven
+S Heat on demand.
+- It lets the kitchen cook, not only craft.
+@gm_geladeira | Fridge
+S Cold storage.
+- Ingredients inside are used by the kitchen's recipes.
+@gm_pia | Sink
+S Water without buckets.
+- It supplies water to recipes.
+@gm_bancada | Counters
+S Room for everything.
+- Counters and cabinets store ingredients for recipes. Cabinets go on the wall.
+@gm_utensilios | Tools and Spices
+S A place for each thing.
+- The tool rack provides tools and the spice rack stores ingredients.
+@gm_extras | Kitchen Extras
+S The details that make it a home.
+- Toaster, fruit basket and milk jar each help the kitchen in their own way.
+@gm_diario | Food Book
+S Keep track of what you have tasted.
+- Craft it with a book and a carrot. It shows your progress to the next milestone.
+@gm_variar | A Varied Diet
+S The same bread every day gets old.
+- Gather five different foods, then eat them.
+- Tip: food tooltips tell you whether you have already tried them. Very small foods do not count.
+@gm_coracoes | More Hearts
+S Your appetite pays off.
+- Reach your first milestone in the Food Book.
+- Confirm here when you have gained extra hearts.
+@gm_banquete | Bottomless Appetite
+S There is always room for one more dish.
+- The heart limit is gone: every 5 new foods give 2 more hearts, up to 1000 foods.
+- Check this off when you reach 30 hearts.

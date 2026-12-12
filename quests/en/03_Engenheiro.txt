@@ -1,0 +1,85 @@
+## Engenheiro | Create: Basics
+@eng_andesito | First Cogs
+S Every great factory started with a handful of stone and a bit of metal.
+- Andesite alloy is the base of almost everything in Create.
+- How: andesite plus iron or zinc nuggets, on a crafting table or in a mixer.
+- Tip: press R on an item in EMI to see its recipe and U to see its uses. Hold W over a Create item to open the animated tutorial (Ponder).
+@eng_eixos | Shafts and Cogs
+S The first spin that crosses the room is where the magic of mechanics begins.
+- Create machines spin. Shafts carry rotation in a straight line; cogwheels change its path.
+- How: 2 alloys make shafts. A shaft plus a plank makes a cogwheel; one more plank makes the large one.
+- Tip: meshing a large cogwheel with a small one diagonally changes the speed.
+@eng_roda | Water Power
+S The river never tires, never complains and never asks for coal.
+- Your first source of rotational power. It burns no fuel.
+- How: planks around a shaft. Let water flow against the blades.
+- Tip: every network has a stress limit (SU). If everything stops, add more sources.
+@eng_vento | Windmill
+S Up high blows a force that is only waiting for sails.
+- A windmill makes more power as you add sails.
+- How: place the bearing, build the sails in front of it, glue the loose blocks and click it with an empty hand.
+- Tip: wool works as a sail too.
+@eng_oculos | Seeing the Invisible
+S When a machine stops, an engineer does not guess: they measure.
+- Goggles show speed and stress. The wrench rotates and dismantles machines.
+- How: goggles use glass, string and a golden sheet. The wrench uses golden sheets, a cogwheel and a stick.
+- Tip: sheets come out of the press, so come back here after it if you need to.
+@eng_carcaca | The Andesite Age
+S Wood inside, andesite outside: the skeleton of your machines.
+- Casings are the bodies of machines.
+- How: click a stripped log while holding andesite alloy.
+@eng_prensa | Production Line
+S A steady thump echoes through the base. Production has begun.
+- The press makes sheets. The mixer combines ingredients.
+- How: both sit above their target with one block of air in between. The press uses a depot or a belt; the mixer uses a basin.
+- Tip: the mixer takes rotation from a cogwheel meshed at its side.
+@eng_moinho | Grinding Multiplies
+S Turning stone on stone is one of the oldest ideas there is.
+- The millstone grinds items and yields byproducts.
+- How: a cogwheel, a casing and stone. Rotation enters from below or through the side cogwheel.
+@eng_esteira | Belts and Funnels
+S The day your items walk on their own, you never want to carry them again.
+- This is where automation starts: items travel between machines by themselves.
+- How: make a mechanical belt from dried kelp and click two parallel shafts. Funnels take items out of chests and put them in.
+- Tip: the press works over a moving belt.
+@eng_ventilador | Processing with Wind
+S Water, fire or lava: the wind carries whatever you put in front of it.
+- The encased fan processes loose items in its air stream.
+- How: air passing through water washes, through lava blasts, through fire smokes and through soul fire haunts.
+- Tip: washing gravel and crushed ore gives bonus drops.
+@eng_serra | Saw and Drill
+S Iron teeth that never get tired.
+- A saw facing up cuts items; lying on its side, it fells trees. The drill breaks blocks.
+- How: both use an andesite casing. The saw asks for iron sheets.
+@eng_movimento | Machines that Move
+S Spinning walls, rising gates, walking machines.
+- Bearings and pistons move whole structures: farms, doors and miners.
+- How: stick the blocks together with super glue and give the bearing rotation.
+- Tip: chassis drag blocks along without gluing them one by one.
+@eng_aplicador | Mechanical Hand
+S A brass hand that repeats a gesture a thousand times without ever missing.
+- The deployer uses an item the way a player would. It is central to sequenced assembly.
+- How: it needs an electron tube, which uses polished rose quartz. Continue in the Brass chapter.
+@eng_cofre | Item Vault
+S A stockroom that travels with your machine.
+- Bulk storage that rides along on contraptions. Neighboring blocks form a bigger vault.
+@eng_fazenda | Moving Farm
+S Planting and harvesting in circles, literally.
+- Mounted on a rotating or moving contraption, the plough prepares the soil and the harvester reaps.
+@eng_redstone | Wireless Signal
+S Press here, and it happens over there.
+- Sends redstone at a distance. The items you put in it set the frequency.
+@eng_caixa | Toolbox
+S No more walking back to the chest for a single cogwheel.
+- Holds materials and refills your hotbar while you are close by.
+@eng_extensor | Long Reach
+S For when the scaffold is always one block too far.
+- Greatly extends your reach. Excellent for building.
+@eng_conectado | Create: Connected
+S Engineers never think they have enough parts.
+- Connected adds extra transmission parts: gearboxes, clutches and brakes.
+- Tip: type @create_connected in EMI.
+@mestre_create | A Complete Workshop
+S Your workshop already has a sound of its own.
+- Goal of your choice: complete any 5 of the 8 quests connected here.
+- There is no right order: build the workshop that suits you.

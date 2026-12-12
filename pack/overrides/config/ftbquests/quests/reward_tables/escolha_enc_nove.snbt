@@ -1,0 +1,42 @@
+{
+	id: "4F6468ABFC8E8F5E"
+	order_index: 2
+	loot_size: 1
+	rewards: [
+		{
+			id: "5C7D6F3FD3F342C0"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			count: 4
+		}
+		{
+			id: "17450DB32B9DFDF4"
+			type: "item"
+			item: {
+				count: 1
+				id: "oritech:processing_unit"
+			}
+			count: 4
+		}
+		{
+			id: "5A5AB587AB7168A2"
+			type: "item"
+			item: {
+				count: 1
+				id: "thaumaturge:salis_mundus"
+			}
+			count: 8
+		}
+		{
+			id: "47F0EB64A521618E"
+			type: "item"
+			item: {
+				count: 1
+				id: "createlanterns:power_core"
+			}
+		}
+	]
+}

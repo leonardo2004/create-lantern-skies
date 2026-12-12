@@ -1,0 +1,30 @@
+## Estrogen | Create: Estrogen
+@es_guia | Pill Up
+S A small mod with a lot of heart.
+- Estrogen adds pills, patches, moths, decorations and a few jokes. Create: Estrogen adds a centrifuge for the Create side of the recipes.
+- Tip: it is a cosmetic and silly mod. It changes how things look and not how the pack plays.
+@es_biscoito | Cookie Jar
+S This mod requires cookies to work properly.
+- Insert the cookies into the jar. The advancement says so.
+@es_centrifuga | Centrifuge
+S Spin it as fast as it goes.
+- The Centrifuge needs the maximum rotation speed, 256 RPM.
+- It has no inventory. Place fluid containers around it: fluids go in from the bottom and come out at the top.
+@es_pilula | Estrogen Pill
+S The elusive pill.
+- Craft an Estrogen Pill.
+@es_adesivo | Estrogen Patch
+S Long lasting.
+- The Estrogen Patch is the slow version of the pill.
+@es_mariposa | Rosy Maple Moth
+S Fuzzy.
+- The Rosy Maple moth drops moth fuzz, which becomes moth wool.
+@es_cama | Rosy Maple Bed
+S Soft.
+- Beds and carpets made of moth wool, plain or quilted.
+@es_meias | Thigh Highs
+S An accessory.
+- Craft a pair of thigh highs.
+@es_sonhos | Dreamcatcher
+S Catches dreams, apparently.
+- The dreamcatcher and the Bottle of Dreams are decorations and curiosities from the base mod.

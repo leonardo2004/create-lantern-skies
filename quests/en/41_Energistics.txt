@@ -1,0 +1,75 @@
+## Energistics | Applied Energistics
+@ae_meteoro | Fallen Sky
+S Something hit the ground long before you got here.
+- Applied Energistics 2 turns your storage into a network: every item in one place, crafted on request.
+- It starts with a meteorite: a crater of sky stone with a mysterious cube at its center. The cube holds the four inscriber presses.
+- How: a Meteorite Compass points to the nearest one (check its recipe in EMI). Bring back some sky stone.
+- Tip: this chapter follows the brass age of Create, because the best parts of AE2 here run on Create machines.
+@ae_quartzo | Certus Quartz
+S The meteorite brought crystals with it.
+- Certus quartz grows from budding certus blocks found inside meteorites. Mine the clusters, not the budding block.
+- How: collect 8 certus quartz crystals.
+@ae_brotos | Budding Certus
+S Grow your own instead of digging.
+- Budding certus grows crystals on its faces. A Growth Accelerator next to it, powered by the network, makes it much faster.
+- Tip: a flawless budding block never decays; the others slowly wear down each time a cluster is harvested.
+@ae_fluix | Fluix
+S Charged crystal, mixed with redstone and quartz.
+- Put certus quartz in a Charger to charge it. Charged certus, redstone and nether quartz dropped in water become fluix crystals.
+- Fluix is in almost every AE2 cable and machine.
+@ae_prensas | The Four Presses
+S Every processor starts with a stamp.
+- The Inscriber presses silicon and printed circuits. It needs the four presses from the mysterious cube: logic, calculation, engineering and silicon.
+- How: open the mysterious cube in a meteorite and build an Inscriber.
+- Tip: an inscriber can copy a press if you ever need a second one.
+@ae_processadores | Processors
+S Gold, quartz, diamond and silicon, stamped together.
+- Logic (gold), calculation (certus) and engineering (diamond) processors are made in the inscriber from printed circuits and printed silicon.
+- Try it: automate them with a few inscribers and Create belts.
+@ae_rede | The ME Network
+S One controller to tie it all together.
+- The ME Controller runs the network. Cables carry channels: a normal cable carries 8, a dense cable 32.
+- Power: an Energy Acceptor takes Forge Energy; with Applied Create, a Kinetic Energy Acceptor takes rotation from Create.
+@ae_disco | Storage
+S Every chest you own, in one terminal.
+- An ME Drive holds 10 storage cells. A 1k cell stores up to 63 kinds of items.
+- How: drive, a 1k item cell and a terminal on the network.
+@ae_crafting | Autocrafting
+S Ask for it, and the network makes it.
+- Encode a pattern in the Pattern Encoding Terminal and put it in a Pattern Provider next to a machine. Crafting units (CPU) plan the job.
+- Tip: a pattern provider pushes the ingredients into whatever it faces: a crafter, a furnace, a Create depot.
+@ae_montador | Molecular Assembler
+S A crafting table that works alone.
+- A Molecular Assembler next to a Pattern Provider crafts any crafting-table pattern on its own.
+@ae_canais | Dense Cables
+S More channels, fewer cables.
+- Smart cables show their channels as lights. Dense cables carry 32 channels for big systems.
+@ae_cinetica | Spin Into Power
+S A shaft is a power cable now.
+- The Kinetic Energy Acceptor (Applied Create) turns Create's rotation into AE energy for the network.
+- How: mechanical crafter, with andesite alloy, fluix crystals, fluix glass cables and a shaft.
+@ae_engrenagem | ME Gearbox
+S Power goes both ways.
+- The ME Gearbox converts stress into ME energy and back: the network can also drive Create machines.
+- How: mechanical crafter, with brass, cogwheels, fluix glass cables and a shaft.
+@ae_stress | Bottled Stress
+S Store rotation like any other item.
+- Stress storage cells keep stress in the ME network, so a windmill can charge it by day and your machines can run at night.
+- How: the andesite stress processor comes from the inscriber; it goes into the stress cell housing.
+@ae_provedor | Andesite and Brass Providers
+S Pattern providers in Create's colors.
+- Applied Create adds andesite and brass pattern providers, also as cable parts. The brass one is an upgrade of the andesite one.
+@ae_pacote | Create Does the Crafting
+S Let real machines run your patterns.
+- With Create Package, the Kinetic Pattern Provider sends processing patterns to real Create machines instead of a furnace or an assembler.
+- How: link the machines with the Machine Linker (right-click a machine, sneak + right-click to unlink).
+@ae_sequencia | Sequenced on Demand
+S Precision mechanisms on request.
+- The Package Distributor runs sequenced assembly jobs for AE2: it puts the base item on the input depot or belt and fills the linked deployers and spouts.
+- How: mark the route with the Mechanical Pattern Converter (right-click each machine in order) and encode a Mechanical Package Pattern.
+@ae_canhao | Cannon on the Grid
+S The schematicannon shops in your storage.
+- The Cannon Interface (Schematic Energistics) lets a Schematicannon take its blocks straight from the ME network, and can ask the network to craft the ones it lacks.
+@ae_mestre | Applied Engineer
+S Storage, power and crafting, all running on Create.
+- You powered a network with rotation, stored stress, and let Create's machines answer AE2's crafting jobs.

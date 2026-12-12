@@ -1,0 +1,75 @@
+## Criaturas | Creatures and Bosses
+@cri_guia | Bestiary
+S You are not as alone as you thought.
+- New creatures roam the world: some are peaceful, others are bosses.
+- Every track is independent. Tip: Jade shows the name and mod of whatever you are looking at. Check this off to mark it as read.
+@cri_couraca | Iron Knight
+S A suit of armor standing in the dark starts to move.
+- The Ferrous Wroughtnaut is a boss in heavy armor, in an underground chamber.
+- Tip: watch its attacks and strike while it is exposed. It drops its axe and helm.
+@cri_geada | Lord of Frost
+S That pile of snow is breathing.
+- The Frostmaw sleeps in cold places and guards an ice crystal.
+- Tip: the crystal can be stolen while it sleeps, or taken after the fight.
+@cri_sol | Sun Bird
+S Drums, masks and a golden glow.
+- Umvuthi leads the masked people in a grove of its own.
+- Tip: wearing one of their masks lets you walk into the grove in disguise.
+@cri_naga | Naga
+S A winding shadow cuts across the sky.
+- A flying serpent that spits poison.
+- How: defeat one and collect its fang. Bring a bow.
+@cri_lampiao | Living Lanterns
+S Lights floating with nobody holding them.
+- Glowing creatures that drop a shining jelly.
+@cri_mascara | Mysterious Mask
+S Behind the painted wood, watchful eyes.
+- The Umvuthana are masked warriors. Each kind can drop its own mask.
+- Check this off when you get one.
+@cri_grottol | The Runaway Crystal
+S The cave wall just ran off.
+- The Grottol is a being of stone and crystal that tries to escape.
+- Tip: the pickaxe you strike with changes the reward: try Fortune or Silk Touch. Check this off when you catch one.
+@cri_caranguejo | Crab Claw
+S Something is walking sideways across the sand.
+- Crabs live on beaches and in mangroves.
+@cri_pinguim | Penguins
+S Clumsy little steps on the ice.
+- They live on snowy beaches and stony shores.
+@cri_craca | Monster of the Deep
+S The sea floor opens its mouth.
+- The Barnacle lurks in the oceans.
+- Warning: fighting underwater is hard. Prepare air and armor.
+@cri_gelomago | Iceologer
+S The air freezes before you even see it.
+- The Iceologer lives in cabins in snowy biomes and drops a totem of freezing.
+- Tip: the totem acts when your health drops below half.
+@cri_ilusionista | Illusioner
+S Which one is the real one?
+- The Illusioner hides in the taiga and makes copies of itself.
+- Tip: its totem acts when your health drops below half.
+@cri_wildfire | Wildfire
+S Flames spin like shields.
+- The Wildfire is a strong enemy tied to Nether citadels and drops fragments of a crown.
+@cri_cidade | The Ancestral City
+S Under the mountain, a city nobody dares to wake.
+- The way to the other side starts in an ancient city, in the Deep Dark.
+- Warning: keep quiet. Sneak and avoid waking the Warden until you are ready.
+@cri_coracao | Heart of the Deep
+S It still beats, even outside the chest.
+- The Warden guards a heart.
+- How: defeat the Warden and collect the item.
+- Warning: it is one of the most dangerous fights in the game.
+@cri_outrolado | The Otherside
+S The frame lights up, and the dark on the other side breathes.
+- Under the bedrock there is a whole dimension.
+- How: use the heart on the portal frame in the ancient city and step through.
+- Tip: there are biomes, temples and sculk creatures down there. Mark your way back.
+@cri_resonarium | Resonarium
+S A metal that seems to vibrate.
+- A material from the other side, the base of its own equipment.
+- How: Sludges drop it.
+@mestre_criaturas | Legend Hunter
+S Your stories are already worth a whole night at the tavern.
+- Goal of your choice: complete any 5 of the 14 quests connected here.
+- Bosses or curiosities: you decide.

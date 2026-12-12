@@ -1,0 +1,521 @@
+{
+	id: "2FF50334339041B0"
+	group: "7B6CFABB884CB868"
+	order_index: 6
+	filename: "industria"
+	icon: {
+		count: 1
+		id: "createaddition:alternator"
+	}
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "1317CD2870E9F66B"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createaddition:rolling_mill"
+			}
+			tasks: [
+				{
+					id: "38C9E440D322ADF9"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:rolling_mill"
+					}
+				}
+				{
+					id: "19B542686473B075"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:copper_spool"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "12FD373E36D90B78"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "6614A56EDD7461B9"
+			x: 1.75d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createaddition:alternator"
+			}
+			tasks: [
+				{
+					id: "380DD715E2F375EC"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:alternator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3AEE2F8696AC8228"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			dependencies: [
+				"1317CD2870E9F66B"
+			]
+		}
+		{
+			id: "7CB0364E020AD2E3"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createaddition:connector"
+			}
+			tasks: [
+				{
+					id: "733793490CDAA878"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:connector"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "6C5CFADB7E351CFE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "0F76C48086E6A9EB"
+			x: 5.25d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "createaddition:electric_motor"
+			}
+			tasks: [
+				{
+					id: "233C3FC5EB732130"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:electric_motor"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "30535ED5F3D96693"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"7CB0364E020AD2E3"
+			]
+		}
+		{
+			id: "1A60233972A1CEF5"
+			x: 5.25d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "createaddition:modular_accumulator"
+			}
+			tasks: [
+				{
+					id: "0FB6C183C761A083"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:modular_accumulator"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "2EA358E3974CBADA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			dependencies: [
+				"7CB0364E020AD2E3"
+			]
+		}
+		{
+			id: "4FE10791C8B93C86"
+			x: 0.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "createoreexcavation:vein_finder"
+			}
+			tasks: [
+				{
+					id: "5173DF34E8707111"
+					type: "item"
+					item: {
+						count: 1
+						id: "createoreexcavation:vein_finder"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "562E7177F5EE6560"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "2C42C115938BC332"
+			x: 1.75d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "createoreexcavation:drilling_machine"
+			}
+			tasks: [
+				{
+					id: "2625D21AD5D66E0D"
+					type: "item"
+					item: {
+						count: 1
+						id: "createoreexcavation:drilling_machine"
+					}
+				}
+				{
+					id: "41DA4E86F4E09A91"
+					type: "item"
+					item: {
+						count: 1
+						id: "createoreexcavation:drill"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C929A19942C4F4F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "4E9D414E10CA0F7C"
+			x: 0.0d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "createdieselgenerators:oil_scanner"
+			}
+			tasks: [
+				{
+					id: "420ED427D0B37E5B"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:oil_scanner"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3DEAE3AE9FDEBCA4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "19747DF8D6687A2C"
+			x: 1.75d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "createdieselgenerators:pumpjack_bearing"
+			}
+			tasks: [
+				{
+					id: "7BF817C84F1542F0"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:pumpjack_bearing"
+					}
+					count: 2L
+				}
+				{
+					id: "270EA4B7880F6ECC"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:pumpjack_hole"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7DFFA1359FBE6242"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "67756FAD8112BCB1"
+			x: 3.5d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "createdieselgenerators:distillation_controller"
+			}
+			tasks: [
+				{
+					id: "26FA8101B27A8A27"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:distillation_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "101DF87B25603292"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"19747DF8D6687A2C"
+			]
+		}
+		{
+			id: "2DC62C95DF5A76E1"
+			x: 5.25d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "createdieselgenerators:diesel_engine"
+			}
+			tasks: [
+				{
+					id: "0A0D8F0652FA93A1"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:diesel_engine"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "373EDE6F2F80B459"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			dependencies: [
+				"67756FAD8112BCB1"
+			]
+		}
+		{
+			id: "09D7AD68120409D5"
+			x: 0.0d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			tasks: [
+				{
+					id: "6417C4D184EF5124"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:mechanical_grindstone"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5EAE8FD877FF4CB2"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "2F9D9023C85E9746"
+			x: 1.75d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:blaze_enchanter"
+			}
+			tasks: [
+				{
+					id: "35FEB13C4B9A5AD6"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_enchanter"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "69452B9721942FE3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "6EB1EDF478755DA0"
+			x: 3.5d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:printer"
+			}
+			tasks: [
+				{
+					id: "32A1A992309096C8"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:printer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7C67B2844119ABCB"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"2F9D9023C85E9746"
+			]
+		}
+		{
+			id: "3F95ECBA33264954"
+			x: 5.25d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:blaze_forger"
+			}
+			tasks: [
+				{
+					id: "252315AE3B593E5D"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_forger"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "142A5C59C1CB805F"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			dependencies: [
+				"2F9D9023C85E9746"
+			]
+		}
+		{
+			id: "0F6A4E1D8317337D"
+			x: 8.75d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "createaddition:modular_accumulator"
+			}
+			tasks: [
+				{
+					id: "3222582896B28C17"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7AD43B002C5C1835"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"1A60233972A1CEF5"
+				"0F76C48086E6A9EB"
+				"2C42C115938BC332"
+				"2DC62C95DF5A76E1"
+				"6EB1EDF478755DA0"
+				"3F95ECBA33264954"
+			]
+			min_required_dependencies: 3
+			size: 1.8d
+			shape: "gear"
+			optional: true
+		}
+	]
+	quest_links: [
+		{
+			id: "1D98E3045F4098C4"
+			linked_quest: "64B7E35BA92CC0CC"
+			x: 1.75d
+			y: 1.25d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				14A81B4829E88789: false
+			}
+		}
+		{
+			id: "682C65EEFB90ACD2"
+			linked_quest: "70913171CCF6D66A"
+			x: 5.25d
+			y: 6.25d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				77BC686FDB23EB6B: false
+			}
+		}
+	]
+	images: [
+		{
+			x: 4.575d
+			y: -3.2d
+			width: 17.1562d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_industria.png"
+			order: 0
+		}
+	]
+}

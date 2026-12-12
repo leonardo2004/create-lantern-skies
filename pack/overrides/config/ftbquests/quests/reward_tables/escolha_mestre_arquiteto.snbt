@@ -1,0 +1,34 @@
+{
+	id: "74C56FDEFFBD3CE5"
+	order_index: 14
+	loot_size: 1
+	rewards: [
+		{
+			id: "186C60E103AF7ED4"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:quartz_block"
+			}
+			count: 64
+		}
+		{
+			id: "7E4BA4CA7E10F730"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:copper_casing"
+			}
+			count: 32
+		}
+		{
+			id: "0EF73C4AA1169F5B"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:sea_lantern"
+			}
+			count: 32
+		}
+	]
+}

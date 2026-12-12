@@ -1,0 +1,486 @@
+{
+	id: "1BCB5CB5B6BE9108"
+	group: "09850A011E646375"
+	order_index: 25
+	filename: "arquiteto"
+	icon: {
+		count: 1
+		id: "rechiseled:chisel"
+	}
+	default_quest_shape: "square"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "583AFD2447BE454F"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "rechiseled:chisel"
+			}
+			tasks: [
+				{
+					id: "0A384FD416A8172E"
+					type: "item"
+					item: {
+						count: 1
+						id: "rechiseled:chisel"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "059C99DCA7E53ABC"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:scaffolding"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "59BCE53EFBF484AD"
+			x: 1.75d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "copycats:copycat_slab"
+			}
+			tasks: [
+				{
+					id: "43EDBB3C996FAED5"
+					type: "item"
+					item: {
+						count: 1
+						id: "copycats:copycat_slab"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "6D104C8AECA8D5E3"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "63FBAF80D710C218"
+			x: 1.75d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "create:industrial_iron_block"
+			}
+			tasks: [
+				{
+					id: "5F3C74BD1D46BA46"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:industrial_iron_block"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "3B9F4D8573B51A63"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "4B42980F0756548A"
+			x: 1.75d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "handcrafted:oak_chair"
+			}
+			tasks: [
+				{
+					id: "269A5B1281FB12A8"
+					type: "item"
+					item: {
+						count: 1
+						id: "handcrafted:oak_chair"
+					}
+				}
+				{
+					id: "7F5E400AB565DB9F"
+					type: "item"
+					item: {
+						count: 1
+						id: "handcrafted:oak_table"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "63F75DAF8C6F928E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "659F511A4F622833"
+			x: 3.5d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "minecraft:oak_door"
+			}
+			tasks: [
+				{
+					id: "3DD97F85F712FAB2"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7503E7C9E23C731E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "7B98F66F94958084"
+			x: 3.5d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "supplementaries:globe"
+			}
+			tasks: [
+				{
+					id: "11871E8E659C3B83"
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:globe"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "371CD61EAE7984DB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "4672C5A60BA5E701"
+			x: 5.25d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "supplementaries:rope"
+			}
+			tasks: [
+				{
+					id: "62885397B049D68B"
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:rope"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "5684CB0F7B919862"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "24FBE3811AF32043"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:schematic_and_quill"
+			}
+			tasks: [
+				{
+					id: "6E649CCB16FA0847"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:schematic_and_quill"
+					}
+				}
+				{
+					id: "7336AE3535F12D1D"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:schematic_table"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "33B63782D1AE47CF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "6DAC8D7347D0A2D7"
+			x: 5.25d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:schematicannon"
+			}
+			tasks: [
+				{
+					id: "1AB5668E032B70CE"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:schematicannon"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "50EEC9877F1F61EF"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "6FFE56C776191493"
+					type: "choice"
+					table_id: 5162869333819478435L
+				}
+			]
+			dependencies: [
+				"24FBE3811AF32043"
+			]
+		}
+		{
+			id: "54214E6EC6722E4E"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "torchmaster:megatorch"
+			}
+			tasks: [
+				{
+					id: "517242420EF80E42"
+					type: "item"
+					item: {
+						count: 1
+						id: "torchmaster:megatorch"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "61AE2FD803796E69"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "11DCB2077D88DC3A"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					count: 32
+				}
+			]
+			dependencies: [
+				"583AFD2447BE454F"
+			]
+		}
+		{
+			id: "6994ECED7C92C597"
+			x: 3.5d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "sophisticatedstorage:barrel"
+			}
+			tasks: [
+				{
+					id: "72F9476E14ABCE08"
+					type: "item"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:barrel"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1853C08772415118"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "03FD24EFB69CB682"
+			x: 5.25d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "minecraft:lantern"
+			}
+			tasks: [
+				{
+					id: "48B8EA8D640DDE32"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "6BDAA7447167900B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "4B00E116F4730731"
+			x: 7.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "minecraft:flowering_azalea"
+			}
+			tasks: [
+				{
+					id: "2208040650829A24"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3611D64C44271914"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "7390596248F451F6"
+			x: 7.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "minecraft:stone_brick_wall"
+			}
+			tasks: [
+				{
+					id: "757233978A026B3E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4DFBBB629256B11D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "23ED5EC2179DBA6A"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:industrial_iron_block"
+			}
+			tasks: [
+				{
+					id: "3289A19B09878283"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7FA3388C09CA1344"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+		}
+		{
+			id: "7875B2F659EFBA82"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:bricks"
+			}
+			tasks: [
+				{
+					id: "08AD9FB8C4E40624"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "47C4E34394D681DA"
+					type: "choice"
+					table_id: 8414254482375654629L
+				}
+			]
+			dependencies: [
+				"59BCE53EFBF484AD"
+				"63FBAF80D710C218"
+				"4B42980F0756548A"
+				"659F511A4F622833"
+				"7B98F66F94958084"
+				"6DAC8D7347D0A2D7"
+				"4B00E116F4730731"
+				"7390596248F451F6"
+				"23ED5EC2179DBA6A"
+			]
+			min_required_dependencies: 5
+			size: 1.8d
+			shape: "gear"
+			optional: true
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 5.45d
+			y: -3.2d
+			width: 8.5312d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_arquiteto.png"
+			order: 0
+		}
+	]
+}

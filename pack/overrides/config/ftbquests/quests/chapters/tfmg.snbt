@@ -1,0 +1,577 @@
+{
+	id: "1175440F17D51019"
+	group: "7B6CFABB884CB868"
+	order_index: 32
+	filename: "tfmg"
+	icon: {
+		count: 1
+		id: "tfmg:steel_ingot"
+	}
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "02D8EECE781711C3"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "tfmg:steel_ingot"
+			}
+			tasks: [
+				{
+					id: "30B9595EA731E5AB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3CEF765DF80CC9EE"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"4E9D414E10CA0F7C"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "5910023216459D81"
+			x: 3.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "tfmg:coke_oven"
+			}
+			tasks: [
+				{
+					id: "55D6D6B81A4CDACD"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:coke_oven"
+					}
+				}
+				{
+					id: "1BF060F401F840B5"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:coal_coke"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7662149274732A94"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"02D8EECE781711C3"
+			]
+		}
+		{
+			id: "292D2CB9FB60366C"
+			x: 7.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "tfmg:blast_furnace_output"
+			}
+			tasks: [
+				{
+					id: "0B6960A3FD46C639"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:blast_furnace_output"
+					}
+				}
+				{
+					id: "7DA97BF0EB8A22DA"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:blast_furnace_hatch"
+					}
+				}
+				{
+					id: "43A2A659A28289CC"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:fireproof_brick"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3F2EA91C9837302D"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"5910023216459D81"
+			]
+		}
+		{
+			id: "130FC0A5C2CE14C9"
+			x: 10.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "tfmg:steel_ingot"
+			}
+			tasks: [
+				{
+					id: "784735AF560ED941"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_ingot"
+					}
+				}
+				{
+					id: "108061E3D2AE5980"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:casting_basin"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "093C51B05F6520DA"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"292D2CB9FB60366C"
+			]
+		}
+		{
+			id: "7B95B92259E52DD0"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "tfmg:surface_scanner"
+			}
+			tasks: [
+				{
+					id: "11DB8A79E92E1251"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:surface_scanner"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "44850E14BC385B37"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"02D8EECE781711C3"
+			]
+		}
+		{
+			id: "5B8BB90A7B1783F4"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "tfmg:pumpjack_base"
+			}
+			tasks: [
+				{
+					id: "53CD6E6B15247AEE"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:pumpjack_base"
+					}
+				}
+				{
+					id: "589CE26373BFF5D6"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:pumpjack_crank"
+					}
+				}
+				{
+					id: "02F723658E5A24EC"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:machine_input"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "05B0A103D8E86103"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"7B95B92259E52DD0"
+			]
+		}
+		{
+			id: "5C5F54BE3CFD207C"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "tfmg:steel_distillation_controller"
+			}
+			tasks: [
+				{
+					id: "249E981BBA1D9B38"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_distillation_controller"
+					}
+				}
+				{
+					id: "4D665524B37D53C4"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_distillation_output"
+					}
+				}
+				{
+					id: "0875792236AB08E3"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:industrial_pipe"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "49DEE09E5D4E00B7"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"5B8BB90A7B1783F4"
+				"130FC0A5C2CE14C9"
+			]
+		}
+		{
+			id: "712F74CBC7718A8D"
+			x: 3.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "tfmg:steel_chemical_vat"
+			}
+			tasks: [
+				{
+					id: "61693F33FEB221BA"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_chemical_vat"
+					}
+				}
+				{
+					id: "08E2A15901AE3035"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:industrial_mixer"
+					}
+				}
+				{
+					id: "17EC7E3189FA51CF"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:mixer_blade"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5A1C8AA9C415E8F2"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"130FC0A5C2CE14C9"
+			]
+		}
+		{
+			id: "6796C1057FCD5B39"
+			x: 7.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "tfmg:regular_engine"
+			}
+			tasks: [
+				{
+					id: "4D9BA922199A713F"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:regular_engine"
+					}
+				}
+				{
+					id: "1209FBCD03F9C9F8"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:engine_cylinder"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "16F2A23FC1B41FCE"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"5C5F54BE3CFD207C"
+			]
+		}
+		{
+			id: "0FA89505F9B4D88D"
+			x: 10.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "tfmg:kerosene_bucket"
+			}
+			tasks: [
+				{
+					id: "7B080BEE875D6FE4"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:kerosene_bucket"
+					}
+				}
+				{
+					id: "2B718F3F6E5C1A6A"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:diesel_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2FDF6CFFE9A7499F"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"6796C1057FCD5B39"
+			]
+		}
+		{
+			id: "4B90839855A98B13"
+			x: 3.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "tfmg:generator"
+			}
+			tasks: [
+				{
+					id: "2A1F0877B8573445"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:generator"
+					}
+				}
+				{
+					id: "6F1503B6E44FA832"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:copper_cable_hub"
+					}
+				}
+				{
+					id: "087BE36E59301003"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:voltmeter"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4C7F5AF13C41EF03"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"130FC0A5C2CE14C9"
+			]
+		}
+		{
+			id: "17B01805EDF706E7"
+			x: 7.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "tfmg:electric_motor"
+			}
+			tasks: [
+				{
+					id: "5FFD0C933E5D214D"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:electric_motor"
+					}
+				}
+				{
+					id: "246B2C47BBFBB132"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:electricians_wrench"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5090C1FFB6AC52E4"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"4B90839855A98B13"
+			]
+		}
+		{
+			id: "2214C795E91C4F34"
+			x: 10.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "tfmg:converter"
+			}
+			tasks: [
+				{
+					id: "75B78ABE860220E1"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:converter"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6799DEEDC36C9892"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"4B90839855A98B13"
+			]
+		}
+		{
+			id: "5993C06555D838BA"
+			x: 14.0d
+			y: 1.125d
+			icon: {
+				count: 1
+				id: "tfmg:kerosene_bucket"
+			}
+			tasks: [
+				{
+					id: "5B1BA464ED9BB9B0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "673DE35B80DD681D"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			dependencies: [
+				"0FA89505F9B4D88D"
+				"5B2D78F834C37551"
+			]
+		}
+		{
+			id: "05ABDA5FD50C787A"
+			x: 17.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "tfmg:steel_ingot"
+			}
+			tasks: [
+				{
+					id: "00892BD8F890667E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5C42E202E502E5EC"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+			dependencies: [
+				"5C5F54BE3CFD207C"
+				"6796C1057FCD5B39"
+				"4B90839855A98B13"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 8.75d
+			y: -3.95d
+			width: 14.7188d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_tfmg.png"
+			order: 0
+		}
+	]
+}

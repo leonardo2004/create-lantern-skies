@@ -1,0 +1,115 @@
+## Lanternas | Lanterns: The Calling
+@lan_chamado | The Ring Chooses
+S There are many lights out there, and each one looks for a kind of heart. They take no requests: they watch what you do.
+- You do not craft a ring here: it comes to whoever shows the emotion of its light.
+- How: what you do in game earns points. Each column here is a color; choose where to begin.
+- Tip: repeating the same action earns less and less. Variety earns more.
+- Tip: press J to open the Spectral Hub and see how far you are from each color and which actions give points.
+@lan_sinais | Whispers and Dreams
+S First it is a glimmer in the corner of your eye. You pretend you did not see it.
+- The light notices you little by little: first a whisper, then a dream while you sleep and finally the ring.
+- Warning: by default there are in-game days between the steps. The ring only waits a short while for your answer.
+- Points toward one light take away a little from its opposite.
+@lan_anel | Chosen
+S It stops in front of you, waiting for an answer.
+- A ring of some color has accepted you. The advancement is granted while it is on your finger.
+@cor_green_via | Willpower: the Green Path
+S The will that does not bend, even when everything says give up.
+- The green light answers to one emotion: willpower.
+- How: win when you are about to fall, take down powerful creatures, last through the night and fight against the odds.
+- Tip: defending a village during a raid counts for a lot too.
+- Check this off when you decide to follow this path. You can follow several.
+@cor_green_anel | Green Ring
+S Bright day or darkest night, this light is yours.
+- Wear the green ring. The quest completes itself while it is on your finger.
+@cor_yellow_via | Fear: the Yellow Path
+S Whoever understands fear learns to use it.
+- The yellow light answers to one emotion: fear.
+- How: strike from the shadows, claim many victims and chase those who flee.
+- Tip: fear also feeds on cruelty to the defenseless.
+- Check this off when you decide to follow this path. You can follow several.
+@cor_yellow_anel | Yellow Ring
+S Now it is the others who look over their shoulder.
+- Wear the yellow ring. The quest completes itself while it is on your finger.
+@cor_red_via | Rage: the Red Path
+S There is a pain that does not turn into tears. It turns into fire.
+- The red light answers to one emotion: rage.
+- How: avenge a companion or a villager, fight in quick succession and defeat pillager captains.
+- Tip: fighting bare-handed, wounded or on fire feeds the fury.
+- Check this off when you decide to follow this path. You can follow several.
+@cor_red_anel | Red Ring
+S Your blood boils. Careful: rage does not easily let go of what it grabs.
+- Wear the red ring. The quest completes itself while it is on your finger.
+@cor_orange_via | Avarice: the Orange Path
+S That is mine. So is that. And that over there.
+- The orange light answers to one emotion: avarice.
+- How: hoard gold, diamonds and netherite, loot chests and turn a profit.
+- Tip: digging up and fishing for treasure counts too.
+- Check this off when you decide to follow this path. You can follow several.
+@cor_orange_anel | Orange Ring
+S You wanted it. Now you have it. And you still want more.
+- Wear the orange ring. The quest completes itself while it is on your finger.
+@cor_blue_via | Hope: the Blue Path
+S When nobody believes any more, someone lights a light.
+- The blue light answers to one emotion: hope.
+- How: cure a zombie villager, rescue those in need, win raids and light up the dark.
+- Tip: planting and building a golem protector help as well.
+- Check this off when you decide to follow this path. You can follow several.
+@cor_blue_anel | Blue Ring
+S Everything will be all right. And with you nearby, others believe it.
+- Wear the blue ring. The quest completes itself while it is on your finger.
+@cor_indigo_via | Compassion: the Indigo Path
+S Feeling someone else's pain is a kind of power.
+- The indigo light answers to one emotion: compassion.
+- How: care for others: give gifts, set creatures free, repair golems and be kind.
+- Tip: caring consistently is worth more than a single gesture.
+- Check this off when you decide to follow this path. You can follow several.
+@cor_indigo_anel | Indigo Ring
+S A staff, a calm flame and the memory of everyone you helped.
+- Wear the indigo ring. The quest completes itself while it is on your finger.
+@cor_violet_via | Love: the Violet Path
+S Love is the light that insists most on protecting.
+- The violet light answers to one emotion: love.
+- How: tame, breed and name animals, travel in company and defend your companions.
+- Tip: giving a flower or dressing up a companion counts too.
+- Check this off when you decide to follow this path. You can follow several.
+@cor_violet_anel | Violet Ring
+S A crystal as warm as a heart.
+- Wear the violet ring. The quest completes itself while it is on your finger.
+@cor_white_via | Life: the White Path
+S All of life, in every form, in a single shine.
+- The white light answers to one thing: life.
+- How: heal, plant, make things grow, compost, look after bees and cheat death.
+- Tip: white only chooses someone who carries all seven rings, from red to violet.
+- Check this off when you decide to follow this path. You can follow several.
+@cor_white_anel | White Ring
+S The seven lights came together in one who could carry them.
+- Wear the white ring. The quest completes itself while it is on your finger.
+@cor_black_via | Death: the Black Path
+S There is a light that does not shine. It only comes close to those who have been to the other side.
+- The black light answers to one thing: death.
+- How: death notices those who die or nearly die, who face the Wither and who return to their own grave.
+- Tip: it asks for 4 times more points and at least one death in the deep dark.
+- Check this off when you decide to follow this path. You can follow several.
+@cor_black_anel | Black Ring
+S Rise.
+- Wear the black ring. The quest completes itself while it is on your finger.
+@lan_dois | A Second Ring
+S One hand, two lights, and a conversation that never ends.
+- You can wear two rings on the same hand. They share the load, and the power key uses the selected one.
+- With both lit, both lights work and each affects the other.
+- Tip: a second ring of the same color needs many more points.
+@lan_espectro | Spectrum Interactions
+S Colors do not live alone: some embrace and others push each other away.
+- Lights affect each other: on your two rings, or on allies within 16 blocks with a lit ring. Mobs do not count.
+- Boosts: Blue and Green +25% each; Indigo and Violet +15%. Blue weakens Red by 25%.
+- Red/Violet, Orange/Indigo and Yellow/Blue: -25% each. Black and White: -50% each.
+- Charge (this pack): Blue recharges Green; Indigo and Violet recharge each other slowly.
+@lan_esperanca | Willpower and Hope
+S Hope gives willpower a reason to go on.
+- The most famous pair: blue charges green, and both grow stronger.
+- How: wear both rings. In a group, one blue friend nearby with a lit ring is enough.
+- Tip: green charge rises by about 0.5% per second.
+@lan_tribo | Compassion and Love
+S Compassion and love speak similar languages.
+- Indigo and violet strengthen each other by 15% and recharge slowly.

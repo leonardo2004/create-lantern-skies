@@ -1,0 +1,67 @@
+## Tfmg | The Factory Must Grow
+@tf_guia | Heavy Industry
+S Create gets you gears. This gets you refineries.
+- The Factory Must Grow adds coke ovens, blast furnaces, steel, oil, engines and electricity.
+- Tip: the pack also has Diesel Generators (see Industry). They are separate oil systems, but many fluids share the same common tags, such as diesel and gasoline, and rockets and thrusters read those tags.
+@tf_coque | Coke Oven
+S Coal, but patient.
+- The Coke Oven turns coal into coal coke. It is slow, so build long arrays of them.
+- Coal can go in from anywhere. Carbon dioxide leaves at the top and creosote from any other side. The coke falls out after a while.
+@tf_alto_forno | Blast Furnace
+S Steel starts with a very hot tube.
+- The core is a blast furnace output. Make a cylinder of fireproof bricks around it with one blast furnace hatch in it. That hatch is the hot air input.
+- Blast furnaces need reinforcements to work. More reinforcement around the furnace makes it faster.
+- Everything goes in through a hole at the top.
+@tf_aco | Steel
+S The metal of the next hundred machines.
+- A casting basin casts steel ingots. Its internal storage is small, so give it a good output.
+@tf_prospeccao | Surface Scanner
+S Do not drill blindly.
+- The top of the scanner shows a 5x5 grid of chunks with yours in the center. Chunks with at least one oil deposit glow.
+- If nothing glows after a few seconds, there is probably no oil nearby. F3+G shows the chunk borders.
+@tf_bomba | Oil Pumpjack
+S A nodding donkey of steel.
+- Build industrial pipes from the deposit to the surface and put the pumpjack base on top.
+- Place the hammer holder behind it, then the connector and the head, joined by hammer parts. Super Glue the parts together.
+- Finish with a machine input, which is the power input, and a pumpjack crank above it.
+@tf_destilar | Distillation Tower
+S One barrel in, six products out.
+- The base is made of steel tanks. Place the Steel Distillation Controller next to them, then up to six distillation outputs with industrial pipes between them.
+- A heat source under the tanks powers the tower. Crude oil goes into the controller.
+@tf_vat | Chemical Vat
+S One block, many jobs.
+- The vat changes with its attachments. An industrial mixer with a mixer blade makes it a mixer, and the mixer can also become a centrifuge.
+- Two electrode holders with copper electrodes make an electrolyzer. Three graphite electrodes make a blast furnace.
+- Some recipes need heating.
+@tf_motor | Engines
+S Burning something on purpose.
+- Place up to five engine blocks in a line. The engine's tooltip lists what is needed to assemble it.
+- Insert the cylinders by hand, add shafts by right clicking, and start the engine with a redstone signal.
+- Industrial pipes let the engine draw fuel from neighboring tanks.
+@tf_combustivel | Fuel Types
+S Not every fuel is the same fuel.
+- The large engine needs air and fuel pumped in, such as diesel, kerosene, naphtha or furnace gas, and carbon dioxide pumped out through an exhaust.
+- Tip: the Distillation Tower gives you all of them from a single crude oil line.
+@tf_gerador | Electricity
+S Voltage, power and a little patience.
+- A generator gives a voltage and a maximum power. Blocks in the same group share the voltage, and the Configuration Wrench changes the group.
+- Every electric device has a resistance. A light bulb is 100 ohms.
+- Tip: a voltmeter on a component shows its values when you look at it with engineer's goggles.
+@tf_eletrico | Electric Motor
+S Current in, rotation out.
+- The Electric Motor turns electrical power into rotation for the rest of your Create machines.
+- Tip: the electrician's wrench is the tool for wiring.
+@tf_conversor | Bridge to FE
+S Machines from other mods speak a different language.
+- The Converter turns FE into TFMG electricity and the other way round. By default it converts TFMG energy to FE, and a wrench switches the direction.
+- You can adjust the voltage of the TFMG side from a menu on the side of the block.
+- Tip: this is how TFMG electricity talks to Oritech, Crafts and Additions and other FE mods.
+@tf_foguete | Rocket Grade
+S Refining oil is the first step of a launch.
+- The Distillation Tower makes kerosene, diesel, LPG and gasoline. The rocket thruster accepts all of them, and the better fuels rate higher than lava.
+- Kerosene gives the best rating of the refined fuels. See Blazing Fuel for the numbers and for Blazing Blood.
+- Confirm here when a rocket has flown on refined fuel.
+@tf_fabrica | The Factory Grows
+S Steel, oil and power, all from your own machines.
+- Distillation, an engine and a generator, working at the same time.
+- Confirm here when your refinery runs unattended.

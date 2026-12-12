@@ -1,0 +1,62 @@
+## Arquiteto | Architect
+@arq_cinzel | Hands On
+S The same stone can be a rampart, a mosaic or a hall floor.
+- The chisel changes how blocks look without using up material.
+- How: iron plus a stick. Open the chisel and pick a variant.
+@arq_copycat | Free Shapes
+S Shape is one thing, looks are another. Here you choose both.
+- Copycat blocks take the texture of any block in special shapes.
+- How: make them in the stonecutter with zinc. Then click the piece with the block you want to copy.
+- Tip: they are great for making airships look good.
+@arq_deco | Industrial Style
+S Iron, rivets and smoke are beauty too.
+- Industrial iron and Create: Deco add railings, catwalks and factory lamps.
+- Tip: type @createdeco in EMI to see everything.
+@arq_mobilia | Living Room
+S Four walls become a home once there is somewhere to sit.
+- Handcrafted furnishes your house.
+- Tip: type @handcrafted in EMI. The mod's hammer changes the look of many pieces.
+@arq_macaw | Doors, Windows and Roofs
+S A good window changes a whole house.
+- The Macaw's mods add doors, windows, roofs, bridges, fences and furniture.
+- How: type @mcw in EMI. Check this off once you use a piece in a build.
+@arq_globo | The World on a Shelf
+S Useless details are what make a place feel lived in.
+- Supplementaries fills your house with handy details, from globes to signs and ropes.
+@arq_cordas | Ropes and Pulleys
+S Sometimes the best ladder is a length of rope.
+- Ropes help you get down cliffs and make good decoration.
+- How: string or flax.
+@arq_planta | The Blueprint
+S A good build deserves to exist more than once.
+- Save a structure as a schematic so you can repeat it whenever you like.
+- How: with the schematic and quill, mark two corners and save. Load the file at the schematic table.
+@arq_canhao | Master Builder
+S While you fetch a coffee, the house goes up by itself.
+- The schematicannon builds your schematic on its own. It counts toward the Architect trophy.
+- How: put a chest with the materials next to it, insert the schematic and fuel it with gunpowder.
+@arq_framed | Pretty Storage
+S Even the storeroom can match the living room.
+- Barrels and chests that take upgrades and change wood and color.
+@arq_luz | Lighting
+S Too much shadow invites monsters. Too much light kills the charm.
+- Good lighting changes a build. Hide light sources behind slabs and plants.
+@arq_jardim | Landscaping
+S A build is finished when its surroundings look as if they had always been there.
+- Paths, trees and terrain bring a base to life. Check this off when you finish a garden.
+@arq_ponte | Linking Places
+S A connected world is a smaller world, in a good way.
+- Build a bridge, a road or a rail line between two points. Check this off when done.
+@arq_hangar | Hangar
+S Every great machine deserves a place to rest.
+- Make a shelter for your airship or rocket. Check this off when done.
+@mestre_arquiteto | City Planner
+S People can already recognize your builds from afar.
+- Goal of your choice: complete any 5 of the 9 quests connected here.
+- Your style, your choices.
+@arq_megatocha | A Torch for the Whole Base
+S One great flame, and the night keeps its distance.
+- The Mega Torch stops hostile monsters from appearing naturally in a huge area around it: 64 blocks in every direction.
+- How: craft it with three torches on top, then diamond, log, diamond, and a bottom row of gold block, log, gold block.
+- Warning: monster spawners still work, and monsters can still walk in from outside.
+- Tip: the Dread Lamp does the same for passive creatures, such as bats and squid.

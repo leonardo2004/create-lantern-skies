@@ -1,0 +1,169 @@
+## Ferreiro | Tinkers' Forge
+@fer_livro | Read the Manual
+S Before the first hammer blow, every apprentice reads what the masters left in writing.
+- This pack ships an unofficial NeoForge port of Tinkers' Construct: tools made of parts you can swap and improve.
+- How: a book plus a blank pattern (planks and sticks). The guide explains every material.
+- Warning: the port's author notes that armor is still in development.
+@fer_bancadas | The Workshop
+S A simple workshop, two tables and endless combinations.
+- The part builder carves parts; the station joins them into a tool.
+- How: blank patterns with planks.
+@fer_picareta | Your Own Tool
+S This is no ordinary pickaxe: every part was your choice.
+- Each material gives durability, speed and a trait of its own.
+- Tip: the tool is repaired at the station. When it is damaged, you do not need to make a new one.
+@fer_modificar | Modifiers
+S A good tool grows along with whoever uses it.
+- Modifiers improve a tool, using limited slots.
+- How: at the station, combine the tool with the material (redstone, for instance). The guide lists the options.
+- Check this off after applying your first one.
+@fer_grout | Grout
+S Clay, sand and gravel: nothing noble, yet the fire that shapes metal starts here.
+- Where metalworking begins.
+- How: clay ball plus sand plus gravel. Smelt it to get seared bricks.
+@fer_fundidor | Liquid Metal
+S The first glow of molten metal is hard to forget.
+- The melter melts metals on a small scale.
+- How: put a heater with fuel, or a tank of lava, underneath it.
+@fer_moldagem | Casting
+S Molten metal has no shape. You are the one who gives it one.
+- The faucet carries metal to the table (parts and ingots) or to the basin (blocks).
+- Tip: sand casts wear out; gold casts are permanent.
+@fer_molde_ouro | Gold Cast
+S Do it well once and repeat it forever.
+- A reusable cast for pickaxe heads.
+- How: put a pickaxe head on the table and pour molten gold over it.
+@fer_fundicao_grande | The Great Smeltery
+S The crucible got too small. Time to raise a furnace as big as your ambition.
+- The smeltery melts a lot and mixes alloys on its own.
+- How: in the basin, pour molten copper over a block of seared bricks to create the controller.
+- Tip: build a seared floor and walls, with a fuel tank and a drain. The guide shows the shape.
+@fer_ligas | First Alloys
+S Two common metals, together, can become something neither of them was.
+- The right metals, together in the smeltery, form alloys.
+- How: rose gold is copper plus gold. Others: slimesteel (iron, sky slime and seared stone) and amethyst bronze (copper and amethyst).
+@fer_cobalto | Nether Cobalt
+S In the heat of the Nether there is a blue that does not exist on the surface.
+- A Nether ore, the base of the best materials.
+@fer_manyullyn | Master Smith
+S Old smiths speak of this metal in low voices.
+- One of the strongest alloys. It counts toward the Engineer trophy.
+- How: 3 parts cobalt to 1 part ancient debris, melted in the smeltery.
+- Warning: it needs fuel that is hot enough (check the temperature in EMI).
+@fer_bigorna | Large Tools
+S Some jobs call for tools that barely fit in your hands.
+- The anvil assembles hammers, excavators and other area tools.
+@fer_fundicao | Nether Foundry
+S Slag to some, treasure to those who know how to sort it.
+- A second structure, built from Nether materials, focused on extracting byproducts.
+- How: make scorched bricks and pour molten obsidian over them in the basin.
+- Tip: read the Fantastic Foundry guide.
+@fer_ilhas | Slime Islands
+S Some islands hang in the sky, and they wobble when you step on them.
+- There are slime islands in the sky, in the ocean, in the Nether and in the End, with trees and materials of their own.
+@mestre_forja | Artisan
+S Your hands already know metal.
+- Goal of your choice: complete any 4 of the 6 quests connected here.
+- Tools, alloys or island exploring.
+@fer_nivel | Tools That Learn
+S A tool that has seen enough work starts to teach you new tricks.
+- Every Tinkers' tool, armor piece and shield is Improvable from the start. It earns experience as you use it, with no recipe and no slot cost.
+- Each level, up to 50, adds a modifier slot and a stat bonus. Past level 15 the road gets very long.
+- Tools learn by doing their job. Pickaxes earn more from rarer ores, and weapons earn experience when they finish off an enemy, and the more health it had, the more it is worth. A stronger weapon earns no more. Armor learns mostly from the hits it takes. Broad tools need more experience.
+- Tip: hold Alt over the item to see its progress and the next reward.
+- Check this off once you have seen your first piece's progress.
+@fer_metais | Metals from Everywhere
+S Every ingot in the pack can become a tool, if you ask the Part Builder nicely.
+- Metals from other mods are Modern Foundry materials too, made at the Part Builder from ingots, nuggets or blocks: cast iron, nickel, titanium, thaumium, biosteel, energite, prometheum, mithril, duratium, nethersteel, pyrium, void metal, adamant and the titanium alloy.
+- They are balanced by how hard they are to get. Common metals such as cast iron (420 durability) and nickel (340) sit near iron. Thaumium, biosteel, prometheum and mithril are in the steel range. Duratium, nethersteel, pyrium, void metal and the titanium alloy mine at netherite level, and adamant tops the list at 1400.
+- Tip: they also melt in the smeltery and can be cast into tool parts like any other metal.
+@fer_sorte | Five-Leaf Clover
+S Some smiths are lucky. Others make their own luck.
+- The Luck modifier now goes up to level 8: Fortune VIII on tools and Looting VIII on weapons, the same as Apothic Enchanting.
+- Level 1 uses copper, a blue flower and lapis; level 2 gold, a golden carrot and lapis blocks; level 3 rose gold, a rabbit's foot, an emerald and a lapis block. Levels 4 and 5 use gold or rose gold blocks, a rabbit's foot, diamonds and emeralds.
+- Levels 6 to 8 take a rabbit's foot with diamond and emerald blocks, netherite, a totem of undying and, at the end, a nether star.
+- Only the first level uses an ability slot.
+- Check this off when one of your tools reaches Luck V.
+@fer_alem | Past the Old Limits
+S An enchanting table can go past V. So can a smith.
+- Modifiers that copy an enchantment now go as high as that enchantment goes with Apothic Enchanting.
+- Sharpness, Haste (Efficiency) and Power go to 9. Smite, Bane of Sssss, Antiaquatic, Killager and Cooling go to 10. Reinforced (Unbreaking), Armor Pierce (Breach), Arrow Pierce (Piercing) and Lure go to 8. Depth Strider, Respiration and Soulspeed go to 7. Knockback, Punch, Thorns and Quick Charge go to 5.
+- Sweeping Edge goes to 4: at that level the sweep already hits as hard as the main blow.
+- Capturing and Nature's Blessing go to 7; Icy Thorns and Rebounding go to 5.
+- Every upgrade takes its slot only at level 1: the next levels cost materials only. Removing a modifier gives the slot back when its last level goes.
+- Defense modifiers work the same way, and stop where Apothic stops the enchantment they copy: Melee and Magic Protection at 8, Fire and Blast at 9, Projectile at 11. Each point protects 2.5%, like Apothic's protection, up to 80%.
+- Tools you modified before this update got their extra slots back.
+- Check this off when you have pushed a modifier past its old limit.
+@fer_encantos | Old Magic, New Metal
+S The enchanting table's secrets, hammered into a modifier.
+- Apothic enchantments are Tinkers modifiers too: Boon of the Earth, Miner's Fervor, Chainsaw, Nature's Blessing, Tempting, Knowledge of the Ages, Scavenger, Capturing, Mending, Life Mending, Icy Thorns, Berserker's Fury, Rebounding and Stable Footing.
+- Each one works exactly like its enchantment. EMI shows the recipes for every level and which tools take them.
+- Only the first level takes a slot; higher levels cost materials only. Each one draws its own mark on the tool instead of the enchantment glint.
+- Mending is here too, for any tool or armor with durability.
+- Check this off when you have added one.
+@fer_aquecedor | Electric Heat
+S Fire is old news. Power the smeltery from the grid.
+- The Electric Smeltery Heater is a tank for the smeltery or foundry walls that burns Forge Energy instead of fuel.
+- It needs a heating coil inside, which is never used up: a Heating Coil (copper, redstone, iron) heats to 1000 degrees; a Blazing Heating Coil (the first coil wrapped in blaze rods and gold) to 1500, as much as Blazing Blood.
+- It uses 200 FE/t while the smeltery melts. Oritech cables, Create: New Age and any Forge Energy source can feed it.
+- How: place it in the wall like a seared tank, right-click it with a coil and connect power. Sneak with an empty hand to take the coil out. The scorched version, made with scorched bricks, matches the foundry.
+@fer_minerios | Melting Other Worlds
+S Titanium and mithril pay better in the smeltery.
+- Raw titanium and raw mithril melt in the smeltery like the ores of Modern Foundry: 1.33 ingots per raw ore, 2.67 per ore block.
+- Crushed ores from Create's crushing wheels melt with the same bonus, including crushed titanium, Propulsion's crushed platinum and TFMG's crushed lithium. Lithium now has a molten form too.
+- Titanium leaves molten iron behind; mithril leaves a little molten amethyst.
+@fer_afinidade | Room for More Magic
+S An enchanted book holds many spells. A Tinkers' tool can learn to hold as many.
+- Arcane Affinity is a modifier that takes no slot. Each level adds an upgrade slot, and level 3 also adds an ability slot.
+- Level 1: an enchanted book, lapis blocks and bottles o' enchanting. Level 2: Infused Breath and diamonds. Level 3: a Warden Tendril, Infused Breath, a diamond block and an echo shard.
+- Infused Breath comes from infusing dragon's breath on the Apothic enchanting table. See the Apothic Enchanting chapter.
+- Check this off once you have applied it.
+@fer_cabecas | Heads Will Roll
+S The cleaver was always meant to take trophies.
+- Severing, built into the cleaver, drops mob heads. It also works on the ApotSpawner Nexus.
+- The same fix brought back every Tinkers' loot effect: Autosmelt and Melting smelt what you mine, Lustrous gives extra nuggets from ores, and wither skeletons drop necrotic bones.
+- Bring back a zombie head.
+@fer_veterano | Veteran Tools
+S A tool that has seen everything still has something to learn.
+- Tools now level up to 50. Every level adds a slot and a stat bonus.
+- Up to level 15 each level asks a bit more than the last. Level 16 asks four times as much as level 15, and every level after that keeps climbing. Level 50 is a lifetime goal.
+- Tip: the Nexus is the patient way. A Tinkers' weapon in its tool slot learns from every mob.
+- Check this off once a tool passes level 10.
+@fer_experiente | Quick Learner
+S Learning faster is a skill too.
+- The Experienced modifier now also gives your tool +50% tool experience per level, on top of the extra experience it gives you.
+- Tip: put it on the weapon in your Nexus to speed up its long climb.
+- Check this off once a tool has it.
+@fer_drops | Nothing Wasted
+S What a mob gives when melted alive, its drops can give too.
+- Phantom membranes, ghast tears, shulker shells, turtle scutes, glow ink sacs and pufferfish melt into one bottle of their potion each.
+- Raw meat melts into meat soup, rotten flesh into a little molten iron, and bones into milk, as Tinkers always did with skeletons.
+- Obsidian melts again, and blaze rods and blaze powder melt into Blazing Blood.
+- Check this off once you have melted a mob drop.
+@fer_aquecedor_nether | Scorched Heat
+S The foundry deserves a heater that matches its walls.
+- The scorched version of the electric heater is made with scorched bricks. It works the same way, in the foundry's walls.
+- The seared heater still works in the foundry if you already built one.
+@fer_orbes | Spell-Forged
+S A wizard's orb fits in a smith's hammer, too.
+- The upgrade orbs of Iron's Spells 'n Spellbooks are Tinkers modifiers: Fire, Ice, Lightning, Holy, Ender, Blood, Evocation, Nature, Mana, Cooldown and Protection.
+- Each orb gives the same bonus it gives at the arcane anvil: +5% spell power of its school (Mana: +50 max mana). One orb per level, up to 3.
+- On armor they count while worn; on tools and weapons, while held. Only the first level takes an upgrade slot.
+- Check this off when you have forged one in.
+@fer_feiticos | A Blade That Casts
+S Steel remembers the words.
+- The arcane anvil now imbues spells into any Tinkers tool or armor piece, like it does with swords.
+- Spells on a held tool are cast like an imbued sword. Spells on worn armor show up in your spell bar too.
+- Check this off when you have imbued one.
+@fer_vis | Thaumic Smithing
+S The aura bends for those who listen.
+- Vis Attunement gives Tinkers armor the vis discount of Thaumaturge's robes: 2% per level, up to 3 per piece. Salis mundus, thaumium and vis crystals; void metal for the higher levels.
+- Goggles of Revealing go onto a Tinkers helmet at the infusion matrix, like on the Fortress helm.
+- Runic shielding works on Tinkers armor too.
+- Check this off when you have used one of them.
+@fer_mana | Source-Woven Plates
+S Source flows through steel as well as through cloth.
+- Two modifiers bring Ars Nouveau's armor enchantments to Tinkers armor: Mana Boost (+25 max mana per level) and Mana Regen (+2 mana regen per level), both up to 7, like the enchantments with Apothic Enchanting.
+- Level 1 takes a source gem block, two magebloom fibers and a diamond (Mana Boost) or an emerald (Mana Regen), plus an upgrade slot. The next levels take two source gem blocks and an essence, with no slot.
+- For Iron's Spells mana, use the Mana orb (Spell-Forged).
+- Check this off when you have woven one in.

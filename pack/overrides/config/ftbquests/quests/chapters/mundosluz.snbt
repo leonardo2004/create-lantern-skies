@@ -1,0 +1,250 @@
+{
+	id: "65A24717C3C2025E"
+	group: "6D226D98FF7AAD0E"
+	order_index: 19
+	filename: "mundosluz"
+	icon: {
+		count: 1
+		id: "createlanterns:oa_flower"
+	}
+	default_quest_shape: "lantern"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "61900733CFD9C86F"
+			x: 2.625d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "createlanterns:oa_flower"
+			}
+			tasks: [
+				{
+					id: "07FB8CE6979EF7D3"
+					type: "dimension"
+					dimension: "createlanterns:oa"
+				}
+			]
+			rewards: [
+				{
+					id: "4BCF38633B2B5F9E"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			optional: true
+			tags: [
+				"light_green"
+			]
+		}
+		{
+			id: "28406F984A14A45B"
+			x: 4.375d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "createlanterns:oa_flower"
+			}
+			tasks: [
+				{
+					id: "08893546E31C2943"
+					type: "dimension"
+					dimension: "createlanterns:korugar"
+				}
+			]
+			rewards: [
+				{
+					id: "1E7F1E0496389DC7"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			optional: true
+			tags: [
+				"light_yellow"
+			]
+		}
+		{
+			id: "31C18C6BE8817556"
+			x: 6.125d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "createlanterns:oa_flower"
+			}
+			tasks: [
+				{
+					id: "7CA12777C1C018B1"
+					type: "dimension"
+					dimension: "createlanterns:ysmault"
+				}
+			]
+			rewards: [
+				{
+					id: "2E7EC16A303821A8"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			optional: true
+			tags: [
+				"light_red"
+			]
+		}
+		{
+			id: "075B109559E768D4"
+			x: 7.875d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "createlanterns:oa_flower"
+			}
+			tasks: [
+				{
+					id: "311E729161873857"
+					type: "dimension"
+					dimension: "createlanterns:odym"
+				}
+			]
+			rewards: [
+				{
+					id: "667ECDE16DCE940D"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			optional: true
+			tags: [
+				"light_blue"
+			]
+		}
+		{
+			id: "3AA0434DE43642A3"
+			x: 2.625d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "createlanterns:oa_flower"
+			}
+			tasks: [
+				{
+					id: "762D0EE5F9A2CE64"
+					type: "dimension"
+					dimension: "createlanterns:zamaron"
+				}
+			]
+			rewards: [
+				{
+					id: "15E6E507B0E412D3"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			optional: true
+			tags: [
+				"light_violet"
+			]
+		}
+		{
+			id: "7F48324F3C12BB0D"
+			x: 4.375d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "createlanterns:oa_flower"
+			}
+			tasks: [
+				{
+					id: "4C5FC86572A16007"
+					type: "dimension"
+					dimension: "createlanterns:okaara"
+				}
+			]
+			rewards: [
+				{
+					id: "5673BF5A380CA38E"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			optional: true
+			tags: [
+				"light_orange"
+			]
+		}
+		{
+			id: "2CB741B8810B5DCB"
+			x: 6.125d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "createlanterns:oa_flower"
+			}
+			tasks: [
+				{
+					id: "129260E347186AED"
+					type: "dimension"
+					dimension: "createlanterns:ryut"
+				}
+			]
+			rewards: [
+				{
+					id: "073606C5BA390876"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			optional: true
+			tags: [
+				"light_black"
+			]
+		}
+		{
+			id: "6EDC915E291D735D"
+			x: 11.375d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createlanterns:power_core"
+			}
+			tasks: [
+				{
+					id: "05DE0C36EFF23068"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "42E0682DC891B5F5"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+			dependencies: [
+				"61900733CFD9C86F"
+				"28406F984A14A45B"
+				"31C18C6BE8817556"
+				"075B109559E768D4"
+				"3AA0434DE43642A3"
+				"7F48324F3C12BB0D"
+				"2CB741B8810B5DCB"
+			]
+			min_required_dependencies: 3
+			size: 1.8d
+			shape: "gear"
+			optional: true
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 7.2d
+			y: -3.2d
+			width: 15.0938d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_mundosluz.png"
+			order: 0
+		}
+	]
+}

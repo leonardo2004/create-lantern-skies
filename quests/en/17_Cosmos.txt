@@ -1,0 +1,140 @@
+## Cosmos | Cosmonautics: To the Stars
+@ml_viagem | Into Space
+S The blue of the sky darkens, stars appear by day and the planet turns into a curve.
+- In Create Cosmonautics you travel by actually flying: there is no destination menu.
+- How: climb very high in a ship with thrusters. Once in space, fly to whichever planet you choose. A power ring keeps you breathing and flying out there, but it cannot leave a world by itself.
+- The Moon and the Lantern worlds, such as Oa, all share this same space.
+- Warning: the mod is in beta. Back up your world before the first trip.
+@ml_propulsor | Propulsion
+S Fire in the right direction takes you anywhere.
+- Thrusters push ships assembled with the physics assembler.
+- Tip: see fuel and assembly in EMI and Ponder (hold the Ponder key over the item).
+@cs_booster | More Thrust
+S For when one engine is not enough.
+- A booster thruster to get heavy ships off the ground.
+- Tip: read its Ponder before building.
+@cs_vetor | Steering
+S Going up is easy; going the right way is the art.
+- A vector thruster helps aim the ship.
+- Tip: try your maneuvers close to the ground first.
+@cs_rcs | Fine Adjustment
+S In vacuum, a single puff makes a difference.
+- Small thrusters for corrections in space.
+- Tip: place them on opposite sides of the ship.
+@cs_estabilizador | Stability
+S No unwanted pirouettes.
+- When powered, it reduces uncontrolled spinning.
+@cs_separador | Stages
+S Leave behind what has already done its job.
+- A separator lets you drop parts of the ship during the trip.
+- Tip: check its Ponder to understand what stays on each side.
+@ml_titanio | Titanium
+S Lighter than most, stronger than almost anything.
+- The light metal of space engineering.
+- How: mine titanium in the Overworld, then crush or smelt it. Check the routes in EMI.
+- Warning: new ores only generate in unexplored terrain.
+@cs_liga | Titanium Alloy
+S Stronger, still light.
+- For the more demanding parts.
+- How: see the recipe in EMI.
+@ml_capacete | Space Helmet
+S Whoever trusts a single air source does not get to tell the story twice.
+- Lets you breathe in space and underwater.
+- Warning: the helmet alone is not enough. It needs a source of pressurized air, such as a Create backtank.
+- With a lit power ring, Create: Lanterns itself takes care of life support.
+@cs_jetpack | Space Jetpack
+S Gravity has become a suggestion.
+- Personal flight. In this pack, F4 switches the systems on and Space gives vertical thrust.
+- How: fuel it with a lava bucket using Alt and click, or through Create's spout.
+- Tip: it also supplies pressurized air, slowly burning fuel.
+@cs_pernas | Leg Thrusters
+S Steps that turn into flight.
+- They allow flight and soft landings using pressurized air. In this pack, the X key switches damping on.
+- Tip: they last twice as long underwater and four times as long in space.
+@cs_botas | Anchor Boots
+S For those who miss the ground.
+- They give weak gravity on top of blocks: you walk in space as if on solid ground.
+@cs_lua | One Small Step
+S Gray dust, black sky and your blue home on the horizon.
+- Land on the Moon.
+- How: in space, fly to it and descend. Plan both the landing and the way back before you leave.
+- Warning: there is no air. Bring protection, an air source, blocks, food and a way to break your fall.
+@cs_amostras | Lunar Samples
+S Ordinary stones up there, precious down here.
+- Moon rock is worth its weight in gold to Lanterns.
+- How: mine the regolith and lunar rock. They go into the liquid light recipes, together with the item of each color, glowstone dust and water in a heated Create mixer.
+- Tip: loose regolith and aged basalt are used by some colors too.
+@cs_satelite | Sputnik
+S A lonely beep in orbit.
+- A tribute to the first satellite.
+- Tip: read its Ponder to find out what it does.
+@mestre_astronauta | Space Engineer
+S It is no longer an expedition. It is a home among the stars.
+- Goal of your choice: complete any 4 of the 10 quests connected here.
+- Equip your ship and yourself your own way.
+@fg_plano | Rocket Plan
+S Every rocket is a handful of good ideas held together by titanium.
+- A working rocket needs five things: a frame, a thruster, fuel, a way to steer and a way to stay upright.
+- The next quests build them in that order, with Create machines, titanium and the Physics Assembler from Takeoff.
+- Warning: the exhaust of a rocket thruster is extremely hot. Keep the launch pad clear of wood, and of people.
+- Tip: build a small test rocket first, in a copy of your world. Cosmonautics is still in beta.
+@fg_chapas | Sheets
+S Rockets are mostly metal that has been pressed flat.
+- Titanium sheets and titanium alloy sheets are the plates of every engine part.
+- How: press titanium ingots into sheets with the Create press. The alloy is mixed: three titanium ingots and a netherite scrap give four alloy ingots. Press those into sheets too.
+- Warning: the alloy needs a superheated mixer, so feed a blaze burner with a blaze cake.
+- Tip: you need plenty of titanium ingots first. See the Titanium quest.
+@fg_bico | Titanium Nozzle
+S The business end of a rocket.
+- The nozzle shapes the exhaust. A thruster without one is just a very expensive barrel.
+- How: craft it from an obsidian sheet, titanium alloy sheets, a titanium sheet and titanium alloy ingots. The layout is in EMI.
+@fg_propulsor | The Thruster
+S The heart of the rocket.
+- A rocket thruster burns liquid fuel and pushes the ship the other way.
+- How: it is made in the Create mechanical crafter from iron sheets, an iron ingot, obsidian sheets, a titanium sheet, a titanium ingot and the nozzle. Look at the grid in EMI.
+- Tip: open its Ponder, Rocket Thruster: Power and Fueling, before you place it.
+@fg_combustivel | Fuel
+S Lava is the cheap propellant, and the world has plenty of it.
+- The rocket thruster burns lava. It needs a steady supply through Create pipes, and the pump's speed sets the throttle.
+- How: fill a fluid tank with lava and run pipes from a mechanical pump to the thruster.
+- Tip: engineer's goggles show the thruster's status, fuel buffer, current thrust and time remaining.
+- Tip: the booster thruster is the other option. It is solid fuel, burns coal blocks and cannot be throttled or switched off once lit.
+@fg_estrutura | The Frame
+S A rocket that falls apart on the pad was only a pile of blocks.
+- Build the hull around the thruster and the tank, then turn it into a ship.
+- How: hold right click on a Physics Assembler and pull the lever, as in Takeoff. Confirm here when your rocket is assembled.
+- Tip: try the ship on the ground before the first flight, and fix whatever tips over.
+@fg_controle | Throttle
+S Thrust you cannot adjust is just a very fast mistake.
+- Thrust follows the pump's rotation speed, so controlling the speed controls the engine.
+- How: put a Create rotational speed controller on the shaft that drives the pump.
+- Tip: for steering, see At the Helm: the steering wheel and the throttle lever.
+@fg_estabilizar | Keep It Upright
+S Space has no floor to lean on.
+- A magnetic stabilizer dampens the ship's spin while it is powered. Small RCS thrusters on opposite sides correct what is left.
+- A vector thruster can also tilt the main engine, steered by redstone signals on its sides.
+- Warning: in a vacuum a spin never stops by itself.
+@fg_lancar | Launch
+S Ten, nine, eight... pull the lever.
+- Fuel up, open the throttle and climb. Straight up is the easiest path.
+- Past the thin air the sky darkens and stars appear. Reaching deep space completes Into Space.
+- Warning: back up your world before the first launch.
+@fg_orbita | Reading Your Orbit
+S Going up is not enough. You also have to stay.
+- Your Space Helmet shows a small display: ORB for orbit, ALT for altitude, SPD for speed and ECC for the eccentricity of your orbit.
+- Tip: there is a key that toggles the helmet's orbit alignment helper. Look under Controls, Cosmonautics.
+@fg_volta | Coming Home
+S Everything that goes up has to be planned to come down.
+- Plan the descent before you leave: fuel for the landing, or leg thrusters to soften it.
+- Copper leg thrusters allow soft landings using pressurized air. Anchor boots make walking on a hull easier.
+@fg_sangue | Blazing Fuel
+S Lava burns. Blazing blood burns better.
+- Cosmonautics rates each rocket fuel by name: kerosene 1.4, diesel, fuel oil and LPG 1.2, gasoline 1.1, lava 1.0. The better fuels also burn more slowly.
+- In this pack Blazing Blood from Modern Foundry is rated 1.5, above kerosene, so a rocket gets more out of every bucket.
+- How: pour Blazing Blood into the thruster the same way as lava. Engineer's goggles show the fuel quality.
+- Tip: any fluid in the common fuel, biodiesel, ethanol or crude oil tags is also accepted, at the lava rating of 1.0.
+@fg_titanio | Titanium Tools
+S The metal that took you to orbit can also be a pickaxe.
+- Titanium and titanium alloy are Modern Foundry materials. Make tool parts from their ingots, nuggets or blocks in the Part Builder.
+- Titanium has a head durability of 900 and mines at diamond level. Titanium alloy reaches 1300 and mines at netherite level.
+- Tip: neither metal has a molten form, so they cannot be cast in the smeltery. Only the Part Builder makes parts from them.

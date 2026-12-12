@@ -1,0 +1,637 @@
+{
+	id: "63C64B33652AE259"
+	group: "7B6CFABB884CB868"
+	order_index: 7
+	filename: "aeronautica"
+	icon: {
+		count: 1
+		id: "aeronautics:propeller_bearing"
+	}
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "552C18957E5E2248"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "simulated:physics_assembler"
+			}
+			tasks: [
+				{
+					id: "5570D762D1069A67"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:physics_assembler"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "19D91E290AAD698C"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:honey_glue"
+					}
+				}
+			]
+		}
+		{
+			id: "57A577A6B2F87623"
+			x: 1.75d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "simulated:honey_glue"
+			}
+			tasks: [
+				{
+					id: "5BBAEDA82A9939EF"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:honey_glue"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "002C5A6CB34A33B4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "1F4E3B523500A796"
+			x: 1.75d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "simulated:contraption_diagram"
+			}
+			tasks: [
+				{
+					id: "2244C9F83FA6F2E9"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:contraption_diagram"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6190280E86590E89"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "67E7DB4F832C4E7E"
+			x: 3.5d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "aeronautics:white_envelope"
+			}
+			tasks: [
+				{
+					id: "36B4F719042EE0D8"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+					count: 32L
+				}
+				{
+					id: "49CCC73F5182F043"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:adjustable_burner"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "62643382B262B1F7"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			dependencies: [
+				"552C18957E5E2248"
+			]
+		}
+		{
+			id: "182A7937B577A9D7"
+			x: 5.25d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "aeronautics:steam_vent"
+			}
+			tasks: [
+				{
+					id: "742D051E0897ED54"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:steam_vent"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "296C2AADBC901050"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"67E7DB4F832C4E7E"
+			]
+		}
+		{
+			id: "00E91193BBED298D"
+			x: 7.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "simulated:altitude_sensor"
+			}
+			tasks: [
+				{
+					id: "36EAF1A77E105B3F"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:altitude_sensor"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7452443E831B7D07"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"67E7DB4F832C4E7E"
+			]
+		}
+		{
+			id: "77BC686FDB23EB6B"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "aeronautics:propeller_bearing"
+			}
+			tasks: [
+				{
+					id: "57201383CDB3A0EF"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:propeller_bearing"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "37A5D17031FFA6A5"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:aviators_goggles"
+					}
+				}
+			]
+			dependencies: [
+				"552C18957E5E2248"
+			]
+		}
+		{
+			id: "7258F7B63A1DDA71"
+			x: 5.25d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:blaze_burner"
+			}
+			tasks: [
+				{
+					id: "4836846E53B7D29A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "28BDC80E4AC3976C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			dependencies: [
+				"77BC686FDB23EB6B"
+			]
+		}
+		{
+			id: "2024020AA925A75B"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "simulated:white_symmetric_sail"
+			}
+			tasks: [
+				{
+					id: "57FD3FE3952B94D6"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:white_symmetric_sail"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "0D3AA457807A6B64"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "74A8324F51C4C7C3"
+			x: 7.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "simulated:steering_wheel"
+			}
+			tasks: [
+				{
+					id: "70CDF343F0E20901"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:steering_wheel"
+					}
+				}
+				{
+					id: "597FA8C5BA47A432"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:throttle_lever"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2AD514B6CB80D36A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "0BEC7E2ABDFD77CA"
+			x: 8.75d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "simulated:swivel_bearing"
+			}
+			tasks: [
+				{
+					id: "70E846011BD91028"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:swivel_bearing"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1675905885B70132"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"74A8324F51C4C7C3"
+			]
+		}
+		{
+			id: "25C5718389B27510"
+			x: 5.25d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "simulated:gyroscopic_mechanism"
+			}
+			tasks: [
+				{
+					id: "738ED0773E87AAC9"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:gyroscopic_mechanism"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "27AB7E85A124363F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "6E57BF14360E6ECF"
+			x: 7.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "aeronautics:gyroscopic_propeller_bearing"
+			}
+			tasks: [
+				{
+					id: "4E10476B3D2100BB"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:gyroscopic_propeller_bearing"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5F402F8BBB7CCA97"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			dependencies: [
+				"25C5718389B27510"
+			]
+		}
+		{
+			id: "5747EFB5F3000BB3"
+			x: 8.75d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "simulated:navigation_table"
+			}
+			tasks: [
+				{
+					id: "22AC36F1DD894ACD"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:navigation_table"
+					}
+				}
+				{
+					id: "4949BBAEBEE9CC5C"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:gimbal_sensor"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3DE83A0EF77BF4EC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"25C5718389B27510"
+			]
+		}
+		{
+			id: "1570089B7F95AD26"
+			x: 8.75d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "simulated:docking_connector"
+			}
+			tasks: [
+				{
+					id: "341DD2EC99F769E4"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:docking_connector"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "36A25BE7FC8386CE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "53408F6CD84052B8"
+			x: 10.5d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "aeronautics:end_stone_powder"
+			}
+			tasks: [
+				{
+					id: "0DB76B8ADCB70D02"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:end_stone_powder"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "40F2568DBEEFF1C6"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"67E7DB4F832C4E7E"
+			]
+		}
+		{
+			id: "25F66182EDDE9210"
+			x: 1.75d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "offroad:wheel_mount"
+			}
+			tasks: [
+				{
+					id: "292B8FC302E03799"
+					type: "item"
+					item: {
+						count: 1
+						id: "offroad:wheel_mount"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "19631149524604C6"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			dependencies: [
+				"552C18957E5E2248"
+			]
+		}
+		{
+			id: "61A7EAA079C8515D"
+			x: 3.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "offroad:borehead_bearing"
+			}
+			tasks: [
+				{
+					id: "0391E3EF729902AB"
+					type: "item"
+					item: {
+						count: 1
+						id: "offroad:borehead_bearing"
+					}
+				}
+				{
+					id: "390A41B81D977E30"
+					type: "item"
+					item: {
+						count: 1
+						id: "offroad:rockcutting_wheel"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "15AA0858AC0DCA58"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"25F66182EDDE9210"
+			]
+		}
+		{
+			id: "39748F885D7B6190"
+			x: 14.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "aeronautics:propeller_bearing"
+			}
+			tasks: [
+				{
+					id: "13F4B9F1E799B561"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3D999F1AD7981C9F"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			dependencies: [
+				"00E91193BBED298D"
+				"2024020AA925A75B"
+				"74A8324F51C4C7C3"
+				"6E57BF14360E6ECF"
+				"5747EFB5F3000BB3"
+				"1570089B7F95AD26"
+				"25F66182EDDE9210"
+				"61A7EAA079C8515D"
+			]
+			min_required_dependencies: 4
+			size: 1.8d
+			shape: "gear"
+			optional: true
+		}
+	]
+	quest_links: [
+		{
+			id: "3AA7AC88F571F705"
+			linked_quest: "63C2ABC8B57CDDAF"
+			x: 0.0d
+			y: -1.25d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				7C5253DB124A6297: false
+				542A0FAF4EDCB634: false
+			}
+		}
+		{
+			id: "1C01C2C95AE39F44"
+			linked_quest: "77E9DBDB70524F58"
+			x: 4.8d
+			y: 1.5d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				345655FBF566B7DA: false
+			}
+		}
+		{
+			id: "28DDAFC7E53653BB"
+			linked_quest: "70913171CCF6D66A"
+			x: 3.5d
+			y: 1.25d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				2DC62C95DF5A76E1: false
+			}
+		}
+	]
+	images: [
+		{
+			x: 7.2d
+			y: -4.7d
+			width: 16.5938d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_aeronautica.png"
+			order: 0
+		}
+	]
+}

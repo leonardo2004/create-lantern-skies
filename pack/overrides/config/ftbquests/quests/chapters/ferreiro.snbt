@@ -1,0 +1,985 @@
+{
+	id: "3DD762A6953CD822"
+	group: "7B6CFABB884CB868"
+	order_index: 11
+	filename: "ferreiro"
+	icon: {
+		count: 1
+		id: "modernfoundry:pickaxe"
+	}
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "4E22F93E5EB11075"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:materials_and_you"
+			}
+			tasks: [
+				{
+					id: "39671838BBBD6340"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:materials_and_you"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2EF64F8BAFEE3394"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "64B0F69FAF3F650A"
+			x: 1.75d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:part_builder"
+			}
+			tasks: [
+				{
+					id: "65092314238A31E6"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:part_builder"
+					}
+				}
+				{
+					id: "569E5B3D804DDE5A"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:tinker_station"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "303481E53FBB2E7C"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:materials_and_you"
+					}
+				}
+			]
+		}
+		{
+			id: "7E6A82C269B7DEC2"
+			x: 3.5d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:pickaxe"
+			}
+			tasks: [
+				{
+					id: "08521E5DD53DE26E"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:pickaxe"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0AC1D4A71CA0AB1A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			dependencies: [
+				"64B0F69FAF3F650A"
+			]
+		}
+		{
+			id: "4127389A751BC421"
+			x: 5.25d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			tasks: [
+				{
+					id: "47964133DE1112AC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "43C73D56838EE200"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			dependencies: [
+				"7E6A82C269B7DEC2"
+			]
+		}
+		{
+			id: "770D50C2DD6BA0C9"
+			x: 1.75d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:grout"
+			}
+			tasks: [
+				{
+					id: "6D10F2AD3F499D8B"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:grout"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "2C49EB206E7D51B7"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:puny_smelting"
+					}
+				}
+			]
+		}
+		{
+			id: "3922825ABCAB02E0"
+			x: 3.5d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:seared_melter"
+			}
+			tasks: [
+				{
+					id: "296482DD9B84DD8D"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:seared_melter"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "14A680BD45779528"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:seared_brick"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"770D50C2DD6BA0C9"
+			]
+		}
+		{
+			id: "0E4DB8DC729291EA"
+			x: 5.25d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:seared_table"
+			}
+			tasks: [
+				{
+					id: "5D93457B2269C1DD"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:seared_table"
+					}
+				}
+				{
+					id: "10DBDF3A2D6D1EA1"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:seared_basin"
+					}
+				}
+				{
+					id: "49A49A63FB1F9954"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:seared_faucet"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7BA5D71CB7BDC1AC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"3922825ABCAB02E0"
+			]
+		}
+		{
+			id: "1D223A5B93B7D4A6"
+			x: 7.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:pick_head_cast"
+			}
+			tasks: [
+				{
+					id: "2CFFD2B57FAF5E23"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:pick_head_cast"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3DDF278A40D15549"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"0E4DB8DC729291EA"
+			]
+		}
+		{
+			id: "67685F6175CF5A5E"
+			x: 7.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:smeltery_controller"
+			}
+			tasks: [
+				{
+					id: "152AD428DA270743"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:smeltery_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "23E3F3F38D9BC9B1"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			dependencies: [
+				"770D50C2DD6BA0C9"
+			]
+		}
+		{
+			id: "1E03CFD8DCDD990E"
+			x: 8.75d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:rose_gold_ingot"
+			}
+			tasks: [
+				{
+					id: "1DAA8C8AFE486BCA"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:rose_gold_ingot"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "0B3C59FC23D3E538"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"67685F6175CF5A5E"
+			]
+		}
+		{
+			id: "2417D17044333243"
+			x: 10.5d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:cobalt_ingot"
+			}
+			tasks: [
+				{
+					id: "7F377619290AEA0E"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:cobalt_ingot"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "12B474E6542716F6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"1E03CFD8DCDD990E"
+			]
+		}
+		{
+			id: "34D3F1231302EAA5"
+			x: 12.25d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:manyullyn_ingot"
+			}
+			tasks: [
+				{
+					id: "4F1F733B9ED898FD"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:manyullyn_ingot"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5221E3ADE58EAEC1"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "18498DCA3AD4F4E1"
+					type: "choice"
+					table_id: 3605839784590820669L
+				}
+			]
+			dependencies: [
+				"2417D17044333243"
+			]
+		}
+		{
+			id: "4D898512AFDA21F0"
+			x: 8.75d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:tinkers_anvil"
+			}
+			tasks: [
+				{
+					id: "4267218C3CDB2150"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:tinkers_anvil"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "33B2A8A69ACA134C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"67685F6175CF5A5E"
+			]
+		}
+		{
+			id: "21D0119DF5383956"
+			x: 14.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:foundry_controller"
+			}
+			tasks: [
+				{
+					id: "221351718BA53680"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:foundry_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "66CEFD3BE08919CB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"34D3F1231302EAA5"
+			]
+		}
+		{
+			id: "711B8224E1D6A8F1"
+			x: 3.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "minecraft:slime_block"
+			}
+			tasks: [
+				{
+					id: "09F9EA86CD872268"
+					type: "structure"
+					structure: "modernfoundry:sky_slime_island"
+				}
+			]
+			rewards: [
+				{
+					id: "7DD17342ADEC16B8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "52F72DC610FD8B9D"
+			x: 10.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			tasks: [
+				{
+					id: "336236EA970DDEDB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "62684FF2EDA4BD54"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"7E6A82C269B7DEC2"
+			]
+		}
+		{
+			id: "7824D303A9AB9CFE"
+			x: 15.75d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:tinker_station"
+			}
+			tasks: [
+				{
+					id: "1D71037EC727B387"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5FA449287198F150"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"4127389A751BC421"
+				"1D223A5B93B7D4A6"
+				"1E03CFD8DCDD990E"
+				"4D898512AFDA21F0"
+				"711B8224E1D6A8F1"
+				"34D3F1231302EAA5"
+			]
+			min_required_dependencies: 4
+			size: 1.8d
+			shape: "gear"
+			optional: true
+		}
+		{
+			id: "200AE016E093EE1B"
+			x: 12.25d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:cobalt_ingot"
+			}
+			tasks: [
+				{
+					id: "62FCC35FE5B30BB8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1D82C2534F1F0C4D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"1E03CFD8DCDD990E"
+			]
+		}
+		{
+			id: "6CE1D196B348CD71"
+			x: 7.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "minecraft:rabbit_foot"
+			}
+			tasks: [
+				{
+					id: "57B40C1EC66559E8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6638C4E809273669"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"4127389A751BC421"
+			]
+		}
+		{
+			id: "230838F9DB093C63"
+			x: 8.75d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			tasks: [
+				{
+					id: "10009C27A89EF75E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "28D95C3AB2FFAC20"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"4127389A751BC421"
+			]
+		}
+		{
+			id: "2DB040AF7863DA31"
+			x: 7.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "minecraft:quartz"
+			}
+			tasks: [
+				{
+					id: "67F19BE9678FD223"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "20385E51316D8B54"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"4127389A751BC421"
+			]
+		}
+		{
+			id: "1EAEAE8703F87B74"
+			x: 10.5d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:infused_breath"
+			}
+			tasks: [
+				{
+					id: "0FFD4ECD2581EC22"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "36ACF5A629D7E432"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			dependencies: [
+				"230838F9DB093C63"
+			]
+		}
+		{
+			id: "6705E03F15CFAAD4"
+			x: 5.25d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "minecraft:zombie_head"
+			}
+			tasks: [
+				{
+					id: "44D0497B993EB44C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:zombie_head"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "04DCBAE042A081C6"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"4127389A751BC421"
+			]
+		}
+		{
+			id: "32465A795D84BFAA"
+			x: 10.5d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "minecraft:netherite_pickaxe"
+			}
+			tasks: [
+				{
+					id: "4700BBA5786BDF9B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1986268D50439A15"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"52F72DC610FD8B9D"
+			]
+		}
+		{
+			id: "2A2A18957C3AA875"
+			x: 12.25d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			tasks: [
+				{
+					id: "7EAAF20DC6A4A890"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6FB6B547BB93F882"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"32465A795D84BFAA"
+			]
+		}
+		{
+			id: "51FC39DF5421ECF9"
+			x: 8.75d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "minecraft:phantom_membrane"
+			}
+			tasks: [
+				{
+					id: "7696ABA151DB0D8A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "43021A3C40D4577D"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"1D223A5B93B7D4A6"
+			]
+		}
+		{
+			id: "04204E71DADD1BA1"
+			x: 17.5d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "caminhos:scorched_electric_heater"
+			}
+			tasks: [
+				{
+					id: "0369A6F7DD370BD1"
+					type: "item"
+					item: {
+						count: 1
+						id: "caminhos:scorched_electric_heater"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0CA175C18801C239"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"2D9E993DA37AFE80"
+			]
+			optional: true
+		}
+		{
+			id: "2D9E993DA37AFE80"
+			x: 15.75d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "caminhos:electric_heater"
+			}
+			tasks: [
+				{
+					id: "1F3247543FB5B793"
+					type: "item"
+					item: {
+						count: 1
+						id: "caminhos:electric_heater"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5A7DCA50B703B4F2"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"67685F6175CF5A5E"
+			]
+		}
+		{
+			id: "320DC4119067F388"
+			x: 14.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "rocketnautics:raw_titanium"
+			}
+			tasks: [
+				{
+					id: "16F0990F8CB0C580"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:raw_titanium"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "12E29F67E35435E7"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"200AE016E093EE1B"
+				"67685F6175CF5A5E"
+			]
+		}
+		{
+			id: "78708230499D6162"
+			x: 8.75d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "irons_spellbooks:fire_upgrade_orb"
+			}
+			tasks: [
+				{
+					id: "3518B19890605919"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "16522C5C288B9685"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"4127389A751BC421"
+			]
+		}
+		{
+			id: "5A7002E1682FFB40"
+			x: 10.5d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "irons_spellbooks:arcane_anvil"
+			}
+			tasks: [
+				{
+					id: "46F52561554D185C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "638C5F4468124CFC"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"78708230499D6162"
+			]
+		}
+		{
+			id: "2CE406338E5E66D8"
+			x: 12.25d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "thaumaturge:salis_mundus"
+			}
+			tasks: [
+				{
+					id: "7A08791EA2A74646"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "09E427BCD7C70869"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"4127389A751BC421"
+			]
+		}
+		{
+			id: "6438F4C39631A2FF"
+			x: 14.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "ars_nouveau:source_gem_block"
+			}
+			tasks: [
+				{
+					id: "171E32FF131CFEF7"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7A8A649E90073814"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"4127389A751BC421"
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "4EAE46F1DEFD62F2"
+			linked_quest: "65AFDD1F401D32FB"
+			x: 5.25d
+			y: 3.75d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				34D223FAFF266F7E: false
+			}
+		}
+		{
+			id: "010A3A4BB59382A1"
+			linked_quest: "30ACCBB2324DEDBE"
+			x: 10.5d
+			y: 0.8d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				5BD4213BDCB10B24: false
+			}
+		}
+	]
+	images: [
+		{
+			x: 8.75d
+			y: -4.7d
+			width: 10.7812d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_ferreiro.png"
+			order: 0
+		}
+	]
+}

@@ -1,0 +1,1045 @@
+## Materiais | Tinkers' Material Rankings
+@rank_guia | Reading the Rankings
+S Every metal has a story. These pages tell you which ones are worth the trip.
+- These rankings list the 91 materials you can actually get in this pack, with the numbers Modern Foundry gives them.
+- A tool takes its head stats from the head part, then the handle and binding multiply them. The best tool mixes materials.
+- Mining tier decides which blocks a tool can break: wood, gold, stone, iron, diamond, netherite.
+- Every material also brings traits. Hover over a part in the Part Builder or read the encyclopedia to see them.
+- Tip: open each quest here to see the top ten for that job.
+@rank_mineracao | Best for Mining
+S Fast heads dig fast. High tiers dig anything.
+- Ranked by mining tier, then mining speed:
+- 1. Prometheum: netherite tier, speed 20
+- 2. Duratium: netherite tier, speed 8.5
+- 3. Hepatizon: netherite tier, speed 8
+- 4. Knightmetal: netherite tier, speed 8
+- 5. Titanium Alloy: netherite tier, speed 7.5
+- 6. Void Metal: netherite tier, speed 7.5
+- 7. Knightslime: netherite tier, speed 7.5
+- 8. Adamant: netherite tier, speed 7
+- 9. Nethersteel: netherite tier, speed 7
+- 10. Pyrium: netherite tier, speed 7
+@rank_ataque | Best for Weapons
+S Some metals were born to cut.
+- Ranked by attack from the head part:
+- 1. Prometheum: attack 9, durability 9000
+- 2. Manyullyn: attack 3.5, durability 1250
+- 3. Void Metal: attack 3.5, durability 900
+- 4. Titanium Alloy: attack 3.25, durability 1300
+- 5. Duratium: attack 3.25, durability 1250
+- 6. Adamant: attack 3.25, durability 1150
+- 7. Nethersteel: attack 3.25, durability 1150
+- 8. Knightslime: attack 3.25, durability 1047
+- 9. Pyrium: attack 3, durability 1000
+- 10. Blazing Bone: attack 3, durability 530
+@rank_durabilidade | Toughest Heads
+S Fewer trips to the repair kit.
+- Ranked by head durability:
+- 1. Prometheum: 9000
+- 2. Queen's Slime: 1650
+- 3. Titanium Alloy: 1300
+- 4. Manyullyn: 1250
+- 5. Duratium: 1250
+- 6. Cinderslime: 1221
+- 7. Adamant: 1150
+- 8. Nethersteel: 1150
+- 9. Knightslime: 1047
+- 10. Slimesteel: 1040
+@rank_cabos | Best Handles
+S A good grip makes the whole tool better.
+- Handles multiply the head: durability, mining speed, attack speed and attack. Ranked by the sum of the four:
+- 1. Prometheum: durability +25%, mining +25%, attack speed +45%, attack +25%
+- 2. Titanium Alloy: durability +10%, mining +10%, attack speed +5%, attack +15%
+- 3. Duratium: durability +15%, mining +20%, attack speed +5%, attack +0%
+- 4. Titanium: durability +10%, mining +10%, attack speed +10%, attack +0%
+- 5. Brass: durability +5%, mining +10%, attack speed +10%, attack +5%
+- 6. Cinderslime: durability +20%, mining +10%, attack speed -10%, attack +0%
+- 7. Hepatizon: durability +10%, mining +20%, attack speed +0%, attack -10%
+- 8. Energite: durability -5%, mining +15%, attack speed +10%, attack +0%
+- 9. Mithril: durability +0%, mining +10%, attack speed +10%, attack +0%
+- 10. Pyrium: durability +0%, mining +0%, attack speed +10%, attack +10%
+@rank_armadura | Best Armor Plating
+S Wear the best of what you dug up.
+- Ranked by the armor of a full set of plating (helmet, chestplate, leggings and boots), then toughness:
+- 1. Prometheum: armor 24, toughness 5, knockback resistance 20%, up to 6066 durability
+- 2. Duratium: armor 18, toughness 3, knockback resistance 5%, up to 842 durability
+- 3. Nethersteel: armor 17, toughness 3, knockback resistance 10%, up to 775 durability
+- 4. Adamant: armor 17, toughness 2.5, knockback resistance 10%, up to 775 durability
+- 5. Titanium Alloy: armor 16, toughness 3, knockback resistance 5%, up to 876 durability
+- 6. Manyullyn: armor 16, toughness 3, knockback resistance 5%, up to 630 durability
+- 7. Pyrium: armor 16, toughness 2.5, up to 674 durability
+- 8. Titanium: armor 16, toughness 2, up to 607 durability
+- 9. Void Metal: armor 16, toughness 2, up to 607 durability
+- 10. Hepatizon: armor 16, toughness 2, knockback resistance 10%, up to 576 durability
+@rank_arcos | Best Bow Limbs
+S The bow is only as good as its limbs.
+- Ranked by velocity, draw speed and accuracy together:
+- 1. Prometheum: velocity +35%, draw speed +20%, accuracy +20%, durability 9000
+- 2. Void Metal: velocity +15%, draw speed +5%, accuracy +15%, durability 900
+- 3. Mithril: velocity +10%, draw speed +10%, accuracy +10%, durability 700
+- 4. Pyrium: velocity +10%, draw speed +15%, accuracy +5%, durability 1000
+- 5. Energite: velocity +10%, draw speed +15%, accuracy +0%, durability 500
+- 6. Titanium: velocity +10%, draw speed +10%, accuracy +5%, durability 900
+- 7. Duratium: velocity +15%, draw speed +5%, accuracy +5%, durability 1250
+- 8. Titanium Alloy: velocity +20%, draw speed +0%, accuracy +5%, durability 1300
+- 9. Thaumium: velocity +5%, draw speed +5%, accuracy +10%, durability 780
+- 10. Cobalt: velocity +5%, draw speed +5%, accuracy +5%, durability 800
+@rank_tiers | Mining Tiers
+S What each metal can break.
+- Netherite: Adamant, Cinderslime, Duratium, Hepatizon, Knightmetal, Knightslime, Manyullyn, Nethersteel, Prometheum, Pyrium, Queen's Slime, Titanium Alloy, Void Metal.
+- Diamond: Amethyst Bronze, Biosteel, Bronze, Cobalt, Constantan, Energite, Mithril, Nahuatl, Pig Iron, Slimesteel, Steel, Thaumium, Titanium.
+- Iron: Blazing Bone, Brass, Cast Iron, Copper, Electrum, Iron, Lead, Necrotic Bone, Nickel, Rose Quartz, Scorched Stone, Seared Stone, Venombone, Zinc.
+- Stone: Andesite Alloy, Bone, Chorus, Flint.
+- Gold: Rose Gold.
+- Wood: Wood.
+@mat_feather | Feather
+S Know your material before you forge with it.
+- How: from Feather.
+- Material tier 0. Used for: fletching.
+@mat_leather | Leather
+S Know your material before you forge with it.
+- How: from Leather.
+- Material tier 0. Used for: skull, armor, repair kit, bowstring, cuirass, binding.
+- Trait: Tanned: Tool no longer takes double or more damage from certain actions.
+- Trait on skull: Consecrated Skull
+- Trait on skull: Zombie Disguise: Makes you look more like a zombie to other zombies, reducing detection range.
+- Trait on laces: Rugged: Allows walking on hazardous blocks such as powder snow, magma, and cactus.
+@mat_string | String
+S Know your material before you forge with it.
+- How: from String.
+- Material tier 0. Used for: skull, bowstring, repair kit, binding.
+- Trait: Stringy: Tool can be repaired using string.
+- Trait on skull: Boon of Sssss: Increases duration of positive effects.
+- Trait on skull: Spider Disguise: Makes you look more like a spider to other spiders, reducing detection range.
+- Trait on laces: Step Up: Allows climbing taller blocks as if they were stairs.
+@mat_wood | Wood
+S Know your material before you forge with it.
+- How: from Oak Planks.
+- Material tier 0. Used for: arrow shaft, bow grip, handle, bow limb, shield core, head, binding.
+- Head: 60 durability, 0 attack, 2 mining speed, mines up to wood.
+- Handle: durability +0%, attack +0%, attack speed +0%, mining speed +0%.
+- Bow limb: 60 durability, velocity +0%, draw speed +0%, accuracy +0%.
+- Trait: Cultivated: Tool practically grows more material when repairing.
+- Trait on arrow shaft: Economical: Doubles the number of arrows crafted.
+@mat_andesite_alloy | Andesite Alloy
+S Know your material before you forge with it.
+- How: from Andesite Alloy (Create).
+- Material tier 1. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 220 durability, 1.5 attack, 5 mining speed, mines up to stone.
+- Stands out: the highest durability of its tier; the highest attack of its tier; the highest mining speed of its tier.
+- Handle: durability +0%, attack +0%, attack speed +0%, mining speed +5%.
+- Bow limb: 220 durability, velocity +5%, draw speed +0%, accuracy +5%.
+- Armor: 8.5 armor for a full set, toughness 0, up to 198 durability per piece.
+- Trait: Stonebound: The tool mines faster as it wears out, but does less damage.
+- Trait on armor: Stoneshield: Mined stone has a chance to protect the tool from future damage.
+- Trait on plating leggings: Stoneshield: Mined stone has a chance to protect the tool from future damage.
+- Trait on plating shield: Stoneshield: Mined stone has a chance to protect the tool from future damage.
+- Trait on plating boots: Stoneshield: Mined stone has a chance to protect the tool from future damage.
+- Trait on plating helmet: Stoneshield: Mined stone has a chance to protect the tool from future damage.
+- Trait on plating chestplate: Stoneshield: Mined stone has a chance to protect the tool from future damage.
+@mat_bamboo | Bamboo
+S Know your material before you forge with it.
+- How: from Bamboo Block.
+- Material tier 1. Used for: arrow shaft, bow grip, bow limb, shield core.
+- Bow limb: 70 durability, velocity -5%, draw speed +10%, accuracy -5%.
+- Trait: Unburdened: Movement speed is hindered less when using the item.
+- Trait on arrow shaft: Woodwind: Moves more freely in the wind, granting a large accuracy bonus, plus a velocity bonus to thrown ammo. Some even claim to hear music as it flies.
+@mat_bone | Bone
+S Know your material before you forge with it.
+- How: from Bone.
+- Material tier 1. Used for: arrow shaft, bow grip, handle, skull, bow limb, shield core, head, binding, repair kit.
+- Head: 100 durability, 1.25 attack, 2.5 mining speed, mines up to stone.
+- Stands out: the lowest mining speed of its tier.
+- Handle: durability -25%, attack +0%, attack speed +10%, mining speed +0%.
+- Bow limb: 100 durability, velocity -5%, draw speed +5%, accuracy +5%.
+- Trait: Armor Pierce: Attacks cancels out some of the target's armor!.
+- Trait on arrow shaft: Spike: Arrows keeps moving after hitting a target, while thrown ammo disable shields.
+- Trait on skull: Strong Bones: Drinking milk temporarily boosts resistance.
+- Trait on skull: Skeleton Disguise: Makes you look more like a skeleton to other skeletons, reducing detection range.
+- Trait on shield core: Piercing Guard: Cancels out some of the attacker's armor after they hit you.
+@mat_cactus | Cactus
+S Know your material before you forge with it.
+- How: from Cactus.
+- Material tier 1. Used for: arrow shaft, bow grip, bow limb, shield core.
+- Bow limb: 110 durability, velocity +5%, draw speed -5%, accuracy -10%.
+- Trait: Spiny: Boosts the projectile's damage, but damages you when used.
+- Trait on shield core: Thorns: Harness the power of the guardian, causing attackers to sometimes take damage.
+@mat_chorus | Chorus
+S Know your material before you forge with it.
+- How: from Popped Chorus Fruit.
+- Material tier 1. Used for: arrow shaft, bow grip, handle, bow limb, shield core, head, binding.
+- Head: 180 durability, 1 attack, 3 mining speed, mines up to stone.
+- Stands out: the second highest durability of its tier; the lowest attack of its tier.
+- Handle: durability +10%, attack +0%, attack speed -10%, mining speed -5%.
+- Bow limb: 180 durability, velocity -5%, draw speed -5%, accuracy +10%.
+- Trait: Enderference: Prevents target from teleporting for a short time.
+- Trait on shield core: Enderclearance: Has a chance to teleport the target away. On armor, the target is the attacker.
+@mat_copper | Copper
+S Know your material before you forge with it.
+- How: from Copper Ingot.
+- Material tier 1. Used for: bow grip, handle, skull, bow limb, armor, armor plating, head, binding.
+- Head: 210 durability, 0.5 attack, 5 mining speed, mines up to iron.
+- Stands out: the lowest attack of its tier.
+- Handle: durability -20%, attack +5%, attack speed +0%, mining speed +10%.
+- Bow limb: 210 durability, velocity +5%, draw speed -10%, accuracy +0%.
+- Armor: 7 armor for a full set, toughness 0, up to 234 durability per piece.
+- Trait: Dwarven: Tool mines faster and has more projectile velocity the deeper you mine, but loses effectiveness if you go too high.
+- Trait on skull: Respiration Skull
+- Trait on skull: Drowned Disguise: Makes you look more like a drowned to other drowned, reducing detection range.
+- Trait on armor: Depth Protection: Armor has more protection the deeper you mine, but loses effectiveness if you go too high.
+- Trait on plating leggings: Depth Protection: Armor has more protection the deeper you mine, but loses effectiveness if you go too high.
+- Trait on plating shield: Depth Protection: Armor has more protection the deeper you mine, but loses effectiveness if you go too high.
+- Trait on plating boots: Depth Protection: Armor has more protection the deeper you mine, but loses effectiveness if you go too high.
+- Trait on plating helmet: Depth Protection: Armor has more protection the deeper you mine, but loses effectiveness if you go too high.
+- Trait on plating chestplate: Depth Protection: Armor has more protection the deeper you mine, but loses effectiveness if you go too high.
+@mat_flint | Flint
+S Know your material before you forge with it.
+- How: from Flint.
+- Material tier 1. Used for: arrow head, handle, head, binding.
+- Head: 85 durability, 1.25 attack, 3.5 mining speed, mines up to stone.
+- Stands out: the lowest durability of its tier; the second highest attack of its tier; the second highest mining speed of its tier.
+- Handle: durability -15%, attack +10%, attack speed +0%, mining speed +0%.
+- Trait: Jagged: Every point durability lost increases damage, but decreases mining speed.
+- Trait on arrow head: Tippable: Upon hit, applies the effects of the potion casted on this projectile.
+@mat_horn | Horn
+S Know your material before you forge with it.
+- How: from Goat Horn.
+- Material tier 1. Used for: repair kit.
+- Trait on ribcage: Ram Attack: Deals bonus damage while sprinting.
+@mat_leaves | Leaves
+S Know your material before you forge with it.
+- How: from Jungle Leaves.
+- Material tier 1. Used for: fletching.
+- Trait on fletching: Cheap: Halves the number of arrows crafted.
+@mat_paper | Paper
+S Know your material before you forge with it.
+- How: from Paper.
+- Material tier 1. Used for: fletching.
+- Trait on fletching: Weak: Reduces damage when the projectile hits the target.
+@mat_vine | Vine
+S Know your material before you forge with it.
+- How: from Vine.
+- Material tier 1. Used for: repair kit, bowstring, cuirass, binding.
+- Trait: Solar Powered: Tool resists damage in sunlight.
+@mat_aluminum | Aluminum
+S Know your material before you forge with it.
+- How: from Aluminum Ingot (Create: The Factory Must Grow).
+- Material tier 2. Used for: bow grip, bow limb, armor, armor plating.
+- Bow limb: 225 durability, velocity -15%, draw speed +15%, accuracy -5%.
+- Armor: 14 armor for a full set, toughness 0, up to 234 durability per piece.
+- Trait: Featherweight: Tool is so easy to use, it has higher drawspeed and accuracy. Armor makes it easier to use bows and shields but is not highly defensive.
+@mat_amethyst | Amethyst
+S Know your material before you forge with it.
+- How: from Amethyst Shard.
+- Material tier 2. Used for: arrow head.
+- Trait on arrow head: Crystalbound: Gains bonus damage potential, but arrow angle is restricted.
+@mat_brass | Brass
+S Know your material before you forge with it.
+- How: from Brass Ingot (Create).
+- Material tier 2. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 420 durability, 2.5 attack, 7 mining speed, mines up to iron.
+- Handle: durability +5%, attack +5%, attack speed +10%, mining speed +10%.
+- Bow limb: 420 durability, velocity +5%, draw speed +0%, accuracy +5%.
+- Armor: 13.5 armor for a full set, toughness 0, up to 324 durability per piece.
+- Trait: Kinetic: During combat you deal more and more damage every time you take a hit.
+- Trait on armor: Ductile: Tool is longer lasting, damages more and is tougher.
+- Trait on plating leggings: Ductile: Tool is longer lasting, damages more and is tougher.
+- Trait on plating shield: Ductile: Tool is longer lasting, damages more and is tougher.
+- Trait on plating boots: Ductile: Tool is longer lasting, damages more and is tougher.
+- Trait on plating helmet: Ductile: Tool is longer lasting, damages more and is tougher.
+- Trait on plating chestplate: Ductile: Tool is longer lasting, damages more and is tougher.
+@mat_cast_iron | Cast Iron
+S Know your material before you forge with it.
+- How: Cast iron from Create Big Cannons or TFMG: iron smelted again in a blast furnace or cast in a foundry.
+- Material tier 2. Used for: bow grip, handle, armor, bow limb, armor plating, head, binding.
+- Head: 420 durability, 2 attack, 5.5 mining speed, mines up to iron.
+- Stands out: the second highest durability of its tier.
+- Handle: durability +10%, attack +5%, attack speed -5%, mining speed -5%.
+- Bow limb: 420 durability, velocity +5%, draw speed -5%, accuracy +0%.
+- Armor: 15 armor for a full set, toughness 1, 5% knockback resistance, up to 283 durability per piece.
+- Trait: Dense: Tool lasts longer, but is harder to repair.
+- Trait on armor: Projectile Protection: Protects against damage from projectiles.
+- Trait on plating leggings: Projectile Protection: Protects against damage from projectiles.
+- Trait on plating shield: Projectile Protection: Protects against damage from projectiles.
+- Trait on plating boots: Projectile Protection: Protects against damage from projectiles.
+- Trait on plating helmet: Projectile Protection: Protects against damage from projectiles.
+- Trait on plating chestplate: Projectile Protection: Protects against damage from projectiles.
+@mat_cheese | Cheese
+S Know your material before you forge with it.
+- How: from Cheese.
+- Material tier 2. Used for: bowstring, repair kit.
+- Trait: Savory: Smells so good, you cannot resist taking a few bites of your shoes.
+@mat_clay | Clay
+S Know your material before you forge with it.
+- How: from Clay Ball.
+- Material tier 2. Used for: slime.
+- Trait on slime: Self-Forming: Increases armor and knockback resistance.
+@mat_earthslime | Earthslime
+S Know your material before you forge with it.
+- How: from Earthslime Crystal.
+- Material tier 2. Used for: arrow head, slime.
+- Trait on arrow head: Drawback: Causes the arrow to apply knockback in the opposite direction, pulling in the target.
+- Trait on slime: Overgrowth: Tool slowly grows overslime.
+- Trait on slime: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+@mat_glass | Glass
+S Know your material before you forge with it.
+- How: from Glass Pane.
+- Material tier 2. Used for: arrow head.
+- Trait on arrow head: Amorphous: Weapon has reduced projectile power.
+- Trait on arrow head: Smashing: If used on ammo, causes it to break on entity hit, applying the effect of the filled fluid to them.
+- Trait on arrow head: Spilling: If used on a fishing rod, fluid contained in the rod spills onto targets, causing effects based on the fluid.
+@mat_gold | Gold
+S Know your material before you forge with it.
+- How: from Gold Ingot.
+- Material tier 2. Used for: skull, armor, armor plating.
+- Armor: 9 armor for a full set, toughness 0, up to 126 durability per piece.
+- Trait on skull: Chrysophilite: Increases gold gain from ores and monsters.
+- Trait on skull: Piglin Disguise: Makes you look more like a piglin to other piglins, reducing detection range.
+- Trait on armor: Golden: Gives your armor extra golden bling - piglins love it!.
+- Trait on armor: Magic Protection: Protects against damage from magical sources.
+- Trait on plating leggings: Golden: Gives your armor extra golden bling - piglins love it!.
+- Trait on plating leggings: Magic Protection: Protects against damage from magical sources.
+- Trait on plating shield: Magic Protection: Protects against damage from magical sources.
+- Trait on plating boots: Golden: Gives your armor extra golden bling - piglins love it!.
+- Trait on plating boots: Magic Protection: Protects against damage from magical sources.
+- Trait on plating helmet: Golden: Gives your armor extra golden bling - piglins love it!.
+- Trait on plating helmet: Magic Protection: Protects against damage from magical sources.
+- Trait on plating chestplate: Golden: Gives your armor extra golden bling - piglins love it!.
+- Trait on plating chestplate: Magic Protection: Protects against damage from magical sources.
+@mat_gunpowder | Gunpowder
+S Know your material before you forge with it.
+- How: from Gunpowder.
+- Material tier 2. Used for: arrow head, skull.
+- Trait on arrow head: Explosive: Causes the projectile to explode upon hitting the target.
+- Trait on skull: Self Destructive: Can explode by interacting with the helmet while sneaking.
+- Trait on skull: Creeper Disguise: Makes you look more like a creeper to other creepers, reducing detection range.
+@mat_honey | Honey
+S Know your material before you forge with it.
+- How: from Honey Bottle.
+- Material tier 2. Used for: slime.
+- Trait on slime: Scrumptious: Smells so good, you cannot resist taking a few bites of your armor.
+@mat_iron | Iron
+S Know your material before you forge with it.
+- How: from Iron Ingot.
+- Material tier 2. Used for: bow grip, handle, skull, bow limb, armor, armor plating, head, binding.
+- Head: 250 durability, 2 attack, 6 mining speed, mines up to iron.
+- Handle: durability +10%, attack +0%, attack speed +0%, mining speed +0%.
+- Bow limb: 250 durability, velocity +10%, draw speed -20%, accuracy +0%.
+- Armor: 13 armor for a full set, toughness 0, up to 270 durability per piece.
+- Trait: Magnetic: Hitting things attracts nearby items?!.
+- Trait on skull: Rebuff: After taking damage, heals a portion of the lost health over time.
+- Trait on skull: Husk Disguise: Makes you look more like a husk to other husks, reducing detection range.
+- Trait on armor: Projectile Protection: Protects against damage from projectiles.
+- Trait on plating leggings: Projectile Protection: Protects against damage from projectiles.
+- Trait on plating leggings: Iron Armor: Counts towards the Suit Up advancement.
+- Trait on plating shield: Projectile Protection: Protects against damage from projectiles.
+- Trait on plating shield: Iron Armor: Counts towards the Suit Up advancement.
+- Trait on plating boots: Projectile Protection: Protects against damage from projectiles.
+- Trait on plating boots: Iron Armor: Counts towards the Suit Up advancement.
+- Trait on plating helmet: Projectile Protection: Protects against damage from projectiles.
+- Trait on plating helmet: Iron Armor: Counts towards the Suit Up advancement.
+- Trait on plating chestplate: Projectile Protection: Protects against damage from projectiles.
+- Trait on plating chestplate: Iron Armor: Counts towards the Suit Up advancement.
+@mat_lead | Lead
+S Know your material before you forge with it.
+- How: from Lead Ingot (Create Nuclear).
+- Material tier 2. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 200 durability, 1.75 attack, 6.5 mining speed, mines up to iron.
+- Handle: durability -10%, attack +10%, attack speed -10%, mining speed +10%.
+- Bow limb: 200 durability, velocity +15%, draw speed -20%, accuracy -5%.
+- Armor: 10 armor for a full set, toughness 0, 10% knockback resistance, up to 216 durability per piece.
+- Trait: Heavy: Hard to move while wielding, but keeps you mining faster.
+@mat_nautilus | Nautilus
+S Know your material before you forge with it.
+- How: from Nautilus Shell.
+- Material tier 2. Used for: repair kit.
+- Trait on shell: Shell Gut: Grants immunity to Poison I, Hunger II, and Nausea I.
+@mat_necrotic_bone | Necrotic Bone
+S Know your material before you forge with it.
+- How: from Necrotic Bone.
+- Material tier 2. Used for: arrow shaft, bow grip, handle, skull, bow limb, shield core, head, binding, repair kit.
+- Head: 125 durability, 2.25 attack, 4 mining speed, mines up to iron.
+- Stands out: the lowest mining speed of its tier.
+- Handle: durability -30%, attack +5%, attack speed +15%, mining speed +0%.
+- Bow limb: 125 durability, velocity +5%, draw speed +5%, accuracy -15%.
+- Trait: Lifesteal: Critical hits on enemies drains their life to heal you.
+- Trait on skull: Withered Bones: Makes melee damage cause wither, and makes you immune to Wither I.
+- Trait on skull: Wither Skeleton Disguise: Makes you look more like a wither skeleton to other wither skeletons, reducing detection range.
+- Trait on shield core: Restore: Has a chance when taking damage to heal a portion of the damage taken over time.
+@mat_nickel | Nickel
+S Know your material before you forge with it.
+- How: Nickel from Oritech or TFMG ores.
+- Material tier 2. Used for: bow grip, handle, armor, bow limb, armor plating, head, binding.
+- Head: 340 durability, 1.75 attack, 6 mining speed, mines up to iron.
+- Handle: durability +5%, attack +0%, attack speed +0%, mining speed +5%.
+- Bow limb: 340 durability, velocity +0%, draw speed +0%, accuracy +5%.
+- Armor: 15 armor for a full set, toughness 1, up to 229 durability per piece.
+- Trait: Solid: Tool does more damage and armor protects more, but its difficult to move.
+- Trait on armor: Sturdy: Made from the strongest iron.
+- Trait on plating leggings: Sturdy: Made from the strongest iron.
+- Trait on plating shield: Sturdy: Made from the strongest iron.
+- Trait on plating boots: Sturdy: Made from the strongest iron.
+- Trait on plating helmet: Sturdy: Made from the strongest iron.
+- Trait on plating chestplate: Sturdy: Made from the strongest iron.
+@mat_phantom | Phantom Membrane
+S Know your material before you forge with it.
+- How: from Phantom Membrane.
+- Material tier 2. Used for: repair kit, cuirass.
+- Trait: Nightmare Protection: Increases protection in the dark.
+- Trait on shell: Dreambound: Lets you jump again in mid air, but increases gravity.
+@mat_prismarine | Prismarine
+S Know your material before you forge with it.
+- How: from Prismarine Crystals.
+- Material tier 2. Used for: arrow head, repair kit.
+- Trait on arrow head: Fins: On ammo, can move freely underwater and does a bit more damage.
+- Trait on arrow head: Lure: On fishing rods, reduces the time it takes to catch fish.
+- Trait on shell: Thorns Shell
+@mat_redstone | Redstone
+S Know your material before you forge with it.
+- How: from Redstone.
+- Material tier 2. Used for: arrow head.
+- Trait on arrow head: Supercharged: Causes the projectile to move quicker, potentially dealing more damage.
+@mat_rose_quartz | Rose Quartz
+S Know your material before you forge with it.
+- How: from Polished Rose Quartz (Create).
+- Material tier 2. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 300 durability, 2.25 attack, 7.5 mining speed, mines up to iron.
+- Stands out: the second highest mining speed of its tier.
+- Handle: durability -5%, attack +10%, attack speed +5%, mining speed +5%.
+- Bow limb: 300 durability, velocity +5%, draw speed +0%, accuracy +5%.
+- Armor: 10 armor for a full set, toughness 0, up to 234 durability per piece.
+- Trait: Sharpweight
+- Trait on armor: Crystalbound: Gains bonus damage potential, but arrow angle is restricted.
+- Trait on plating leggings: Crystalbound: Gains bonus damage potential, but arrow angle is restricted.
+- Trait on plating shield: Crystalbound: Gains bonus damage potential, but arrow angle is restricted.
+- Trait on plating boots: Crystalbound: Gains bonus damage potential, but arrow angle is restricted.
+- Trait on plating helmet: Crystalbound: Gains bonus damage potential, but arrow angle is restricted.
+- Trait on plating chestplate: Crystalbound: Gains bonus damage potential, but arrow angle is restricted.
+@mat_scorched_stone | Scorched Stone
+S Know your material before you forge with it.
+- How: from Scorched Brick.
+- Material tier 2. Used for: handle, armor, armor plating, head, binding.
+- Head: 120 durability, 2.5 attack, 4.5 mining speed, mines up to iron.
+- Stands out: the lowest durability of its tier; the second highest attack of its tier.
+- Handle: durability -20%, attack +10%, attack speed +5%, mining speed +0%.
+- Armor: 12 armor for a full set, toughness 0, 5% knockback resistance, up to 180 durability per piece.
+- Trait: Scorching: Tool does bonus damage to targets that are on fire.
+- Trait on armor: Scorch Protection: Protects against damage from fire immune mobs and reduces fire time.
+- Trait on plating leggings: Scorch Protection: Protects against damage from fire immune mobs and reduces fire time.
+- Trait on plating shield: Scorch Protection: Protects against damage from fire immune mobs and reduces fire time.
+- Trait on plating boots: Scorch Protection: Protects against damage from fire immune mobs and reduces fire time.
+- Trait on plating helmet: Scorch Protection: Protects against damage from fire immune mobs and reduces fire time.
+- Trait on plating chestplate: Scorch Protection: Protects against damage from fire immune mobs and reduces fire time.
+@mat_seared_stone | Seared Stone
+S Know your material before you forge with it.
+- How: from Seared Brick.
+- Material tier 2. Used for: handle, armor, armor plating, head, binding.
+- Head: 225 durability, 1.5 attack, 6.5 mining speed, mines up to iron.
+- Handle: durability -15%, attack +5%, attack speed +0%, mining speed +10%.
+- Armor: 10 armor for a full set, toughness 0, 10% knockback resistance, up to 252 durability per piece.
+- Trait: Searing: Tool mines meltable blocks such as metal ores faster.
+- Trait on armor: Fire Protection: Protects against damage from fire and reduces fire time.
+- Trait on plating leggings: Fire Protection: Protects against damage from fire and reduces fire time.
+- Trait on plating shield: Fire Protection: Protects against damage from fire and reduces fire time.
+- Trait on plating boots: Fire Protection: Protects against damage from fire and reduces fire time.
+- Trait on plating helmet: Fire Protection: Protects against damage from fire and reduces fire time.
+- Trait on plating chestplate: Fire Protection: Protects against damage from fire and reduces fire time.
+@mat_skyslime | Skyslime
+S Know your material before you forge with it.
+- How: from Skyslime Crystal.
+- Material tier 2. Used for: arrow head, slime.
+- Trait on arrow head: Punch: Makes arrows apply additional knockback.
+- Trait on slime: Skyfall: Reduces the effect of gravity.
+- Trait on slime: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+- Trait on slime: Overslime Friend: Counts as a slimy material, preventing overslime from debuffing the tool.
+@mat_skyslime_vine | Slimy Vine
+S Know your material before you forge with it.
+- How: from Slimy Vine.
+- Material tier 2. Used for: repair kit, bowstring, cuirass, binding.
+- Trait: Airborne: Tool no longer is penalized when mining in the air and gains a projectile velocity bonus.
+- Trait: Overslime Friend: Counts as a slimy material, preventing overslime from debuffing the tool.
+- Trait on cuirass: Skyfall: Reduces the effect of gravity.
+- Trait on cuirass: Overslime Friend: Counts as a slimy material, preventing overslime from debuffing the tool.
+- Trait on laces: Leaping: Skyslimes can leap high, so this should also let you leap high.
+@mat_turtle | Turtle
+S Know your material before you forge with it.
+- How: from Turtle Scute.
+- Material tier 2. Used for: armor, repair kit.
+- Trait: Turtle Shell: Increases protection underwater, along with swim speed.
+- Trait on shell: Turtle's Grace: Increases underwater swimspeed and makes air last longer.
+@mat_twisting_vine | Twisting Vine
+S Know your material before you forge with it.
+- How: from Twisting Vines.
+- Material tier 2. Used for: repair kit, bowstring, cuirass, binding.
+- Trait: Entangled: Increases speed or knockback resistance at the cost of taking damage when unequipping.
+- Trait on cuirass: Entwined: Increases movement speed at the cost of taking damage when unequipping.
+- Trait on laces: Entwined: Increases movement speed at the cost of taking damage when unequipping.
+@mat_venom | Venom
+S Know your material before you forge with it.
+- How: from Spider Eye.
+- Material tier 2. Used for: slime.
+- Trait on slime: Magic Protection: Protects against damage from magical sources.
+@mat_venombone | Venombone
+S Know your material before you forge with it.
+- How: from Venombone.
+- Material tier 2. Used for: arrow shaft, bow grip, handle, bow limb, shield core, head, binding, repair kit.
+- Head: 175 durability, 2.25 attack, 4.5 mining speed, mines up to iron.
+- Handle: durability -10%, attack +5%, attack speed +10%, mining speed +0%.
+- Bow limb: 175 durability, velocity -10%, draw speed +10%, accuracy +5%.
+- Trait: Antitoxin: Tool does more damage and draws faster when poisoned.
+- Trait on arrow shaft: Venom: Causes the target to take double magic damage for a short time.
+- Trait on shield core: Venom: Causes the target to take double magic damage for a short time.
+@mat_weeping_vine | Weeping Vine
+S Know your material before you forge with it.
+- How: from Weeping Vines.
+- Material tier 2. Used for: repair kit, bowstring, cuirass, binding.
+- Trait: Flamestance: Increases power and protection in hot biomes, but reduces it in cold biomes.
+- Trait on laces: Soulspeed: Increases movement speed on soul sand.
+@mat_zinc | Zinc
+S Know your material before you forge with it.
+- How: from Zinc Ingot (Create).
+- Material tier 2. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 260 durability, 1.75 attack, 6 mining speed, mines up to iron.
+- Handle: durability +10%, attack +0%, attack speed +5%, mining speed +0%.
+- Bow limb: 260 durability, velocity +5%, draw speed +0%, accuracy +5%.
+- Armor: 10.5 armor for a full set, toughness 0, up to 252 durability per piece.
+- Trait: Maintained: Tool mines faster when at higher durability.
+- Trait on armor: Sturdy: Made from the strongest iron.
+- Trait on plating leggings: Sturdy: Made from the strongest iron.
+- Trait on plating shield: Sturdy: Made from the strongest iron.
+- Trait on plating boots: Sturdy: Made from the strongest iron.
+- Trait on plating helmet: Sturdy: Made from the strongest iron.
+- Trait on plating chestplate: Sturdy: Made from the strongest iron.
+@mat_amethyst_bronze | Amethyst Bronze
+S Know your material before you forge with it.
+- How: from Amethyst Bronze Ingot.
+- Material tier 3. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 720 durability, 1.5 attack, 7 mining speed, mines up to diamond.
+- Stands out: the lowest attack of its tier.
+- Handle: durability +0%, attack +0%, attack speed +5%, mining speed +10%.
+- Bow limb: 720 durability, velocity +15%, draw speed -15%, accuracy -5%.
+- Armor: 15 armor for a full set, toughness 2, up to 504 durability per piece.
+- Trait on bow grip: Crystalbound: Gains bonus damage potential, but arrow angle is restricted.
+- Trait on handle: Crumbling: Tool mines blocks that don't require a tool faster. Great for mining the wrong block!.
+- Trait on bow limb: Crystalbound: Gains bonus damage potential, but arrow angle is restricted.
+- Trait on armor: Crystalstrike: Increases attack speed but negative effects last longer.
+- Trait on plating leggings: Crystalstrike: Increases attack speed but negative effects last longer.
+- Trait on plating shield: Crystalstrike: Increases attack speed but negative effects last longer.
+- Trait on head: Crumbling: Tool mines blocks that don't require a tool faster. Great for mining the wrong block!.
+- Trait on plating boots: Crystalstrike: Increases attack speed but negative effects last longer.
+- Trait on plating helmet: Crystalstrike: Increases attack speed but negative effects last longer.
+- Trait on binding: Crumbling: Tool mines blocks that don't require a tool faster. Great for mining the wrong block!.
+- Trait on plating chestplate: Crystalstrike: Increases attack speed but negative effects last longer.
+@mat_biosteel | Biosteel
+S Know your material before you forge with it.
+- How: Biosteel from Oritech: iron and raw biopolymer in the foundry or a heated Create mixer.
+- Material tier 3. Used for: bow grip, handle, armor, bow limb, armor plating, head, binding.
+- Head: 700 durability, 2.5 attack, 6 mining speed, mines up to diamond.
+- Handle: durability +15%, attack +0%, attack speed +0%, mining speed +0%.
+- Bow limb: 700 durability, velocity +5%, draw speed +0%, accuracy +0%.
+- Armor: 15 armor for a full set, toughness 2, up to 472 durability per piece.
+- Trait: Maintained: Tool mines faster when at higher durability.
+- Trait on armor: Vital Protection: Armor protects more when the wearer's health is low.
+- Trait on plating leggings: Vital Protection: Armor protects more when the wearer's health is low.
+- Trait on plating shield: Vital Protection: Armor protects more when the wearer's health is low.
+- Trait on plating boots: Vital Protection: Armor protects more when the wearer's health is low.
+- Trait on plating helmet: Vital Protection: Armor protects more when the wearer's health is low.
+- Trait on plating chestplate: Vital Protection: Armor protects more when the wearer's health is low.
+@mat_blaze | Blaze
+S Know your material before you forge with it.
+- How: from Blaze Rod.
+- Material tier 3. Used for: arrow shaft, skull, repair kit.
+- Trait: Fiery: Ignites targets of melee attacks, fired arrows, and counterattacks.
+- Trait on skull: Fireborn: Makes melee and projectile damage cause fire, and makes you immune to damage from being on fire.
+- Trait on skull: Blaze Disguise: Makes you look more like a blaze to other blazes, reducing detection range.
+- Trait on ribcage: Scorching: Tool does bonus damage to targets that are on fire.
+@mat_bronze | Bronze
+S Know your material before you forge with it.
+- How: from Bronze Ingot (Create Big Cannons).
+- Material tier 3. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 760 durability, 2.25 attack, 6.5 mining speed, mines up to diamond.
+- Handle: durability +10%, attack +0%, attack speed +0%, mining speed +5%.
+- Bow limb: 760 durability, velocity +15%, draw speed -10%, accuracy -10%.
+- Armor: 15 armor for a full set, toughness 0, 10% knockback resistance, up to 504 durability per piece.
+- Trait: Maintained: Tool mines faster when at higher durability.
+@mat_cobalt | Cobalt
+S Know your material before you forge with it.
+- How: from Cobalt Ingot.
+- Material tier 3. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 800 durability, 2.25 attack, 6.5 mining speed, mines up to diamond.
+- Handle: durability +5%, attack +0%, attack speed +5%, mining speed +5%.
+- Bow limb: 800 durability, velocity +5%, draw speed +5%, accuracy +5%.
+- Armor: 16 armor for a full set, toughness 1, 5% knockback resistance, up to 540 durability per piece.
+- Trait: Lightweight: Tool is incredibly light for its size, allowing you to attack, mine, and launch projectiles faster.
+- Trait on armor: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating leggings: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating shield: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating boots: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating helmet: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating chestplate: Melee Protection: Increases protection against direct physical damage.
+@mat_constantan | Constantan
+S Know your material before you forge with it.
+- How: from Constantan Ingot (Create: The Factory Must Grow).
+- Material tier 3. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 675 durability, 1.75 attack, 7.5 mining speed, mines up to diamond.
+- Stands out: the second highest mining speed of its tier.
+- Handle: durability -5%, attack +0%, attack speed +0%, mining speed +15%.
+- Bow limb: 675 durability, velocity -5%, draw speed +20%, accuracy -20%.
+- Armor: 12 armor for a full set, toughness 2, 5% knockback resistance, up to 450 durability per piece.
+- Trait: Temperate: Tool mines and draws faster when in cold temperatures, but takes less damage in the heat.
+@mat_electrum | Electrum
+S Know your material before you forge with it.
+- How: from Electrum Ingot (Oritech).
+- Material tier 3. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 225 durability, 1.5 attack, 8 mining speed, mines up to iron.
+- Stands out: the highest mining speed of its tier.
+- Handle: durability -35%, attack +0%, attack speed +15%, mining speed +15%.
+- Bow limb: 225 durability, velocity +10%, draw speed -25%, accuracy +10%.
+- Armor: 10 armor for a full set, toughness 0, up to 252 durability per piece.
+- Trait: Shock: Does more damage to targets in water, while armor may damage submerged attackers.
+@mat_ender_pearl | Ender Pearl
+S Know your material before you forge with it.
+- How: from Ender Pearl.
+- Material tier 3. Used for: arrow head, skull, slime.
+- Trait on arrow head: Enderporting: Tool teleports the holder to mined blocks or killed entities.
+- Trait on skull: Warping: Charge up, aim at a wall, and warp to the other side!.
+- Trait on skull: Enderman Disguise: Makes you look more like a enderman to other endermen, preventing anger from looks and reducing detection range.
+- Trait on slime: Enderclearance: Has a chance to teleport the target away. On armor, the target is the attacker.
+@mat_energite | Energite
+S Know your material before you forge with it.
+- How: Energite from Oritech: nickel and fluxite.
+- Material tier 3. Used for: bow grip, handle, armor, bow limb, armor plating, head, binding.
+- Head: 500 durability, 2.25 attack, 7.5 mining speed, mines up to diamond.
+- Handle: durability -5%, attack +0%, attack speed +10%, mining speed +15%.
+- Bow limb: 500 durability, velocity +10%, draw speed +15%, accuracy +0%.
+- Armor: 15 armor for a full set, toughness 1, up to 337 durability per piece.
+- Trait: Shock: Does more damage to targets in water, while armor may damage submerged attackers.
+- Trait on armor: Kinetic: During combat you deal more and more damage every time you take a hit.
+- Trait on plating leggings: Kinetic: During combat you deal more and more damage every time you take a hit.
+- Trait on plating shield: Kinetic: During combat you deal more and more damage every time you take a hit.
+- Trait on plating boots: Kinetic: During combat you deal more and more damage every time you take a hit.
+- Trait on plating helmet: Kinetic: During combat you deal more and more damage every time you take a hit.
+- Trait on plating chestplate: Kinetic: During combat you deal more and more damage every time you take a hit.
+@mat_glowstone | Glowstone
+S Know your material before you forge with it.
+- How: from Glowstone.
+- Material tier 3. Used for: arrow head.
+- Trait on arrow head: Spectral: Causes the target of the projectile to glow, be it a block or entity.
+@mat_ice | Ice
+S Know your material before you forge with it.
+- How: from Packed Ice.
+- Material tier 3. Used for: arrow head, skull, repair kit, shield core.
+- Trait: Frostshield: Converts cold damage into protection from durability loss.
+- Trait on arrow head: Freezing: Causes melee attacks, fired arrows, and counterattacks to freeze the target.
+- Trait on skull: Slow Bones: Makes projectile damage cause slowness, and makes you immune to Slowness I.
+- Trait on skull: Stray Disguise: Makes you look more like a stray to other strays, reducing detection range.
+@mat_ichor | Ichor
+S Know your material before you forge with it.
+- How: from Ichor Crystal.
+- Material tier 3. Used for: arrow head, slime.
+- Trait on arrow head: Rebound: Increases power based on how many times the projectile bounces.
+- Trait on arrow head: Bounce: Causes arrows to bounce off blocks they hit, perfect for trick shots!.
+- Trait on slime: Godspeed: Increases movement, attack, and mining speed.
+- Trait on slime: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+- Trait on slime: Overslime Friend: Counts as a slimy material, preventing overslime from debuffing the tool.
+@mat_kobold | Kobold
+S Know your material before you forge with it.
+- How: from Cobalt Shard.
+- Material tier 3. Used for: repair kit.
+- Trait on shell: Cobalamin: Makes held melee weapons attack faster and held mining tools mine faster.
+@mat_magma | Magma
+S Know your material before you forge with it.
+- How: from Magma Cream.
+- Material tier 3. Used for: fletching, slime.
+- Trait on fletching: Fuse: Projectile disappears after a short time.
+- Trait on slime: Fire Protection: Protects against damage from fire and reduces fire time.
+- Trait on slime: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+- Trait on slime: Overslime Friend: Counts as a slimy material, preventing overslime from debuffing the tool.
+@mat_magnetite | Magnetite
+S Know your material before you forge with it.
+- How: from Steel Shard.
+- Material tier 3. Used for: arrow head, repair kit.
+- Trait on arrow head: Attractive: Draws in mobs near where the projectile hits.
+- Trait on shell: Magnetic: Hitting things attracts nearby items?!.
+@mat_mithril | Mithril
+S Know your material before you forge with it.
+- How: Mithril from Iron's Spells 'n Spellbooks: rare deep ore.
+- Material tier 3. Used for: bow grip, handle, armor, bow limb, armor plating, head, binding.
+- Head: 700 durability, 2.5 attack, 8.5 mining speed, mines up to diamond.
+- Stands out: the highest mining speed of its tier.
+- Handle: durability +0%, attack +0%, attack speed +10%, mining speed +10%.
+- Bow limb: 700 durability, velocity +10%, draw speed +10%, accuracy +10%.
+- Armor: 15 armor for a full set, toughness 2, up to 472 durability per piece.
+- Trait: Lightweight: Tool is incredibly light for its size, allowing you to attack, mine, and launch projectiles faster.
+- Trait on armor: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating leggings: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating shield: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating boots: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating helmet: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating chestplate: Melee Protection: Increases protection against direct physical damage.
+@mat_nahuatl | Nahuatl
+S Know your material before you forge with it.
+- How: from Nahuatl Planks.
+- Material tier 3. Used for: arrow shaft, bow grip, handle, bow limb, shield core, head, binding.
+- Head: 350 durability, 3 attack, 4.5 mining speed, mines up to diamond.
+- Stands out: the lowest durability of its tier; the highest attack of its tier; the lowest mining speed of its tier.
+- Handle: durability -10%, attack +25%, attack speed -10%, mining speed +0%.
+- Bow limb: 350 durability, velocity -15%, draw speed +20%, accuracy +5%.
+- Trait: Lacerating: Causes the target to bleed, dealing additional damage.
+@mat_obsidian | Obsidian
+S Know your material before you forge with it.
+- How: from Obsidian Pane.
+- Material tier 3. Used for: armor, armor plating.
+- Armor: 13 armor for a full set, toughness 0, 15% knockback resistance, up to 198 durability per piece.
+- Trait on armor: Blast Protection: Protects against explosion damage and reduces knockback from explosions.
+- Trait on plating leggings: Blast Protection: Protects against explosion damage and reduces knockback from explosions.
+- Trait on plating shield: Blast Protection: Protects against explosion damage and reduces knockback from explosions.
+- Trait on plating boots: Blast Protection: Protects against explosion damage and reduces knockback from explosions.
+- Trait on plating helmet: Blast Protection: Protects against explosion damage and reduces knockback from explosions.
+- Trait on plating chestplate: Blast Protection: Protects against explosion damage and reduces knockback from explosions.
+@mat_pig_iron | Pig Iron
+S Know your material before you forge with it.
+- How: from Pig Iron Ingot.
+- Material tier 3. Used for: bow grip, handle, skull, bow limb, armor, armor plating, head, binding.
+- Head: 580 durability, 2.5 attack, 6 mining speed, mines up to diamond.
+- Handle: durability +10%, attack +15%, attack speed +0%, mining speed -15%.
+- Bow limb: 580 durability, velocity +0%, draw speed +0%, accuracy +10%.
+- Armor: 9 armor for a full set, toughness 1, 10% knockback resistance, up to 414 durability per piece.
+- Trait: Tasty: Smells so good, you cannot resist taking a few bites of your tool.
+- Trait on skull: Vital Protection Skull
+- Trait on skull: Zombified Piglin Disguise: Makes you look more like a zombified piglin to other zombified piglins, reducing detection range.
+@mat_quartz | Quartz
+S Know your material before you forge with it.
+- How: from Quartz.
+- Material tier 3. Used for: arrow head.
+- Trait on arrow head: Keen: Boosts damage when the projectile hits the target.
+@mat_rose_gold | Rose Gold
+S Know your material before you forge with it.
+- How: from Rose Gold Ingot.
+- Material tier 3. Used for: skull, bowstring, armor plating, head, binding, bow grip, handle, bow limb, armor.
+- Head: 175 durability, 1 attack, 9 mining speed, mines up to gold.
+- Handle: durability -30%, attack +0%, attack speed +10%, mining speed +10%.
+- Bow limb: 175 durability, velocity -25%, draw speed +15%, accuracy +15%.
+- Armor: 11 armor for a full set, toughness 0, up to 162 durability per piece.
+- Trait: Enhanced: Rose gold goes great with a bonus upgrade slot!.
+- Trait on skull: Gold Guard: Increases health based on how much gold you are wearing.
+- Trait on skull: Piglin Brute Disguise: Makes you look more like a piglin brute to other piglin brutes, reducing detection range.
+@mat_slimesteel | Slimesteel
+S Know your material before you forge with it.
+- How: from Slimesteel Ingot.
+- Material tier 3. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 1040 durability, 2.5 attack, 6 mining speed, mines up to diamond.
+- Stands out: the highest durability of its tier.
+- Handle: durability +20%, attack +0%, attack speed -5%, mining speed +0%.
+- Bow limb: 1040 durability, velocity -5%, draw speed -5%, accuracy +15%.
+- Armor: 15 armor for a full set, toughness 0, up to 720 durability per piece.
+- Trait: Overcast: Overslime can be made extra thick on this tool.
+- Trait: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+@mat_steel | Steel
+S Know your material before you forge with it.
+- How: from Steel Ingot (Create Nuclear).
+- Material tier 3. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 775 durability, 2.75 attack, 6 mining speed, mines up to diamond.
+- Stands out: the second highest attack of its tier.
+- Handle: durability +5%, attack +5%, attack speed +0%, mining speed +5%.
+- Bow limb: 775 durability, velocity +20%, draw speed -20%, accuracy -10%.
+- Armor: 16 armor for a full set, toughness 2, up to 522 durability per piece.
+- Trait: Ductile: Tool is longer lasting, damages more and is tougher.
+@mat_thaumium | Thaumium
+S Know your material before you forge with it.
+- How: Thaumium from Thaumaturge: iron transmuted with vis.
+- Material tier 3. Used for: bow grip, handle, armor, bow limb, armor plating, head, binding.
+- Head: 780 durability, 2.5 attack, 6.5 mining speed, mines up to diamond.
+- Handle: durability +0%, attack +5%, attack speed +5%, mining speed +5%.
+- Bow limb: 780 durability, velocity +5%, draw speed +5%, accuracy +10%.
+- Armor: 15 armor for a full set, toughness 1.5, up to 526 durability per piece.
+- Trait: Enhanced: Rose gold goes great with a bonus upgrade slot!.
+- Trait on armor: Magic Protection: Protects against damage from magical sources.
+- Trait on plating leggings: Magic Protection: Protects against damage from magical sources.
+- Trait on plating shield: Magic Protection: Protects against damage from magical sources.
+- Trait on plating boots: Magic Protection: Protects against damage from magical sources.
+- Trait on plating helmet: Magic Protection: Protects against damage from magical sources.
+- Trait on plating chestplate: Magic Protection: Protects against damage from magical sources.
+@mat_titanium | Titanium
+S Know your material before you forge with it.
+- How: Titanium from Cosmonautics: titanium ore found off-world.
+- Material tier 3. Used for: bow grip, handle, armor, bow limb, armor plating, head, binding.
+- Head: 900 durability, 2.75 attack, 7 mining speed, mines up to diamond.
+- Stands out: the second highest durability of its tier.
+- Handle: durability +10%, attack +0%, attack speed +10%, mining speed +10%.
+- Bow limb: 900 durability, velocity +10%, draw speed +10%, accuracy +5%.
+- Armor: 16 armor for a full set, toughness 2, up to 607 durability per piece.
+- Trait: Lightweight: Tool is incredibly light for its size, allowing you to attack, mine, and launch projectiles faster.
+- Trait on armor: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating leggings: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating shield: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating boots: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating helmet: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating chestplate: Melee Protection: Increases protection against direct physical damage.
+@mat_adamant | Adamant
+S Know your material before you forge with it.
+- How: Adamant from Oritech: just nickel and diamond (even in a crafting table). Cheap for a netherite-tier metal.
+- Material tier 4. Used for: bow grip, handle, armor, bow limb, armor plating, head, binding.
+- Head: 1150 durability, 3.25 attack, 7 mining speed, mines up to netherite.
+- Handle: durability +5%, attack +10%, attack speed -5%, mining speed +0%.
+- Bow limb: 1150 durability, velocity +10%, draw speed -5%, accuracy +0%.
+- Armor: 17 armor for a full set, toughness 2.5, 10% knockback resistance, up to 775 durability per piece.
+- Trait: Dense: Tool lasts longer, but is harder to repair.
+- Trait on armor: Stalwart: Reduces damage from armed attackers.
+- Trait on plating leggings: Stalwart: Reduces damage from armed attackers.
+- Trait on plating shield: Stalwart: Reduces damage from armed attackers.
+- Trait on plating boots: Stalwart: Reduces damage from armed attackers.
+- Trait on plating helmet: Stalwart: Reduces damage from armed attackers.
+- Trait on plating chestplate: Stalwart: Reduces damage from armed attackers.
+@mat_blazewood | Blazewood
+S Know your material before you forge with it.
+- How: from Blazewood.
+- Material tier 4. Used for: arrow shaft, repair kit, shield core.
+- Trait: Spectral: Causes the target of the projectile to glow, be it a block or entity.
+@mat_blazing_bone | Blazing Bone
+S Know your material before you forge with it.
+- How: from Blazing Bone.
+- Material tier 4. Used for: arrow shaft, bow grip, handle, bow limb, shield core, head, binding, repair kit.
+- Head: 530 durability, 3 attack, 6 mining speed, mines up to iron.
+- Stands out: the highest durability of its tier; the highest attack of its tier.
+- Handle: durability -15%, attack +5%, attack speed +20%, mining speed +0%.
+- Bow limb: 530 durability, velocity +10%, draw speed +10%, accuracy -30%.
+- Trait: Conducting: Tool deals multiplied damage when you are on fire.
+- Trait on arrow shaft: Conductive: Causes the target to take double fire damage for a short time.
+- Trait on shield core: Conductive: Causes the target to take double fire damage for a short time.
+- Trait on ribcage: Conductive: Causes the target to take double fire damage for a short time.
+@mat_cinderslime | Cinderslime
+S Know your material before you forge with it.
+- How: from Cinderslime Ingot.
+- Material tier 4. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 1221 durability, 2.25 attack, 6.5 mining speed, mines up to netherite.
+- Handle: durability +20%, attack +0%, attack speed -10%, mining speed +10%.
+- Bow limb: 1221 durability, velocity +0%, draw speed -20%, accuracy +25%.
+- Armor: 16 armor for a full set, toughness 0, 10% knockback resistance, up to 756 durability per piece.
+- Trait: Overburn: Tool converts liquid fuel into overslime.
+- Trait: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+@mat_dragon_scale | Dragon Scale
+S Know your material before you forge with it.
+- How: from Dragon Scale.
+- Material tier 4. Used for: arrow head, skull, armor, repair kit.
+- Trait on arrow head: Dragonshot: Does extra damage when shot from the air.
+- Trait on skull: Dragonheart: Potentially saves you from lethal damage.
+- Trait on armor: Dragonborn: Increases protection and attack when airborne.
+- Trait on shell: Dragonfall: Increases attack damage while airborne, and increases the distance you can safely fall.
+@mat_duratium | Duratium
+S Know your material before you forge with it.
+- How: Duratium from Oritech: platinum and netherite in the foundry, or in the atomic forge.
+- Material tier 4. Used for: bow grip, handle, armor, bow limb, armor plating, head, binding.
+- Head: 1250 durability, 3.25 attack, 8.5 mining speed, mines up to netherite.
+- Stands out: the second highest mining speed of its tier.
+- Handle: durability +15%, attack +0%, attack speed +5%, mining speed +20%.
+- Bow limb: 1250 durability, velocity +15%, draw speed +5%, accuracy +5%.
+- Armor: 18 armor for a full set, toughness 3, 5% knockback resistance, up to 842 durability per piece.
+- Trait: Lightweight: Tool is incredibly light for its size, allowing you to attack, mine, and launch projectiles faster.
+- Trait on armor: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating leggings: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating shield: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating boots: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating helmet: Melee Protection: Increases protection against direct physical damage.
+- Trait on plating chestplate: Melee Protection: Increases protection against direct physical damage.
+@mat_end_rod | End Rod
+S Know your material before you forge with it.
+- How: from End Rod.
+- Material tier 4. Used for: arrow shaft, repair kit.
+- Trait on arrow shaft: Hover: Projectile briefly ignores gravity after firing.
+- Trait on ribcage: Float
+@mat_enderslime | Enderslime
+S Know your material before you forge with it.
+- How: from Enderslime Crystal.
+- Material tier 4. Used for: arrow head, slime.
+- Trait on arrow head: Enderclearance: Has a chance to teleport the target away. On armor, the target is the attacker.
+- Trait on slime: Enderdodging: Adds a chance of dodging attacks by teleporting, with a higher chance on projectiles.
+- Trait on slime: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+- Trait on slime: Overslime Friend: Counts as a slimy material, preventing overslime from debuffing the tool.
+@mat_hepatizon | Hepatizon
+S Know your material before you forge with it.
+- How: from Hepatizon Ingot.
+- Material tier 4. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 975 durability, 2.5 attack, 8 mining speed, mines up to netherite.
+- Handle: durability +10%, attack -10%, attack speed +0%, mining speed +20%.
+- Bow limb: 975 durability, velocity -5%, draw speed +25%, accuracy -10%.
+- Armor: 16 armor for a full set, toughness 2, 10% knockback resistance, up to 576 durability per piece.
+- Trait: Momentum: Mining blocks and firing arrows increases your speed, as long as you keep going.
+- Trait on armor: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating leggings: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating shield: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating boots: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating helmet: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating chestplate: Recurrent: Taking damage temporarily boosts your protection.
+@mat_knightly | Knightly
+S Know your material before you forge with it.
+- How: from Knightmetal Shard.
+- Material tier 4. Used for: arrow head, repair kit.
+- Trait on arrow head: Valiant: Increases damage against armored targets.
+- Trait on shell: Loyal: Reduces damage based on how few armor pieces you wear.
+@mat_knightmetal | Knightmetal
+S Know your material before you forge with it.
+- How: from Knightmetal Ingot.
+- Material tier 4. Used for: bow grip, handle, skull, bow limb, armor, armor plating, head, binding.
+- Head: 512 durability, 3 attack, 8 mining speed, mines up to netherite.
+- Stands out: the lowest durability of its tier.
+- Handle: durability +0%, attack +15%, attack speed +5%, mining speed -15%.
+- Bow limb: 512 durability, velocity +15%, draw speed +0%, accuracy -10%.
+- Armor: 16 armor for a full set, toughness 2, 5% knockback resistance, up to 360 durability per piece.
+- Trait: Valiant: Increases damage against armored targets.
+- Trait on skull: Spitting: Can charge the tool to launch fluid projectiles from the tank, applying the effect to the target. Affected by bow stats.
+- Trait on armor: Stalwart: Reduces damage from armed attackers.
+- Trait on plating leggings: Stalwart: Reduces damage from armed attackers.
+- Trait on plating shield: Stalwart: Reduces damage from armed attackers.
+- Trait on plating boots: Stalwart: Reduces damage from armed attackers.
+- Trait on plating helmet: Stalwart: Reduces damage from armed attackers.
+- Trait on plating chestplate: Stalwart: Reduces damage from armed attackers.
+@mat_knightslime | Knightslime
+S Know your material before you forge with it.
+- How: from Knightslime Ingot.
+- Material tier 4. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 1047 durability, 3.25 attack, 7.5 mining speed, mines up to netherite.
+- Handle: durability -5%, attack -5%, attack speed +15%, mining speed +15%.
+- Bow limb: 1047 durability, velocity +5%, draw speed +15%, accuracy -15%.
+- Armor: 16 armor for a full set, toughness 1, 10% knockback resistance, up to 594 durability per piece.
+- Trait: Overwield: Consumes overslime to boost mining speed, attack speed, drawspeed, and projectile velocity.
+- Trait: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+- Trait on armor: Overshield: Consumes overslime to reduce all sources of damage.
+- Trait on armor: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+- Trait on plating leggings: Overshield: Consumes overslime to reduce all sources of damage.
+- Trait on plating leggings: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+- Trait on plating shield: Overshield: Consumes overslime to reduce all sources of damage.
+- Trait on plating shield: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+- Trait on plating boots: Overshield: Consumes overslime to reduce all sources of damage.
+- Trait on plating boots: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+- Trait on plating helmet: Overshield: Consumes overslime to reduce all sources of damage.
+- Trait on plating helmet: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+- Trait on plating chestplate: Overshield: Consumes overslime to reduce all sources of damage.
+- Trait on plating chestplate: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+@mat_manyullyn | Manyullyn
+S Know your material before you forge with it.
+- How: from Manyullyn Ingot.
+- Material tier 4. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 1250 durability, 3.5 attack, 6.5 mining speed, mines up to netherite.
+- Stands out: the second highest attack of its tier.
+- Handle: durability +10%, attack +20%, attack speed -5%, mining speed -10%.
+- Bow limb: 1250 durability, velocity +25%, draw speed -20%, accuracy +0%.
+- Armor: 16 armor for a full set, toughness 3, 5% knockback resistance, up to 630 durability per piece.
+- Trait: Ambush: Deals more damage when you or the target is at full health.
+- Trait on armor: Warded: When at full health, reduces incoming damage after armor by 0.5 per level, down to a minimum of 1.
+- Trait on plating leggings: Warded: When at full health, reduces incoming damage after armor by 0.5 per level, down to a minimum of 1.
+- Trait on plating shield: Warded: When at full health, reduces incoming damage after armor by 0.5 per level, down to a minimum of 1.
+- Trait on plating boots: Warded: When at full health, reduces incoming damage after armor by 0.5 per level, down to a minimum of 1.
+- Trait on plating helmet: Warded: When at full health, reduces incoming damage after armor by 0.5 per level, down to a minimum of 1.
+- Trait on plating chestplate: Warded: When at full health, reduces incoming damage after armor by 0.5 per level, down to a minimum of 1.
+@mat_nethersteel | Nethersteel
+S Know your material before you forge with it.
+- How: Nethersteel from Create Big Cannons: cast iron and netherite scrap.
+- Material tier 4. Used for: bow grip, handle, armor, bow limb, armor plating, head, binding.
+- Head: 1150 durability, 3.25 attack, 7 mining speed, mines up to netherite.
+- Handle: durability +0%, attack +15%, attack speed +0%, mining speed -5%.
+- Bow limb: 1150 durability, velocity +20%, draw speed -10%, accuracy -5%.
+- Armor: 17 armor for a full set, toughness 3, 10% knockback resistance, up to 775 durability per piece.
+- Trait: Raging: Tool does more damage when the holder's health is low.
+- Trait on armor: Vital Protection: Armor protects more when the wearer's health is low.
+- Trait on plating leggings: Vital Protection: Armor protects more when the wearer's health is low.
+- Trait on plating shield: Vital Protection: Armor protects more when the wearer's health is low.
+- Trait on plating boots: Vital Protection: Armor protects more when the wearer's health is low.
+- Trait on plating helmet: Vital Protection: Armor protects more when the wearer's health is low.
+- Trait on plating chestplate: Vital Protection: Armor protects more when the wearer's health is low.
+@mat_prometheum | Prometheum
+S The best metal there is.
+- How: Prometheum from Oritech: the atomic forge fuses a Heisenberg compensator with two overcharged crystals from the particle accelerator. The most expensive metal of the pack: Tinkers tools of it outlast, outmine and outhit even Oritech's own promethium tools.
+- Material tier 4. Used for: bow grip, handle, armor, bow limb, armor plating, head, binding.
+- Head: 9000 durability, 9 attack, 20 mining speed, mines up to netherite.
+- Stands out: the highest durability of its tier; the highest attack of its tier; the highest mining speed of its tier.
+- Handle: durability +25%, attack +25%, attack speed +45%, mining speed +25%.
+- Bow limb: 9000 durability, velocity +35%, draw speed +20%, accuracy +20%.
+- Armor: 24 armor for a full set, toughness 5, 20% knockback resistance, up to 6066 durability per piece.
+- Trait: Momentum: Mining blocks and firing arrows increases your speed, as long as you keep going.
+- Trait: Reinforced II: Tool is less likely to take damage.
+- Trait on armor: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on armor: Revitalizing: Strengthens the heart, granting more hearts.
+- Trait on plating leggings: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating leggings: Revitalizing: Strengthens the heart, granting more hearts.
+- Trait on plating shield: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating shield: Revitalizing: Strengthens the heart, granting more hearts.
+- Trait on plating boots: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating boots: Revitalizing: Strengthens the heart, granting more hearts.
+- Trait on plating helmet: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating helmet: Revitalizing: Strengthens the heart, granting more hearts.
+- Trait on plating chestplate: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating chestplate: Revitalizing: Strengthens the heart, granting more hearts.
+@mat_pyrium | Pyrium
+S Know your material before you forge with it.
+- How: Pyrium from Iron's Spells 'n Spellbooks.
+- Material tier 4. Used for: bow grip, handle, armor, bow limb, armor plating, head, binding.
+- Head: 1000 durability, 3 attack, 7 mining speed, mines up to netherite.
+- Handle: durability +0%, attack +10%, attack speed +10%, mining speed +0%.
+- Bow limb: 1000 durability, velocity +10%, draw speed +15%, accuracy +5%.
+- Armor: 16 armor for a full set, toughness 2.5, up to 674 durability per piece.
+- Trait: Valiant: Increases damage against armored targets.
+- Trait on armor: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating leggings: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating shield: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating boots: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating helmet: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating chestplate: Recurrent: Taking damage temporarily boosts your protection.
+@mat_queens_slime | Queen's Slime
+S Know your material before you forge with it.
+- How: from Queen's Slime Ingot.
+- Material tier 4. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
+- Head: 1650 durability, 2 attack, 6 mining speed, mines up to netherite.
+- Stands out: the second highest durability of its tier; the lowest attack of its tier; the lowest mining speed of its tier.
+- Handle: durability +35%, attack -5%, attack speed -5%, mining speed -10%.
+- Bow limb: 1650 durability, velocity -15%, draw speed +0%, accuracy +25%.
+- Armor: 16 armor for a full set, toughness 1, up to 900 durability per piece.
+- Trait: Overlord: Tool takes some of the durability as new overslime subjects.
+- Trait: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
+@mat_shulker | Shulker
+S Know your material before you forge with it.
+- How: from Shulker Shell.
+- Material tier 4. Used for: arrow head, armor, repair kit.
+- Trait on arrow head: Reclaim: After hitting the target, projectile will bounce off and can be collected to reuse.
+- Trait on armor: Shulking: Increases resistance while sneaking, but also decreases damage.
+- Trait on shell: Shulker Box: Increases the storage capacity of the shell.
+@mat_enderslime_vine | Slimy Vine
+S Know your material before you forge with it.
+- How: from Slimy Vine.
+- Material tier 4. Used for: repair kit, bowstring, cuirass, binding.
+- Trait: Enderporting: Tool teleports the holder to mined blocks or killed entities.
+- Trait: Overslime Friend: Counts as a slimy material, preventing overslime from debuffing the tool.
+- Trait on cuirass: Enderdodging: Adds a chance of dodging attacks by teleporting, with a higher chance on projectiles.
+- Trait on cuirass: Overslime Friend: Counts as a slimy material, preventing overslime from debuffing the tool.
+- Trait on laces: Enderdodging: Adds a chance of dodging attacks by teleporting, with a higher chance on projectiles.
+- Trait on laces: Overslime Friend: Counts as a slimy material, preventing overslime from debuffing the tool.
+@mat_titanium_alloy | Titanium Alloy
+S Know your material before you forge with it.
+- How: Titanium alloy from Cosmonautics, made from titanium.
+- Material tier 4. Used for: bow grip, handle, armor, bow limb, armor plating, head, binding.
+- Head: 1300 durability, 3.25 attack, 7.5 mining speed, mines up to netherite.
+- Handle: durability +10%, attack +15%, attack speed +5%, mining speed +10%.
+- Bow limb: 1300 durability, velocity +20%, draw speed +0%, accuracy +5%.
+- Armor: 16 armor for a full set, toughness 3, 5% knockback resistance, up to 876 durability per piece.
+- Trait: Ductile: Tool is longer lasting, damages more and is tougher.
+- Trait on armor: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating leggings: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating shield: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating boots: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating helmet: Recurrent: Taking damage temporarily boosts your protection.
+- Trait on plating chestplate: Recurrent: Taking damage temporarily boosts your protection.
+@mat_void_metal | Void Metal
+S Know your material before you forge with it.
+- How: Void metal from Thaumaturge: late thaumaturgy.
+- Material tier 4. Used for: bow grip, handle, armor, bow limb, armor plating, head, binding.
+- Head: 900 durability, 3.5 attack, 7.5 mining speed, mines up to netherite.
+- Handle: durability -5%, attack +10%, attack speed +10%, mining speed +5%.
+- Bow limb: 900 durability, velocity +15%, draw speed +5%, accuracy +15%.
+- Armor: 16 armor for a full set, toughness 2, up to 607 durability per piece.
+- Trait: Insatiable: During combat you deal more and more damage every time you hit an enemy.
+- Trait on armor: Warded: When at full health, reduces incoming damage after armor by 0.5 per level, down to a minimum of 1.
+- Trait on plating leggings: Warded: When at full health, reduces incoming damage after armor by 0.5 per level, down to a minimum of 1.
+- Trait on plating shield: Warded: When at full health, reduces incoming damage after armor by 0.5 per level, down to a minimum of 1.
+- Trait on plating boots: Warded: When at full health, reduces incoming damage after armor by 0.5 per level, down to a minimum of 1.
+- Trait on plating helmet: Warded: When at full health, reduces incoming damage after armor by 0.5 per level, down to a minimum of 1.
+- Trait on plating chestplate: Warded: When at full health, reduces incoming damage after armor by 0.5 per level, down to a minimum of 1.

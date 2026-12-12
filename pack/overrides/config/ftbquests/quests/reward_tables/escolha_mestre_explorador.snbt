@@ -1,0 +1,33 @@
+{
+	id: "7AC7AC3BB0281657"
+	order_index: 11
+	loot_size: 1
+	rewards: [
+		{
+			id: "1998A4140F9621FC"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 6
+		}
+		{
+			id: "1A901C092F0A1A6F"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+		}
+		{
+			id: "6273A477A572846F"
+			type: "item"
+			item: {
+				count: 1
+				id: "waystones:warp_scroll"
+			}
+			count: 8
+		}
+	]
+}

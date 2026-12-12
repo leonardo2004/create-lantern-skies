@@ -1,0 +1,77 @@
+## Artilharia | Big Cannons and Radars
+@ar_guia | Big Guns
+S Some problems need a very large solution.
+- Create Big Cannons adds cannons you cast, bore and assemble yourself. Create: Radars adds radars, monitors and automatic turrets to point them.
+- Warning: cannons can damage terrain, and an overloaded cannon can fail catastrophically. Test on a copy of your world.
+- Tip: many shots will not leave a clean crater. Keep your base and your ships out of range.
+@ar_fundicao | Casting
+S A cannon starts as a mold full of metal.
+- Cannon casts are the first block recipe for cannon blocks. Use a mold to build a cast layer, then fill the cast with molten metal.
+- A comparator reads the cast: 0 to 14 while it fills, 15 when it is finished.
+- Smaller cannons such as autocannons shed the casting sand automatically.
+@ar_furo | Boring
+S Solid metal is a cannon that cannot fire.
+- Cannon drills bore out cast cannons. They need rotation and water, and use more water as they speed up.
+- The speed of the drill must match the speed of the lathe. Bored blocks drop scrap.
+@ar_montagem | Built-Up Cannons
+S Layer on layer, the strong kind.
+- Cannon builders put the layers of a built-up cannon together. Pulse one with power to toggle its attachment.
+- When it grabs layers from a built-up block, the outermost layer comes first.
+- The cannon welder finishes the job.
+@ar_canhao | Cannon Mount
+S A barrel is not a cannon until it can turn.
+- Big cannons must sit on a cannon mount to be assembled. Power the hammer face with redstone to assemble the cannon.
+- Power the mount to aim up and down, or from side to side.
+@ar_carregador | Cannon Loader
+S Load it from behind.
+- The loader works like a mechanical piston and uses piston extension poles to reach. It needs a head, normally the ram head.
+- A worm head unjams a cannon. Disassemble the cannon before reloading it.
+- The loader, the munitions and the cannon must all sit on one axis.
+@ar_municao | Loads
+S Too little powder is a dud. Too much is a funeral.
+- Not loading enough powder charges, loading too many or letting a projectile hit something inside the barrel can wreck the cannon.
+- A cannon's material sets its minimum projectile velocity per barrel and its strength.
+- How: load a powder charge and a solid shot.
+@ar_espoletas | Fuzes
+S When to explode is a decision.
+- Fuzes make certain projectiles detonate under certain conditions. Right click a projectile head with an empty hand to remove its fuze.
+- Some shells are fuzed on the base instead. Deployers can fuze projectiles automatically.
+@ar_automatico | Autocannon
+S Many small shots.
+- Autocannons fire quickly and take item ammunition. Spent ammo is ejected from the breech.
+- Power the firing face of the mount to shoot. More power means a faster fire rate.
+@ar_radar | Radar
+S See first. Fire later.
+- Place a radar bearing and a radar receiver, then add radar dishes or plates. More dishes and plates extend the range.
+- Power the radar bearing to turn it on.
+@ar_monitor | Monitor
+S A radar you cannot read is a fan.
+- Place a monitor, build the radar contraption and link them with a data link. Right click the link to configure it.
+@ar_rede | Network Controller
+S One brain for every sensor.
+- The network controller connects radars, monitors and weapon networks, and shares contacts and target information.
+- Filters control what is detected and what can be targeted. Connect a monitor to the network with a data link.
+@ar_torre | Auto Turret
+S It aims by itself.
+- Combine a cannon mount with an auto yaw controller and an auto pitch controller for automatic aiming. Link the network controller, then the cannon mount, then the auto pitch.
+- Select a target on the monitor and the turret aims and fires at it.
+- Tip: cannon mount extensions can connect mounts to the auto pitch controller.
+@ar_aviso | Warning Receiver
+S Know when you are being watched.
+- The radar warning receiver detects radar beams pointed at you.
+@ar_transponder | Friend or Foe
+S Do not shoot your own ships.
+- The identification transponder and its filter let your radars tell friendly contacts from the others.
+@ar_ceu | Watching the Sky
+S Radars for the vertical dimension.
+- The sky radar mount and the plane radar watch the air.
+@ar_contra | Jamming
+S If they can see you, make them see nothing.
+- Jammers fill enemy radars with noise. The directional jammer aims its signal.
+@ar_sonar | Sonar
+S Radar does not work underwater.
+- The sonar sensor and the sonar bearing watch the sea. See Create: Deep Seas for something to find down there.
+@ar_defesa | Air Defense
+S Sky radar, a network, a gun that turns by itself.
+- A radar, a network controller and an auto turret with loaded munitions, working together.
+- Confirm here when your turret hits a target on its own.

@@ -1,0 +1,69 @@
+## Industria | Create: Power and Industry
+@ind_fios | Wires and Coils
+S Copper stretched thin: electricity is asking for a way through.
+- This is the electric branch (Create Crafts and Additions).
+- How: the rolling mill turns sheets into wire. Combine wire with a spool to make a coil.
+- Tip: you need a press for the sheets (Basics chapter).
+@eng_energia | Spark
+S The first spark turns running water into electricity.
+- The alternator turns rotation into electricity (FE).
+- How: it is made in mechanical crafters, with coils, iron sheets and andesite alloy.
+- Tip: Oritech uses the same energy unit (FE, which it calls RF).
+@ind_conectores | Power Grid
+S Wires across the sky of your base, carrying power where shafts cannot reach.
+- Connectors move energy through wires, with no pipes in the way.
+- How: place them on the machines and click one and then the other with a coil.
+@ind_motor | Back to Rotation
+S A spin born where there is only a wire.
+- The electric motor does the opposite of the alternator, with adjustable speed.
+- Tip: great for factories far from your power source.
+@ind_bateria | Storing Energy
+S Save today's sunshine for tomorrow's crunch.
+- Accumulators store FE. Neighboring blocks form a bigger battery.
+@ind_veio | Finding the Vein
+S Under your feet lie riches no pickaxe can see.
+- Ore Excavation extracts resources from invisible veins underground.
+- How: the vein finder uses an ender eye, amethyst and redstone ore. Use it on the ground to search.
+- Tip: the sample drill and the vein atlas record the details of each vein.
+@ind_sonda | Drilling Machine
+S Mining without digging a hole: the underground comes to you.
+- Mines a vein continuously without breaking blocks.
+- How: build it on solid ground above the vein, insert a drill and give it rotation.
+- Warning: some veins need drilling fluid. The recipe asks for precision mechanisms.
+@ind_petroleo | Black Gold
+S A different beep from the device. There is oil sleeping down there.
+- Some chunks hide crude oil (Diesel Generators).
+- How: click with the scanner to see how much the chunk holds. The amount varies by biome.
+@ind_bomba | Pumpjack
+S The arm rises and falls, and the black riches appear.
+- The pumpjack draws oil out of the chunk.
+- How: use Ponder to build the arm, with its head, crank and glue. Run a pipe straight down to bedrock.
+@ind_destilar | Distillation Tower
+S Each floor of the tower separates the crude a little more from the useful.
+- Distillation turns oil into fuels.
+- How: apply the controller to a tank at least 3 blocks tall, heat it and pump oil in from below.
+@ind_diesel | Diesel Engine
+S An engine that fits in a corner and drives a factory.
+- A compact, powerful source of rotation.
+- How: supply fuel through a pipe. A redstone signal shuts the engine off.
+- Tip: there are modular and huge versions for factories and large airships.
+@ind_xp | Liquid Experience
+S What if experience could be bottled?
+- Enchantment Industry turns enchanting into a production line.
+- How: the mechanical grindstone strips enchantments and yields liquid experience, which you can store in tanks.
+@arc_tecnomagia | Technomagic
+S Where blaze meets book, the machine learns magic.
+- The blaze enchanter enchants items using liquid experience.
+- How: on a smithing table, combine a blaze burner, an enchanting table and an enhancement template.
+@ind_impressora | Printer
+S Never lose a good enchanted book again.
+- Copies books, enchanted ones included, and renames items.
+- How: a brass sheet, a spout and a block of iron.
+@ind_forja | Blaze Forge
+S Joining the best of two pieces into one.
+- Merges two identical items, applies enchantment templates and removes them.
+- How: on a smithing table, with a blaze burner, an anvil and the same template.
+@mestre_energia | Energy Tycoon
+S Your grid can already power any idea.
+- Goal of your choice: complete any 3 of the 6 quests connected here.
+- Electricity, mining, diesel or enchanting: three are enough.

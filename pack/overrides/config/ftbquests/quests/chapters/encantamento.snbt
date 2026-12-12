@@ -1,0 +1,320 @@
+{
+	id: "1F33ACA1F23A0346"
+	group: "01532E0CE2ABDF26"
+	order_index: 40
+	filename: "encantamento"
+	icon: {
+		count: 1
+		id: "minecraft:enchanting_table"
+	}
+	default_quest_shape: "hexagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "2F686F6AB994B908"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:enchanting_table"
+			}
+			tasks: [
+				{
+					id: "6758702A4D38FC7F"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:enchanting_table"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1F9DE2C727DEF5CF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.8d
+		}
+		{
+			id: "2B29DFF7967B936B"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:stoneshelf"
+			}
+			tasks: [
+				{
+					id: "0B633D2EE36AD843"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bookshelf"
+					}
+					count: 15L
+				}
+			]
+			rewards: [
+				{
+					id: "7E7CA79484A097D4"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"2F686F6AB994B908"
+			]
+		}
+		{
+			id: "3448EB89094252A6"
+			x: 7.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:hellshelf"
+			}
+			tasks: [
+				{
+					id: "014570A3431D1C48"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:hellshelf"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6C32B9A78F699B63"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"2B29DFF7967B936B"
+			]
+		}
+		{
+			id: "6D0F4C3EA27CF228"
+			x: 7.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:seashelf"
+			}
+			tasks: [
+				{
+					id: "3A008CC8F13EE2DC"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:seashelf"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0985C63050EDF303"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"2B29DFF7967B936B"
+			]
+		}
+		{
+			id: "5C0E9BDD752FD7D9"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:infused_hellshelf"
+			}
+			tasks: [
+				{
+					id: "046CCC1541DB705B"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:infused_hellshelf"
+					}
+				}
+				{
+					id: "03E11000D826E078"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:infused_seashelf"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0E82E831CDB42015"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"3448EB89094252A6"
+				"6D0F4C3EA27CF228"
+			]
+			dependency_requirement: "one_completed"
+		}
+		{
+			id: "77C5CA9BD65A2735"
+			x: 14.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:deepshelf"
+			}
+			tasks: [
+				{
+					id: "324404AEF4562693"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:deepshelf"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "489D3A044722E0B3"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			dependencies: [
+				"5C0E9BDD752FD7D9"
+			]
+		}
+		{
+			id: "488A885C7C6C1720"
+			x: 14.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:endshelf"
+			}
+			tasks: [
+				{
+					id: "4B2D6EC6406D98D6"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:endshelf"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1CD7F16884BC15CD"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			dependencies: [
+				"5C0E9BDD752FD7D9"
+			]
+		}
+		{
+			id: "310354BC033B3BFA"
+			x: 3.5d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:scrap_tome"
+			}
+			tasks: [
+				{
+					id: "1DE8BCF0B3A83702"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:scrap_tome"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6CFE557E144A3D4F"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"2F686F6AB994B908"
+			]
+			optional: true
+		}
+		{
+			id: "5CD5278CB3FD9EC7"
+			x: 17.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:library"
+			}
+			tasks: [
+				{
+					id: "3095DC09AAAD7056"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:library"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1AEC3B2486322E1B"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			dependencies: [
+				"77C5CA9BD65A2735"
+				"488A885C7C6C1720"
+			]
+			dependency_requirement: "one_completed"
+			size: 1.4d
+		}
+		{
+			id: "7A06DA60604C58E4"
+			x: 21.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:ender_library"
+			}
+			tasks: [
+				{
+					id: "2D53F285436C55A7"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:ender_library"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5C6F1C06F77FA101"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+			dependencies: [
+				"5CD5278CB3FD9EC7"
+			]
+			optional: true
+		}
+	]
+	quest_links: []
+	images: []
+}

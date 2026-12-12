@@ -1,0 +1,806 @@
+{
+	id: "6AD802BCE2CBD5FD"
+	group: "09850A011E646375"
+	order_index: 27
+	filename: "paletas"
+	icon: {
+		count: 1
+		id: "minecraft:painting"
+	}
+	default_quest_shape: "square"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "055D5EB5BAB9A3BF"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:painting"
+			}
+			tasks: [
+				{
+					id: "602B0DCFF3DCB852"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3F8765A0D431CBAE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 2.0d
+			shape: "hexagon"
+		}
+		{
+			id: "766BE158443D7169"
+			x: -5.6d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "minecraft:spruce_planks"
+			}
+			tasks: [
+				{
+					id: "3BCEE55CB834A07D"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:oak_planks"
+					}
+					count: 8L
+				}
+				{
+					id: "239909586AD86685"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spruce_log"
+					}
+					count: 8L
+				}
+				{
+					id: "4EE36FCFB9B53B9C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cobblestone"
+					}
+					count: 8L
+				}
+				{
+					id: "703121EB184C3970"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spruce_stairs"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "19335D23EF4D31EA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "529C778A8F127C80"
+			x: -2.8d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "minecraft:stone_bricks"
+			}
+			tasks: [
+				{
+					id: "04D4D1E7E268E481"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:stone_bricks"
+					}
+					count: 8L
+				}
+				{
+					id: "698CCC6B1A4B35EA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					count: 8L
+				}
+				{
+					id: "18ED5E7B14F5B250"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:dark_oak_log"
+					}
+					count: 8L
+				}
+				{
+					id: "0551C4A99136A4F1"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cobblestone"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "4A9A0B5767CE363B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "28C947FCC2B88618"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "minecraft:smooth_sandstone"
+			}
+			tasks: [
+				{
+					id: "478E6AE236BB8AED"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:smooth_sandstone"
+					}
+					count: 8L
+				}
+				{
+					id: "6E04CE1AB12A6BA5"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cut_sandstone"
+					}
+					count: 8L
+				}
+				{
+					id: "6286EAA3B482D237"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:acacia_planks"
+					}
+					count: 8L
+				}
+				{
+					id: "291591E4B117D72C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:orange_terracotta"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "604B979EE8DD1BDA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "6CCBDA9FAA0530FF"
+			x: 2.8d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "minecraft:spruce_log"
+			}
+			tasks: [
+				{
+					id: "68BBE6D93E928547"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:stripped_spruce_log"
+					}
+					count: 8L
+				}
+				{
+					id: "316FAEB9E7965F8C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spruce_planks"
+					}
+					count: 8L
+				}
+				{
+					id: "6D3040CF78D83D52"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:stone"
+					}
+					count: 8L
+				}
+				{
+					id: "2ED6D8D98CC3A85D"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:snow_block"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "4ED7120B1984DB22"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "5030ADB286DE2DD4"
+			x: 5.6d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "minecraft:white_terracotta"
+			}
+			tasks: [
+				{
+					id: "1A883A8DFDE65379"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:white_concrete"
+					}
+					count: 8L
+				}
+				{
+					id: "19156A0A1CA21936"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:blue_terracotta"
+					}
+					count: 8L
+				}
+				{
+					id: "04BAAC27F63F439D"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bricks"
+					}
+					count: 8L
+				}
+				{
+					id: "22D610A58BA8D6BE"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:oak_planks"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "633647A20A500285"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "58BEC1CA7A801DED"
+			x: -5.6d
+			y: 5.7d
+			icon: {
+				count: 1
+				id: "minecraft:mossy_cobblestone"
+			}
+			tasks: [
+				{
+					id: "6165EC8E47771243"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:mossy_cobblestone"
+					}
+					count: 8L
+				}
+				{
+					id: "74A634309B692FBA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:dark_oak_planks"
+					}
+					count: 8L
+				}
+				{
+					id: "7488AF4F477CE08A"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					count: 8L
+				}
+				{
+					id: "61ED752D44C622AA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:moss_block"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "67CA34853A181D72"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "0CD442F4A343C2C6"
+			x: -2.8d
+			y: 5.7d
+			icon: {
+				count: 1
+				id: "minecraft:deepslate_bricks"
+			}
+			tasks: [
+				{
+					id: "32E593E3376F00B4"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:deepslate_bricks"
+					}
+					count: 8L
+				}
+				{
+					id: "37AB3FCD7E8B129C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:polished_deepslate"
+					}
+					count: 8L
+				}
+				{
+					id: "3EA19C31CB8B7B7A"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:deepslate_tiles"
+					}
+					count: 8L
+				}
+				{
+					id: "2D27992FE2392BDC"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:dark_oak_planks"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "143AEEF59DE4476E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "7AF3A64213861BB2"
+			x: 0.0d
+			y: 5.7d
+			icon: {
+				count: 1
+				id: "minecraft:white_concrete"
+			}
+			tasks: [
+				{
+					id: "31AF0443D43D9D26"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:white_concrete"
+					}
+					count: 8L
+				}
+				{
+					id: "3CF311424A86DA04"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gray_concrete"
+					}
+					count: 8L
+				}
+				{
+					id: "19445E2213401B9D"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					count: 8L
+				}
+				{
+					id: "421DD67F95960EFA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:birch_planks"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "6AF17C540F2C4C9E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "1F3443BCAFA9B259"
+			x: 2.8d
+			y: 5.7d
+			icon: {
+				count: 1
+				id: "minecraft:bricks"
+			}
+			tasks: [
+				{
+					id: "49300E9CEF60D65B"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bricks"
+					}
+					count: 8L
+				}
+				{
+					id: "57791CA6BDA96EE5"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:polished_andesite"
+					}
+					count: 8L
+				}
+				{
+					id: "4E7A50A05CE2D752"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_bars"
+					}
+					count: 8L
+				}
+				{
+					id: "3D1AADC14B0859FF"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:stripped_dark_oak_log"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "17F7F5808DEDC8E8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "70DCEEB4AF5CF634"
+			x: 5.6d
+			y: 5.7d
+			icon: {
+				count: 1
+				id: "minecraft:mud_bricks"
+			}
+			tasks: [
+				{
+					id: "4B2CA933D92104F8"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:mud_bricks"
+					}
+					count: 8L
+				}
+				{
+					id: "1F39AFC9D80DEA2E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:packed_mud"
+					}
+					count: 8L
+				}
+				{
+					id: "1AD7F327A7FF7B9A"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spruce_planks"
+					}
+					count: 8L
+				}
+				{
+					id: "31C78CEF2633726E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:orange_terracotta"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "76F9318A7F6A5D29"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "1881EF8C17578D66"
+			x: -5.6d
+			y: 8.4d
+			icon: {
+				count: 1
+				id: "minecraft:birch_planks"
+			}
+			tasks: [
+				{
+					id: "601BB7810D0C828F"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:birch_planks"
+					}
+					count: 8L
+				}
+				{
+					id: "08823527D19F51CE"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:dark_oak_log"
+					}
+					count: 8L
+				}
+				{
+					id: "43CF477F2C7756BD"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:red_terracotta"
+					}
+					count: 8L
+				}
+				{
+					id: "3C2986A785CC0921"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gravel"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "1947835EDFE98E35"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "4E00CD238AC05D93"
+			x: -2.8d
+			y: 8.4d
+			icon: {
+				count: 1
+				id: "minecraft:polished_diorite"
+			}
+			tasks: [
+				{
+					id: "514C91D0C760E5FE"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:polished_diorite"
+					}
+					count: 8L
+				}
+				{
+					id: "2419A0275E81B6E1"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:pink_terracotta"
+					}
+					count: 8L
+				}
+				{
+					id: "656AE14D588B74C3"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:oak_planks"
+					}
+					count: 8L
+				}
+				{
+					id: "7AB14916A11EAEC9"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:stripped_birch_log"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "2D9E86A5D7ECC4FE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "0381E8E85A2DA95A"
+			x: 0.0d
+			y: 8.4d
+			icon: {
+				count: 1
+				id: "minecraft:polished_blackstone_bricks"
+			}
+			tasks: [
+				{
+					id: "2EB5624476D13D6C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:polished_blackstone_bricks"
+					}
+					count: 8L
+				}
+				{
+					id: "7F4A11A284EC2029"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:blackstone"
+					}
+					count: 8L
+				}
+				{
+					id: "48365F36E8728B10"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:smooth_basalt"
+					}
+					count: 8L
+				}
+				{
+					id: "60B531DB9A8E1969"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:crimson_planks"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "0C98CC4CE350FA7A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "756231BD0BBA1B2B"
+			x: 0.0d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "minecraft:painting"
+			}
+			tasks: [
+				{
+					id: "753679A0E79F7E0A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6F4AB44FD68BCD9F"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"766BE158443D7169"
+				"529C778A8F127C80"
+				"28C947FCC2B88618"
+				"6CCBDA9FAA0530FF"
+				"5030ADB286DE2DD4"
+				"58BEC1CA7A801DED"
+				"0CD442F4A343C2C6"
+				"7AF3A64213861BB2"
+				"1F3443BCAFA9B259"
+				"70DCEEB4AF5CF634"
+				"1881EF8C17578D66"
+				"4E00CD238AC05D93"
+				"0381E8E85A2DA95A"
+			]
+			min_required_dependencies: 3
+			size: 1.8d
+			shape: "gear"
+			optional: true
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 0.0d
+			y: -2.2d
+			width: 11.1562d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_paletas.png"
+			order: 0
+		}
+	]
+}

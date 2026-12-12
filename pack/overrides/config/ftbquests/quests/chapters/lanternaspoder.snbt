@@ -1,0 +1,852 @@
+{
+	id: "37EA68F6DF1830D4"
+	group: "6D226D98FF7AAD0E"
+	order_index: 18
+	filename: "lanternaspoder"
+	icon: {
+		count: 1
+		id: "createlanterns:power_core"
+	}
+	default_quest_shape: "lantern"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "5D1163A80C83D26E"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			tasks: [
+				{
+					id: "3B704991D36C674C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "60D7F6FA922281E7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "4EBD85ADECF341C0"
+			x: -3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:feather"
+			}
+			tasks: [
+				{
+					id: "713900C62E44B172"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "082C69CB654585E1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "47B33AAACCB86263"
+			x: -1.75d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createlanterns:hard_light"
+			}
+			tasks: [
+				{
+					id: "5BE857810628ABCE"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "74AC1ACA9AB7C7BC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "43FF120F8FC0025F"
+			x: 1.75d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "rocketnautics:space_helmet"
+			}
+			tasks: [
+				{
+					id: "097AC0344BB9E630"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "34E0688D4F34E4FE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "1BEB6CB6A68932FF"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createlanterns:power_battery"
+			}
+			tasks: [
+				{
+					id: "6FB5FAC19C27DF18"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:power_battery"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0CF6A82FDD254C04"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tags: [
+				"light_green"
+			]
+		}
+		{
+			id: "625396BC784FD1D1"
+			x: 5.25d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createlanterns:power_core"
+			}
+			tasks: [
+				{
+					id: "057AA6E4A8F56061"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:power_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0FFA58FC4909C2FA"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "052A0B78B98F7BB7"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createlanterns:laser_cell"
+			}
+			tasks: [
+				{
+					id: "6D54F81466BC12FB"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:laser_cell"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "5324E120B308DDF0"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+		}
+		{
+			id: "2DBAFA22988FFBF6"
+			x: 8.75d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "createlanterns:laser_rifle"
+			}
+			tasks: [
+				{
+					id: "4A1788527D5CA76B"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:laser_rifle"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "177D1FFC189F8E7D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"052A0B78B98F7BB7"
+			]
+			optional: true
+		}
+		{
+			id: "2DE1D9733EA2519A"
+			x: 8.75d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "createlanterns:boxing_glove"
+			}
+			tasks: [
+				{
+					id: "73BAC0335F2782C6"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:boxing_glove"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7A21534BC2A98338"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"052A0B78B98F7BB7"
+			]
+			optional: true
+		}
+		{
+			id: "4C4780F5E678860B"
+			x: -5.25d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:green_liquid_light_bucket"
+			}
+			tasks: [
+				{
+					id: "5F1382485963431B"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:green_liquid_light_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1215E08C3F509245"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+			tags: [
+				"light_green"
+			]
+		}
+		{
+			id: "47EA20773A40FE6F"
+			x: -3.5d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:white_power_battery"
+			}
+			tasks: [
+				{
+					id: "69A679FB6CF97351"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:white_power_battery"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4F06C864DD4A6447"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+			tags: [
+				"light_white"
+			]
+		}
+		{
+			id: "0755DF0832D14109"
+			x: -3.5d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:white_liquid_light_bucket"
+			}
+			tasks: [
+				{
+					id: "0292A965CCCC782F"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:white_liquid_light_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "66FD31ACF89DA22D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+			tags: [
+				"light_white"
+			]
+		}
+		{
+			id: "508EFB8FA2CEA38D"
+			x: -1.75d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:red_power_battery"
+			}
+			tasks: [
+				{
+					id: "2D0F548048AE86D7"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:red_power_battery"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2715BBF209E1B258"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+			tags: [
+				"light_red"
+			]
+		}
+		{
+			id: "31FEB2A0B279954D"
+			x: -1.75d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:red_liquid_light_bucket"
+			}
+			tasks: [
+				{
+					id: "1D103AA5A1DFD106"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:red_liquid_light_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0D0E4BCE421FD667"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+			tags: [
+				"light_red"
+			]
+		}
+		{
+			id: "26F7E9E01AA3D970"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:orange_power_battery"
+			}
+			tasks: [
+				{
+					id: "76004C9579B0B6AE"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:orange_power_battery"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "303FDAB66C78B581"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+			tags: [
+				"light_orange"
+			]
+		}
+		{
+			id: "5C41DC010F20CCB6"
+			x: 0.0d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:orange_liquid_light_bucket"
+			}
+			tasks: [
+				{
+					id: "4A235A58D059E384"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:orange_liquid_light_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0A026852AF07B4BD"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+			tags: [
+				"light_orange"
+			]
+		}
+		{
+			id: "7436BF34AF0A0B6F"
+			x: 1.75d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:yellow_power_battery"
+			}
+			tasks: [
+				{
+					id: "300EE369D554F150"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:yellow_power_battery"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1BEC6246B3B905D5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+			tags: [
+				"light_yellow"
+			]
+		}
+		{
+			id: "09C3D16324FE0C61"
+			x: 1.75d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:yellow_liquid_light_bucket"
+			}
+			tasks: [
+				{
+					id: "12FA0E36C9FFD1C0"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:yellow_liquid_light_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7D7146306032454F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+			tags: [
+				"light_yellow"
+			]
+		}
+		{
+			id: "3B5F74BD9CF16531"
+			x: 3.5d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:black_power_battery"
+			}
+			tasks: [
+				{
+					id: "02E3930002F5DFE6"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:black_power_battery"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "41EA98E586AD843E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+			tags: [
+				"light_black"
+			]
+		}
+		{
+			id: "15A9526BF2AA1EE6"
+			x: 3.5d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:black_liquid_light_bucket"
+			}
+			tasks: [
+				{
+					id: "7329E11868C9B1FB"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:black_liquid_light_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6F9AF94FFCDB7463"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+			tags: [
+				"light_black"
+			]
+		}
+		{
+			id: "6397057EC0A66F1E"
+			x: 5.25d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:blue_power_battery"
+			}
+			tasks: [
+				{
+					id: "31B5932DDF75203E"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:blue_power_battery"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "63D5EEA7B4E7411D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+			tags: [
+				"light_blue"
+			]
+		}
+		{
+			id: "0F829FDBB6E5D5D2"
+			x: 5.25d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:blue_liquid_light_bucket"
+			}
+			tasks: [
+				{
+					id: "5D0DC01242A38235"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:blue_liquid_light_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "09560ECA658CB460"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+			tags: [
+				"light_blue"
+			]
+		}
+		{
+			id: "06CCCD94BAD161D5"
+			x: 7.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:indigo_power_battery"
+			}
+			tasks: [
+				{
+					id: "57F915B020103A01"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:indigo_power_battery"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5048F48335CA592A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+			tags: [
+				"light_indigo"
+			]
+		}
+		{
+			id: "309831307893E7D6"
+			x: 7.0d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:indigo_liquid_light_bucket"
+			}
+			tasks: [
+				{
+					id: "361773D5970F29B5"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:indigo_liquid_light_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "77E49BD413D8FB60"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+			tags: [
+				"light_indigo"
+			]
+		}
+		{
+			id: "68154C346415F140"
+			x: 8.75d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:violet_power_battery"
+			}
+			tasks: [
+				{
+					id: "01BB353464A09731"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:violet_power_battery"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "39C87A9CF10CECB8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+			tags: [
+				"light_violet"
+			]
+		}
+		{
+			id: "4203A733F96D0D7C"
+			x: 8.75d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:violet_liquid_light_bucket"
+			}
+			tasks: [
+				{
+					id: "0713648C79CF9C8C"
+					type: "item"
+					item: {
+						count: 1
+						id: "createlanterns:violet_liquid_light_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "481FAA85FE70F62E"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+			tags: [
+				"light_violet"
+			]
+		}
+		{
+			id: "4A4E064AC4ECAF07"
+			x: 1.75d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "createlanterns:power_core"
+			}
+			tasks: [
+				{
+					id: "409B48CE321EDBEB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5F2A8C17084A9FA0"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			dependencies: [
+				"625396BC784FD1D1"
+			]
+			size: 1.8d
+			shape: "gear"
+		}
+		{
+			id: "4048343A437B958D"
+			x: 7.0d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "createlanterns:power_battery"
+			}
+			tasks: [
+				{
+					id: "230FE07F21D53585"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "181D17D9EDA9F7DD"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			dependencies: [
+				"4EBD85ADECF341C0"
+				"47B33AAACCB86263"
+				"43FF120F8FC0025F"
+				"4A4E064AC4ECAF07"
+				"2DBAFA22988FFBF6"
+				"2DE1D9733EA2519A"
+				"1BEB6CB6A68932FF"
+			]
+			min_required_dependencies: 4
+			size: 1.8d
+			shape: "gear"
+			optional: true
+		}
+	]
+	quest_links: [
+		{
+			id: "3DF7BD306CC581CB"
+			linked_quest: "0083B1442C7F38EB"
+			x: 3.5d
+			y: -1.25d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				6E0D1518E1204151: false
+				324528BC7E187E54: false
+			}
+		}
+		{
+			id: "1B7B3B47FF319F66"
+			linked_quest: "5409C2522808D856"
+			x: 5.25d
+			y: -1.25d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				4E305F3D82B51D03: false
+			}
+		}
+	]
+	images: [
+		{
+			x: 1.75d
+			y: -2.85d
+			width: 18.2812d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_lanternaspoder.png"
+			order: 0
+		}
+	]
+}

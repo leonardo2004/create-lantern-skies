@@ -1,0 +1,548 @@
+[
+ {
+  "qid": "mat_feather",
+  "icon": "minecraft:feather",
+  "col": 0,
+  "row": 4.0
+ },
+ {
+  "qid": "mat_leather",
+  "icon": "minecraft:leather",
+  "col": 1,
+  "row": 4.0
+ },
+ {
+  "qid": "mat_string",
+  "icon": "minecraft:string",
+  "col": 2,
+  "row": 4.0
+ },
+ {
+  "qid": "mat_wood",
+  "icon": "minecraft:oak_planks",
+  "col": 3,
+  "row": 4.0
+ },
+ {
+  "qid": "mat_andesite_alloy",
+  "icon": "create:andesite_alloy",
+  "col": 0,
+  "row": 5.5
+ },
+ {
+  "qid": "mat_bamboo",
+  "icon": "minecraft:bamboo_block",
+  "col": 1,
+  "row": 5.5
+ },
+ {
+  "qid": "mat_bone",
+  "icon": "minecraft:bone",
+  "col": 2,
+  "row": 5.5
+ },
+ {
+  "qid": "mat_cactus",
+  "icon": "minecraft:cactus",
+  "col": 3,
+  "row": 5.5
+ },
+ {
+  "qid": "mat_chorus",
+  "icon": "minecraft:popped_chorus_fruit",
+  "col": 4,
+  "row": 5.5
+ },
+ {
+  "qid": "mat_copper",
+  "icon": "minecraft:copper_ingot",
+  "col": 5,
+  "row": 5.5
+ },
+ {
+  "qid": "mat_flint",
+  "icon": "minecraft:flint",
+  "col": 6,
+  "row": 5.5
+ },
+ {
+  "qid": "mat_horn",
+  "icon": "minecraft:goat_horn",
+  "col": 7,
+  "row": 5.5
+ },
+ {
+  "qid": "mat_leaves",
+  "icon": "minecraft:jungle_leaves",
+  "col": 8,
+  "row": 5.5
+ },
+ {
+  "qid": "mat_paper",
+  "icon": "minecraft:paper",
+  "col": 9,
+  "row": 5.5
+ },
+ {
+  "qid": "mat_vine",
+  "icon": "minecraft:vine",
+  "col": 10,
+  "row": 5.5
+ },
+ {
+  "qid": "mat_aluminum",
+  "icon": "tfmg:aluminum_ingot",
+  "col": 0,
+  "row": 7.0
+ },
+ {
+  "qid": "mat_amethyst",
+  "icon": "minecraft:amethyst_shard",
+  "col": 1,
+  "row": 7.0
+ },
+ {
+  "qid": "mat_brass",
+  "icon": "create:brass_ingot",
+  "col": 2,
+  "row": 7.0
+ },
+ {
+  "qid": "mat_cast_iron",
+  "icon": "createbigcannons:cast_iron_ingot",
+  "col": 3,
+  "row": 7.0
+ },
+ {
+  "qid": "mat_cheese",
+  "icon": "modernfoundry:cheese_ingot",
+  "col": 4,
+  "row": 7.0
+ },
+ {
+  "qid": "mat_clay",
+  "icon": "minecraft:clay_ball",
+  "col": 5,
+  "row": 7.0
+ },
+ {
+  "qid": "mat_earthslime",
+  "icon": "modernfoundry:earth_slime_crystal",
+  "col": 6,
+  "row": 7.0
+ },
+ {
+  "qid": "mat_glass",
+  "icon": "minecraft:glass_pane",
+  "col": 7,
+  "row": 7.0
+ },
+ {
+  "qid": "mat_gold",
+  "icon": "minecraft:gold_ingot",
+  "col": 8,
+  "row": 7.0
+ },
+ {
+  "qid": "mat_gunpowder",
+  "icon": "minecraft:gunpowder",
+  "col": 9,
+  "row": 7.0
+ },
+ {
+  "qid": "mat_honey",
+  "icon": "minecraft:honey_bottle",
+  "col": 10,
+  "row": 7.0
+ },
+ {
+  "qid": "mat_iron",
+  "icon": "minecraft:iron_ingot",
+  "col": 11,
+  "row": 7.0
+ },
+ {
+  "qid": "mat_lead",
+  "icon": "createnuclear:lead_ingot",
+  "col": 0,
+  "row": 8.0
+ },
+ {
+  "qid": "mat_nautilus",
+  "icon": "minecraft:nautilus_shell",
+  "col": 1,
+  "row": 8.0
+ },
+ {
+  "qid": "mat_necrotic_bone",
+  "icon": "modernfoundry:necrotic_bone",
+  "col": 2,
+  "row": 8.0
+ },
+ {
+  "qid": "mat_nickel",
+  "icon": "tfmg:nickel_ingot",
+  "col": 3,
+  "row": 8.0
+ },
+ {
+  "qid": "mat_phantom",
+  "icon": "minecraft:phantom_membrane",
+  "col": 4,
+  "row": 8.0
+ },
+ {
+  "qid": "mat_prismarine",
+  "icon": "minecraft:prismarine_crystals",
+  "col": 5,
+  "row": 8.0
+ },
+ {
+  "qid": "mat_redstone",
+  "icon": "minecraft:redstone",
+  "col": 6,
+  "row": 8.0
+ },
+ {
+  "qid": "mat_rose_quartz",
+  "icon": "create:polished_rose_quartz",
+  "col": 7,
+  "row": 8.0
+ },
+ {
+  "qid": "mat_scorched_stone",
+  "icon": "modernfoundry:scorched_brick",
+  "col": 8,
+  "row": 8.0
+ },
+ {
+  "qid": "mat_seared_stone",
+  "icon": "modernfoundry:seared_brick",
+  "col": 9,
+  "row": 8.0
+ },
+ {
+  "qid": "mat_skyslime",
+  "icon": "modernfoundry:sky_slime_crystal",
+  "col": 10,
+  "row": 8.0
+ },
+ {
+  "qid": "mat_skyslime_vine",
+  "icon": "modernfoundry:sky_slime_vine",
+  "col": 11,
+  "row": 8.0
+ },
+ {
+  "qid": "mat_turtle",
+  "icon": "minecraft:turtle_scute",
+  "col": 0,
+  "row": 9.0
+ },
+ {
+  "qid": "mat_twisting_vine",
+  "icon": "minecraft:twisting_vines",
+  "col": 1,
+  "row": 9.0
+ },
+ {
+  "qid": "mat_venom",
+  "icon": "minecraft:spider_eye",
+  "col": 2,
+  "row": 9.0
+ },
+ {
+  "qid": "mat_venombone",
+  "icon": "modernfoundry:venombone",
+  "col": 3,
+  "row": 9.0
+ },
+ {
+  "qid": "mat_weeping_vine",
+  "icon": "minecraft:weeping_vines",
+  "col": 4,
+  "row": 9.0
+ },
+ {
+  "qid": "mat_zinc",
+  "icon": "create:zinc_ingot",
+  "col": 5,
+  "row": 9.0
+ },
+ {
+  "qid": "mat_amethyst_bronze",
+  "icon": "modernfoundry:amethyst_bronze_ingot",
+  "col": 0,
+  "row": 10.5
+ },
+ {
+  "qid": "mat_biosteel",
+  "icon": "oritech:biosteel_ingot",
+  "col": 1,
+  "row": 10.5
+ },
+ {
+  "qid": "mat_blaze",
+  "icon": "minecraft:blaze_rod",
+  "col": 2,
+  "row": 10.5
+ },
+ {
+  "qid": "mat_bronze",
+  "icon": "createbigcannons:bronze_ingot",
+  "col": 3,
+  "row": 10.5
+ },
+ {
+  "qid": "mat_cobalt",
+  "icon": "modernfoundry:cobalt_ingot",
+  "col": 4,
+  "row": 10.5
+ },
+ {
+  "qid": "mat_constantan",
+  "icon": "tfmg:constantan_ingot",
+  "col": 5,
+  "row": 10.5
+ },
+ {
+  "qid": "mat_electrum",
+  "icon": "oritech:electrum_ingot",
+  "col": 6,
+  "row": 10.5
+ },
+ {
+  "qid": "mat_ender_pearl",
+  "icon": "minecraft:ender_pearl",
+  "col": 7,
+  "row": 10.5
+ },
+ {
+  "qid": "mat_energite",
+  "icon": "oritech:energite_ingot",
+  "col": 8,
+  "row": 10.5
+ },
+ {
+  "qid": "mat_glowstone",
+  "icon": "minecraft:glowstone",
+  "col": 9,
+  "row": 10.5
+ },
+ {
+  "qid": "mat_ice",
+  "icon": "minecraft:packed_ice",
+  "col": 10,
+  "row": 10.5
+ },
+ {
+  "qid": "mat_ichor",
+  "icon": "modernfoundry:ichor_slime_crystal",
+  "col": 11,
+  "row": 10.5
+ },
+ {
+  "qid": "mat_kobold",
+  "icon": "modernfoundry:cobalt_shard",
+  "col": 0,
+  "row": 11.5
+ },
+ {
+  "qid": "mat_magma",
+  "icon": "minecraft:magma_cream",
+  "col": 1,
+  "row": 11.5
+ },
+ {
+  "qid": "mat_magnetite",
+  "icon": "modernfoundry:steel_shard",
+  "col": 2,
+  "row": 11.5
+ },
+ {
+  "qid": "mat_mithril",
+  "icon": "irons_spellbooks:mithril_ingot",
+  "col": 3,
+  "row": 11.5
+ },
+ {
+  "qid": "mat_nahuatl",
+  "icon": "modernfoundry:nahuatl",
+  "col": 4,
+  "row": 11.5
+ },
+ {
+  "qid": "mat_obsidian",
+  "icon": "modernfoundry:obsidian_pane",
+  "col": 5,
+  "row": 11.5
+ },
+ {
+  "qid": "mat_pig_iron",
+  "icon": "modernfoundry:pig_iron_ingot",
+  "col": 6,
+  "row": 11.5
+ },
+ {
+  "qid": "mat_quartz",
+  "icon": "minecraft:quartz",
+  "col": 7,
+  "row": 11.5
+ },
+ {
+  "qid": "mat_rose_gold",
+  "icon": "modernfoundry:rose_gold_ingot",
+  "col": 8,
+  "row": 11.5
+ },
+ {
+  "qid": "mat_slimesteel",
+  "icon": "modernfoundry:slimesteel_ingot",
+  "col": 9,
+  "row": 11.5
+ },
+ {
+  "qid": "mat_steel",
+  "icon": "createnuclear:steel_ingot",
+  "col": 10,
+  "row": 11.5
+ },
+ {
+  "qid": "mat_thaumium",
+  "icon": "thaumaturge:ingot_thaumium",
+  "col": 11,
+  "row": 11.5
+ },
+ {
+  "qid": "mat_titanium",
+  "icon": "rocketnautics:titanium_ingot",
+  "col": 0,
+  "row": 12.5
+ },
+ {
+  "qid": "mat_adamant",
+  "icon": "oritech:adamant_ingot",
+  "col": 0,
+  "row": 14.0
+ },
+ {
+  "qid": "mat_blazewood",
+  "icon": "modernfoundry:blazewood",
+  "col": 1,
+  "row": 14.0
+ },
+ {
+  "qid": "mat_blazing_bone",
+  "icon": "modernfoundry:blazing_bone",
+  "col": 2,
+  "row": 14.0
+ },
+ {
+  "qid": "mat_cinderslime",
+  "icon": "modernfoundry:cinderslime_ingot",
+  "col": 3,
+  "row": 14.0
+ },
+ {
+  "qid": "mat_dragon_scale",
+  "icon": "modernfoundry:dragon_scale",
+  "col": 4,
+  "row": 14.0
+ },
+ {
+  "qid": "mat_duratium",
+  "icon": "oritech:duratium_ingot",
+  "col": 5,
+  "row": 14.0
+ },
+ {
+  "qid": "mat_end_rod",
+  "icon": "minecraft:end_rod",
+  "col": 6,
+  "row": 14.0
+ },
+ {
+  "qid": "mat_enderslime",
+  "icon": "modernfoundry:ender_slime_crystal",
+  "col": 7,
+  "row": 14.0
+ },
+ {
+  "qid": "mat_hepatizon",
+  "icon": "modernfoundry:hepatizon_ingot",
+  "col": 8,
+  "row": 14.0
+ },
+ {
+  "qid": "mat_knightly",
+  "icon": "modernfoundry:knightmetal_shard",
+  "col": 9,
+  "row": 14.0
+ },
+ {
+  "qid": "mat_knightmetal",
+  "icon": "modernfoundry:knightmetal_ingot",
+  "col": 10,
+  "row": 14.0
+ },
+ {
+  "qid": "mat_knightslime",
+  "icon": "modernfoundry:knightslime_ingot",
+  "col": 11,
+  "row": 14.0
+ },
+ {
+  "qid": "mat_manyullyn",
+  "icon": "modernfoundry:manyullyn_ingot",
+  "col": 0,
+  "row": 15.0
+ },
+ {
+  "qid": "mat_nethersteel",
+  "icon": "createbigcannons:nethersteel_ingot",
+  "col": 1,
+  "row": 15.0
+ },
+ {
+  "qid": "mat_prometheum",
+  "icon": "oritech:prometheum_ingot",
+  "col": 2,
+  "row": 15.0
+ },
+ {
+  "qid": "mat_pyrium",
+  "icon": "irons_spellbooks:pyrium_ingot",
+  "col": 3,
+  "row": 15.0
+ },
+ {
+  "qid": "mat_queens_slime",
+  "icon": "modernfoundry:queens_slime_ingot",
+  "col": 4,
+  "row": 15.0
+ },
+ {
+  "qid": "mat_shulker",
+  "icon": "minecraft:shulker_shell",
+  "col": 5,
+  "row": 15.0
+ },
+ {
+  "qid": "mat_enderslime_vine",
+  "icon": "modernfoundry:ender_slime_vine",
+  "col": 6,
+  "row": 15.0
+ },
+ {
+  "qid": "mat_titanium_alloy",
+  "icon": "rocketnautics:titanium_alloy",
+  "col": 7,
+  "row": 15.0
+ },
+ {
+  "qid": "mat_void_metal",
+  "icon": "thaumaturge:ingot_void",
+  "col": 8,
+  "row": 15.0
+ }
+]

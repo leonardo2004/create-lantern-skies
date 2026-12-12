@@ -1,0 +1,42 @@
+{
+	id: "1E2934F36B1715A0"
+	order_index: 0
+	loot_size: 1
+	rewards: [
+		{
+			id: "6194AD84EF958353"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			count: 24
+		}
+		{
+			id: "6DA12AFA80F78228"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			count: 24
+		}
+		{
+			id: "0AD1B5B43C76FB8A"
+			type: "item"
+			item: {
+				count: 1
+				id: "naturescompass:naturescompass"
+			}
+		}
+		{
+			id: "31154DE8379D043D"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:scaffolding"
+			}
+			count: 64
+		}
+	]
+}

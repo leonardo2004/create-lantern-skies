@@ -1,0 +1,543 @@
+{
+	id: "6C3FA49093A30722"
+	group: "32DE4A75B9F69180"
+	order_index: 23
+	filename: "criaturas"
+	icon: {
+		count: 1
+		id: "mowziesmobs:sol_visage"
+	}
+	default_quest_shape: "pentagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "58437D2923D2DE23"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:writable_book"
+			}
+			tasks: [
+				{
+					id: "276E72A639DECC29"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "482A1310E0ECC4C1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.6d
+			shape: "hexagon"
+		}
+		{
+			id: "4E7FCA117F3ACB1A"
+			x: -7.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "mowziesmobs:wrought_axe"
+			}
+			tasks: [
+				{
+					id: "7EEFB5FD07613FBA"
+					type: "item"
+					item: {
+						count: 1
+						id: "mowziesmobs:wrought_axe"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1DB1BD4F205FC1F0"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			optional: true
+		}
+		{
+			id: "7AE396CEC23C5B0F"
+			x: -4.2d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "mowziesmobs:ice_crystal"
+			}
+			tasks: [
+				{
+					id: "2D4A27839C594748"
+					type: "item"
+					item: {
+						count: 1
+						id: "mowziesmobs:ice_crystal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0BCA575EBE5983FE"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			optional: true
+		}
+		{
+			id: "37CEBF3A8CF9B54D"
+			x: -1.4d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "mowziesmobs:sol_visage"
+			}
+			tasks: [
+				{
+					id: "63C2E95535768AD7"
+					type: "item"
+					item: {
+						count: 1
+						id: "mowziesmobs:sol_visage"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3452E858BC2D6B98"
+					type: "xp_levels"
+					xp_levels: 35
+				}
+			]
+			optional: true
+		}
+		{
+			id: "510C04AC13F07D83"
+			x: 1.4d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "mowziesmobs:naga_fang"
+			}
+			tasks: [
+				{
+					id: "5E9DCD3B960691B8"
+					type: "item"
+					item: {
+						count: 1
+						id: "mowziesmobs:naga_fang"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3D56FC7700434A13"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			optional: true
+		}
+		{
+			id: "25C96CBB7FF0635C"
+			x: 4.2d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "mowziesmobs:glowing_jelly"
+			}
+			tasks: [
+				{
+					id: "50572338ACEF15D4"
+					type: "item"
+					item: {
+						count: 1
+						id: "mowziesmobs:glowing_jelly"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "155DBA7C87698708"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			optional: true
+		}
+		{
+			id: "0282D5AE538E16AC"
+			x: 7.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "mowziesmobs:umvuthana_mask_fury"
+			}
+			tasks: [
+				{
+					id: "1D66727520A12AE4"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "08E069A6A7D750E4"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			optional: true
+		}
+		{
+			id: "7931405086191F44"
+			x: -7.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			tasks: [
+				{
+					id: "46EFD169728376D5"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6EDEB13ABDA0A464"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			optional: true
+		}
+		{
+			id: "1EA911E9D4CA9813"
+			x: -4.2d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "friendsandfoes:crab_claw"
+			}
+			tasks: [
+				{
+					id: "3358021207EDEA9B"
+					type: "item"
+					item: {
+						count: 1
+						id: "friendsandfoes:crab_claw"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "05F94D0E69B183A7"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+		}
+		{
+			id: "3585556CF51FDEC9"
+			x: -1.4d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "friendsandfoes:penguin_feather"
+			}
+			tasks: [
+				{
+					id: "3ED73429C01F660C"
+					type: "item"
+					item: {
+						count: 1
+						id: "friendsandfoes:penguin_feather"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "37C1842880ABBD2D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+		}
+		{
+			id: "644537214B1641C2"
+			x: 1.4d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "friendsandfoes:barnacle_tooth"
+			}
+			tasks: [
+				{
+					id: "09655E470760883A"
+					type: "item"
+					item: {
+						count: 1
+						id: "friendsandfoes:barnacle_tooth"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "27005774428C35CC"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			optional: true
+		}
+		{
+			id: "2CAC22A332E1549B"
+			x: 4.2d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "friendsandfoes:totem_of_freezing"
+			}
+			tasks: [
+				{
+					id: "1A743D096B46F4CE"
+					type: "item"
+					item: {
+						count: 1
+						id: "friendsandfoes:totem_of_freezing"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4BA912E273ACF62C"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			optional: true
+		}
+		{
+			id: "76F8927C01D6356A"
+			x: 7.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "friendsandfoes:totem_of_illusion"
+			}
+			tasks: [
+				{
+					id: "6C58ADF9FBAC1700"
+					type: "item"
+					item: {
+						count: 1
+						id: "friendsandfoes:totem_of_illusion"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0CC4BD3E9C7C6364"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			optional: true
+		}
+		{
+			id: "2A367E772DCCC9BA"
+			x: 9.8d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "friendsandfoes:wildfire_crown_fragment"
+			}
+			tasks: [
+				{
+					id: "2A7DC6BEE80FD701"
+					type: "item"
+					item: {
+						count: 1
+						id: "friendsandfoes:wildfire_crown_fragment"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "103E1AC7537EE72F"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			optional: true
+		}
+		{
+			id: "5025463AB643382D"
+			x: -3.5d
+			y: 6.75d
+			icon: {
+				count: 1
+				id: "minecraft:sculk_catalyst"
+			}
+			tasks: [
+				{
+					id: "573D8F49A9F7C235"
+					type: "structure"
+					structure: "minecraft:ancient_city"
+				}
+			]
+			rewards: [
+				{
+					id: "26705FB069EA9A02"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "50081E1C2381B800"
+			x: 0.0d
+			y: 6.75d
+			icon: {
+				count: 1
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			tasks: [
+				{
+					id: "6BAFDC7F37430134"
+					type: "item"
+					item: {
+						count: 1
+						id: "deeperdarker:heart_of_the_deep"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "16E3F8D8BC4BDE00"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+			dependencies: [
+				"5025463AB643382D"
+			]
+		}
+		{
+			id: "34A54FF026CDA709"
+			x: 3.5d
+			y: 6.75d
+			icon: {
+				count: 1
+				id: "deeperdarker:reinforced_echo_shard"
+			}
+			tasks: [
+				{
+					id: "7CD0E54CBD20966A"
+					type: "dimension"
+					dimension: "deeperdarker:otherside"
+				}
+			]
+			rewards: [
+				{
+					id: "2873A1A867F99674"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+			dependencies: [
+				"50081E1C2381B800"
+			]
+			size: 1.6d
+			shape: "hexagon"
+		}
+		{
+			id: "748E8AAADD8B722E"
+			x: 7.0d
+			y: 6.75d
+			icon: {
+				count: 1
+				id: "deeperdarker:resonarium"
+			}
+			tasks: [
+				{
+					id: "27F56DB8A237F30A"
+					type: "item"
+					item: {
+						count: 1
+						id: "deeperdarker:resonarium"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "5BD984DC1D086ED9"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			optional: true
+		}
+		{
+			id: "3C1FFBE6426727D2"
+			x: 13.125d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "mowziesmobs:wrought_helmet"
+			}
+			tasks: [
+				{
+					id: "75C6E2F9D0E0214F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7E71756DFB6C2897"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+			dependencies: [
+				"4E7FCA117F3ACB1A"
+				"7AE396CEC23C5B0F"
+				"37CEBF3A8CF9B54D"
+				"510C04AC13F07D83"
+				"25C96CBB7FF0635C"
+				"0282D5AE538E16AC"
+				"7931405086191F44"
+				"1EA911E9D4CA9813"
+				"3585556CF51FDEC9"
+				"644537214B1641C2"
+				"2CAC22A332E1549B"
+				"76F8927C01D6356A"
+				"2A367E772DCCC9BA"
+				"34A54FF026CDA709"
+			]
+			min_required_dependencies: 5
+			size: 1.8d
+			shape: "gear"
+			optional: true
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 3.2625d
+			y: -4.7d
+			width: 14.3438d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_criaturas.png"
+			order: 0
+		}
+	]
+}

@@ -1,0 +1,34 @@
+{
+	id: "50256704DA7B0563"
+	order_index: 12
+	loot_size: 1
+	rewards: [
+		{
+			id: "0357D5050F73B3EB"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			count: 32
+		}
+		{
+			id: "0ACE8901E603D3B7"
+			type: "item"
+			item: {
+				count: 1
+				id: "farmersdelight:rich_soil"
+			}
+			count: 16
+		}
+		{
+			id: "350E75BEC54D0D62"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 8
+		}
+	]
+}

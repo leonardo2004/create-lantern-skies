@@ -1,0 +1,798 @@
+{
+	id: "18EBF921E772F02F"
+	group: "6D226D98FF7AAD0E"
+	order_index: 17
+	filename: "lanternas"
+	icon: {
+		count: 1
+		id: "createlanterns:power_ring"
+	}
+	default_quest_shape: "lantern"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "2C25018E61EC64D6"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createlanterns:power_ring"
+			}
+			tasks: [
+				{
+					id: "3C80DB11E96F2A78"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "47E6F8CACA4FB35C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "6E609365939D55C7"
+			x: 1.75d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:clock"
+			}
+			tasks: [
+				{
+					id: "581626ABFE52A8F6"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "459B289891E84FBB"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "095853B2F9FAFC5B"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createlanterns:power_ring"
+			}
+			tasks: [
+				{
+					id: "1514CA1D5272420F"
+					type: "advancement"
+					advancement: "caminhos:anel"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "createlanterns:power_ring"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7A5FBE03F3699006"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "5918CBD61127E6CA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					count: 8
+				}
+			]
+			size: 1.6d
+		}
+		{
+			id: "7B9662AE07687427"
+			x: -5.25d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:power_ring"
+			}
+			tasks: [
+				{
+					id: "0197A7CCB6D3ACE0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "26FE62206EC8C01D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tags: [
+				"light_green"
+			]
+		}
+		{
+			id: "1D4B909E84959E2C"
+			x: -5.25d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:power_ring"
+			}
+			tasks: [
+				{
+					id: "1C24A2281594C378"
+					type: "advancement"
+					advancement: "caminhos:cor_green"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "createlanterns:power_ring"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "572B76AC7CCC5282"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"7B9662AE07687427"
+			]
+			shape: "hexagon"
+			optional: true
+			tags: [
+				"light_green"
+			]
+		}
+		{
+			id: "24CC8760F1084D18"
+			x: -3.5d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:yellow_power_ring"
+			}
+			tasks: [
+				{
+					id: "7A4A9272FAF8D817"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2073260F39065238"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tags: [
+				"light_yellow"
+			]
+		}
+		{
+			id: "199AB046D84B99F0"
+			x: -3.5d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:yellow_power_ring"
+			}
+			tasks: [
+				{
+					id: "5DD9EBF31E413386"
+					type: "advancement"
+					advancement: "caminhos:cor_yellow"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "createlanterns:yellow_power_ring"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5AC06036D729B80D"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"24CC8760F1084D18"
+			]
+			shape: "hexagon"
+			optional: true
+			tags: [
+				"light_yellow"
+			]
+		}
+		{
+			id: "1C8C7BCE88AC53D2"
+			x: -1.75d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:red_power_ring"
+			}
+			tasks: [
+				{
+					id: "0459D5B9EBABA5EE"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5C5B067C1B93D13B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tags: [
+				"light_red"
+			]
+		}
+		{
+			id: "28943B0C784E50B4"
+			x: -1.75d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:red_power_ring"
+			}
+			tasks: [
+				{
+					id: "29CFAB6DCCE05954"
+					type: "advancement"
+					advancement: "caminhos:cor_red"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "createlanterns:red_power_ring"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7ADF0DD06E044151"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"1C8C7BCE88AC53D2"
+			]
+			shape: "hexagon"
+			optional: true
+			tags: [
+				"light_red"
+			]
+		}
+		{
+			id: "70AE031DA8F1C65F"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:orange_power_ring"
+			}
+			tasks: [
+				{
+					id: "377B237168A621E9"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "116AFC5A5D8B55BA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tags: [
+				"light_orange"
+			]
+		}
+		{
+			id: "67C54E2C9BF87733"
+			x: 0.0d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:orange_power_ring"
+			}
+			tasks: [
+				{
+					id: "5315A60AE0C09463"
+					type: "advancement"
+					advancement: "caminhos:cor_orange"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "createlanterns:orange_power_ring"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3B12F045CA53C632"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"70AE031DA8F1C65F"
+			]
+			shape: "hexagon"
+			optional: true
+			tags: [
+				"light_orange"
+			]
+		}
+		{
+			id: "3815F3BD0323103B"
+			x: 1.75d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:blue_power_ring"
+			}
+			tasks: [
+				{
+					id: "0AD5CD86F0353A83"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6282B95CB40B8A4D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tags: [
+				"light_blue"
+			]
+		}
+		{
+			id: "3FE43C270D3CC980"
+			x: 1.75d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:blue_power_ring"
+			}
+			tasks: [
+				{
+					id: "2B11146526DDA437"
+					type: "advancement"
+					advancement: "caminhos:cor_blue"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "createlanterns:blue_power_ring"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "15DE8760578E2F80"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"3815F3BD0323103B"
+			]
+			shape: "hexagon"
+			optional: true
+			tags: [
+				"light_blue"
+			]
+		}
+		{
+			id: "54E4BF64DC1178BA"
+			x: 3.5d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:indigo_power_ring"
+			}
+			tasks: [
+				{
+					id: "22D44FF24B1656C9"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "01763B0C11F3F95A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tags: [
+				"light_indigo"
+			]
+		}
+		{
+			id: "005C922F39333E02"
+			x: 3.5d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:indigo_power_ring"
+			}
+			tasks: [
+				{
+					id: "24E8779EA8D3D97E"
+					type: "advancement"
+					advancement: "caminhos:cor_indigo"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "createlanterns:indigo_power_ring"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6E1A3901E7104DC4"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"54E4BF64DC1178BA"
+			]
+			shape: "hexagon"
+			optional: true
+			tags: [
+				"light_indigo"
+			]
+		}
+		{
+			id: "5D839DBB122ED39C"
+			x: 5.25d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:violet_power_ring"
+			}
+			tasks: [
+				{
+					id: "54C4D288C083C3D9"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "45BA8B6455B12CDD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tags: [
+				"light_violet"
+			]
+		}
+		{
+			id: "7C850985A403E25C"
+			x: 5.25d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:violet_power_ring"
+			}
+			tasks: [
+				{
+					id: "19E569A5234BC0B2"
+					type: "advancement"
+					advancement: "caminhos:cor_violet"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "createlanterns:violet_power_ring"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2F201F308DC18D93"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"5D839DBB122ED39C"
+			]
+			shape: "hexagon"
+			optional: true
+			tags: [
+				"light_violet"
+			]
+		}
+		{
+			id: "32C8D04167D10AE7"
+			x: 7.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:white_power_ring"
+			}
+			tasks: [
+				{
+					id: "785B0DA3D3D2AFF2"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4D26068484572EAC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tags: [
+				"light_white"
+			]
+		}
+		{
+			id: "27693C2B6671E71F"
+			x: 7.0d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:white_power_ring"
+			}
+			tasks: [
+				{
+					id: "51FD7E1CF12AE794"
+					type: "advancement"
+					advancement: "caminhos:cor_white"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "createlanterns:white_power_ring"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "52DBA98FBD499A2B"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"32C8D04167D10AE7"
+			]
+			shape: "hexagon"
+			optional: true
+			tags: [
+				"light_white"
+			]
+		}
+		{
+			id: "4A914C61BA23CC02"
+			x: 8.75d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createlanterns:black_power_ring"
+			}
+			tasks: [
+				{
+					id: "74F97C1FE01B5B92"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "17D22C49973643DD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tags: [
+				"light_black"
+			]
+		}
+		{
+			id: "1B0F7C5670D30137"
+			x: 8.75d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "createlanterns:black_power_ring"
+			}
+			tasks: [
+				{
+					id: "3D74F4AB73EE80B4"
+					type: "advancement"
+					advancement: "caminhos:cor_black"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "createlanterns:black_power_ring"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "15BD03C849D01E3D"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"4A914C61BA23CC02"
+			]
+			shape: "hexagon"
+			optional: true
+			tags: [
+				"light_black"
+			]
+		}
+		{
+			id: "10E28BBC1AAAF4A8"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			tasks: [
+				{
+					id: "7D93967D8418EECC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "010EE182277572AE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			dependencies: [
+				"095853B2F9FAFC5B"
+			]
+		}
+		{
+			id: "249415A0AE8EDF06"
+			x: 8.75d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createlanterns:blue_power_ring"
+			}
+			tasks: [
+				{
+					id: "0426C0DC7948F3D8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "613BBCE6E739D5FA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "410E269B7A910652"
+			x: 0.0d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "createlanterns:blue_power_ring"
+			}
+			tasks: [
+				{
+					id: "0D7208F48222C084"
+					type: "advancement"
+					advancement: "caminhos:cor_green"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "createlanterns:power_ring"
+					}
+				}
+				{
+					id: "2462B2040E2F6250"
+					type: "advancement"
+					advancement: "caminhos:cor_blue"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "createlanterns:blue_power_ring"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "55A0E374ED2C8EC3"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			size: 1.5d
+			shape: "gear"
+			optional: true
+		}
+		{
+			id: "11FF35B8A5AD43D7"
+			x: 3.5d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "createlanterns:violet_power_ring"
+			}
+			tasks: [
+				{
+					id: "616461A25896CB3B"
+					type: "advancement"
+					advancement: "caminhos:cor_indigo"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "createlanterns:indigo_power_ring"
+					}
+				}
+				{
+					id: "7EBC40E2B4B45701"
+					type: "advancement"
+					advancement: "caminhos:cor_violet"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "createlanterns:violet_power_ring"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2CFD5DAABDDB9A13"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			size: 1.5d
+			shape: "gear"
+			optional: true
+		}
+	]
+	quest_links: [
+		{
+			id: "66D27FD14FBA3BFE"
+			linked_quest: "19006C74DFCDD2A7"
+			x: 4.7d
+			y: 1.0d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				519E02FBA5B4AB6F: false
+			}
+		}
+	]
+	images: [
+		{
+			x: 1.75d
+			y: -2.0d
+			width: 14.5312d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_lanternas.png"
+			order: 0
+		}
+	]
+}

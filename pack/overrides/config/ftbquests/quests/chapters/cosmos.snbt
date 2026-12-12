@@ -1,0 +1,947 @@
+{
+	id: "1EAC19AC40537B92"
+	group: "008DEE2B8E2ACB1C"
+	order_index: 20
+	filename: "cosmos"
+	icon: {
+		count: 1
+		id: "rocketnautics:rocket_thruster"
+	}
+	default_quest_shape: "octagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "2B8E984E8E32B403"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "rocketnautics:rocket_thruster"
+			}
+			tasks: [
+				{
+					id: "2E6545E3D8B259DB"
+					type: "dimension"
+					dimension: "rocketnautics:deep_space"
+				}
+			]
+			rewards: [
+				{
+					id: "006048F735220307"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "7C5253DB124A6297"
+			x: -3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "rocketnautics:rocket_thruster"
+			}
+			tasks: [
+				{
+					id: "22714B1999CEE295"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:rocket_thruster"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "3B04EFDBC37028AC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "474952F9A807788F"
+			x: -5.25d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "rocketnautics:booster_thruster"
+			}
+			tasks: [
+				{
+					id: "446A07763F226083"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:booster_thruster"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C2077EFAB809011"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+		}
+		{
+			id: "05877D29191EBA26"
+			x: -5.25d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "rocketnautics:vector_thruster"
+			}
+			tasks: [
+				{
+					id: "6CE4E7E7596CEB51"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:vector_thruster"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35B8DB4F901092D1"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+		}
+		{
+			id: "66ACAD6972688AC9"
+			x: -5.25d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "rocketnautics:rcs_thruster"
+			}
+			tasks: [
+				{
+					id: "441707C8A7351160"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:rcs_thruster"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "7D2A56A643E127F5"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+		}
+		{
+			id: "46913496B689E939"
+			x: -3.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "rocketnautics:magnetic_stabilizer"
+			}
+			tasks: [
+				{
+					id: "093A99AA825E6C3B"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:magnetic_stabilizer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "062516DB789BB6A7"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+		}
+		{
+			id: "189C6192DE67BCEB"
+			x: -3.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "rocketnautics:separator"
+			}
+			tasks: [
+				{
+					id: "706EDC33ECC9EE3D"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:separator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7DB82D89F7C950A9"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+		}
+		{
+			id: "13BB258444CDF822"
+			x: 0.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "rocketnautics:titanium_ingot"
+			}
+			tasks: [
+				{
+					id: "6F6177E601552AE5"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:titanium_ingot"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "39662C37597595B3"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "7C4670E50F9996BC"
+			x: 2.625d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "rocketnautics:titanium_alloy"
+			}
+			tasks: [
+				{
+					id: "7299D74B1A9EA907"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:titanium_alloy"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "67254EC2DBE4DC7B"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"13BB258444CDF822"
+			]
+			optional: true
+		}
+		{
+			id: "542A0FAF4EDCB634"
+			x: 0.0d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "rocketnautics:space_helmet"
+			}
+			tasks: [
+				{
+					id: "5F1CC05CF011A832"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:space_helmet"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "003E4183A5062A3C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "74B838F8AB79B08D"
+			x: 2.625d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "rocketnautics:jetpack"
+			}
+			tasks: [
+				{
+					id: "379E83CC164EA272"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:jetpack"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3CEDEA0F41AF3F94"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "67E0EC5D659AEDC2"
+			x: 5.25d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "rocketnautics:copper_leg_thrusters"
+			}
+			tasks: [
+				{
+					id: "5F671DEC885909CE"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:copper_leg_thrusters"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "411AD9E3E3D49856"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			optional: true
+		}
+		{
+			id: "2E30D8479D8B58CF"
+			x: 7.875d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "rocketnautics:copper_anchor_boots"
+			}
+			tasks: [
+				{
+					id: "4456B0CD3090C7D4"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:copper_anchor_boots"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "44DD53C9C37BBF6C"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+		}
+		{
+			id: "17DD2B8873B92011"
+			x: 4.375d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "rocketnautics:lunar_regolith"
+			}
+			tasks: [
+				{
+					id: "5163BDE5065515B4"
+					type: "dimension"
+					dimension: "rocketnautics:moon"
+				}
+			]
+			rewards: [
+				{
+					id: "7B77606C3C5761CE"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			dependencies: [
+				"2B8E984E8E32B403"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "324528BC7E187E54"
+			x: 7.875d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "rocketnautics:lunar_aged_basalt"
+			}
+			tasks: [
+				{
+					id: "03364EA10AF0218E"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:lunar_shattered_regolith"
+					}
+					count: 16L
+				}
+				{
+					id: "327DFF84DC937522"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:lunar_fragmented_rock"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "4B06D145167BFF35"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"17DD2B8873B92011"
+			]
+		}
+		{
+			id: "7DB1C5EE2F50415A"
+			x: 2.625d
+			y: -1.8d
+			icon: {
+				count: 1
+				id: "rocketnautics:sputnik"
+			}
+			tasks: [
+				{
+					id: "46E6F3D93D2FC66A"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:sputnik"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "22485B079AB4B774"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			optional: true
+		}
+		{
+			id: "4DDFA7978E6F7959"
+			x: 12.25d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "rocketnautics:space_helmet"
+			}
+			tasks: [
+				{
+					id: "7DD4FC7C06D66BDC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "315935664A7049B0"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			dependencies: [
+				"474952F9A807788F"
+				"05877D29191EBA26"
+				"66ACAD6972688AC9"
+				"46913496B689E939"
+				"189C6192DE67BCEB"
+				"74B838F8AB79B08D"
+				"67E0EC5D659AEDC2"
+				"2E30D8479D8B58CF"
+				"324528BC7E187E54"
+				"7DB1C5EE2F50415A"
+			]
+			min_required_dependencies: 4
+			size: 1.8d
+			shape: "gear"
+			optional: true
+		}
+		{
+			id: "556C94448E8C16FF"
+			x: -5.25d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "rocketnautics:rocket_thruster"
+			}
+			tasks: [
+				{
+					id: "41A5A5A2AB63681F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "433721DA8C58F119"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"552C18957E5E2248"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "66272EBAD781F987"
+			x: -2.625d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "rocketnautics:titanium_alloy_sheet"
+			}
+			tasks: [
+				{
+					id: "7D5C174BFE7775EC"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:titanium_sheet"
+					}
+					count: 4L
+				}
+				{
+					id: "0AFB941BB31CCCD4"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:titanium_alloy_sheet"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "705D34FC89CE1C44"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"556C94448E8C16FF"
+			]
+		}
+		{
+			id: "7F9BFC7F3EF4E82C"
+			x: 0.0d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "rocketnautics:titanium_nozzle"
+			}
+			tasks: [
+				{
+					id: "6A38BAFA426940F7"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:titanium_nozzle"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "73A7A71A16F2155B"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"66272EBAD781F987"
+			]
+		}
+		{
+			id: "79AA9D1256270EA6"
+			x: 2.625d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "rocketnautics:rocket_thruster"
+			}
+			tasks: [
+				{
+					id: "7E9496A4738B256F"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:rocket_thruster"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "580F8A7FF62F71C8"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"7F9BFC7F3EF4E82C"
+			]
+		}
+		{
+			id: "5B2D78F834C37551"
+			x: 5.25d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "minecraft:lava_bucket"
+			}
+			tasks: [
+				{
+					id: "24730873D9F27315"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
+				}
+				{
+					id: "2386653F4E7EE0A6"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_pump"
+					}
+				}
+				{
+					id: "73749BA32AF6C2C0"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:lava_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "655B16D50AD1B236"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"79AA9D1256270EA6"
+			]
+		}
+		{
+			id: "238ABF9B5A5A9FB6"
+			x: 7.875d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "simulated:physics_assembler"
+			}
+			tasks: [
+				{
+					id: "1243BEB754FD0CB8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2E7031532A7B03C2"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"5B2D78F834C37551"
+			]
+		}
+		{
+			id: "64762C30D6425536"
+			x: 7.875d
+			y: 9.75d
+			icon: {
+				count: 1
+				id: "create:rotation_speed_controller"
+			}
+			tasks: [
+				{
+					id: "7F2E58656D609ACA"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:rotation_speed_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "46FEA5F9384B7A6F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"238ABF9B5A5A9FB6"
+			]
+		}
+		{
+			id: "6868A373809DD210"
+			x: 5.25d
+			y: 9.75d
+			icon: {
+				count: 1
+				id: "rocketnautics:magnetic_stabilizer"
+			}
+			tasks: [
+				{
+					id: "0718E6E210F29D32"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:magnetic_stabilizer"
+					}
+				}
+				{
+					id: "031E4518239B22BC"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:rcs_thruster"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "56B9F98DFB228F65"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"64762C30D6425536"
+			]
+		}
+		{
+			id: "6A283E3FA4056BE6"
+			x: 2.625d
+			y: 9.75d
+			icon: {
+				count: 1
+				id: "rocketnautics:booster_thruster"
+			}
+			tasks: [
+				{
+					id: "7A5107A2254FD24B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6E8BBBACBE39DBBB"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+			dependencies: [
+				"6868A373809DD210"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "08F0D9733BF180AA"
+			x: 0.0d
+			y: 9.75d
+			icon: {
+				count: 1
+				id: "rocketnautics:space_helmet"
+			}
+			tasks: [
+				{
+					id: "5C5A1EDD3920976F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6B19D5328FC2521E"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"6A283E3FA4056BE6"
+			]
+		}
+		{
+			id: "1A9709F0E6F2572A"
+			x: -2.625d
+			y: 9.75d
+			icon: {
+				count: 1
+				id: "rocketnautics:copper_leg_thrusters"
+			}
+			tasks: [
+				{
+					id: "7B19A7019F7B5AEB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "72D59BB8CC4499B2"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"08F0D9733BF180AA"
+			]
+		}
+		{
+			id: "3910104DF3320F45"
+			x: 5.25d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:blazing_blood_bucket"
+			}
+			tasks: [
+				{
+					id: "2401011A342C275F"
+					type: "item"
+					item: {
+						count: 1
+						id: "modernfoundry:blazing_blood_bucket"
+					}
+				}
+				{
+					id: "34522C7A22172259"
+					type: "item"
+					item: {
+						count: 1
+						id: "rocketnautics:rocket_thruster"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5BC347D5568811B2"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"5B2D78F834C37551"
+				"3922825ABCAB02E0"
+			]
+		}
+		{
+			id: "2CAA4C252A282D50"
+			x: 8.75d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "rocketnautics:titanium_ingot"
+			}
+			tasks: [
+				{
+					id: "5C2247B905F0D575"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "22A66FF9FF680500"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"66272EBAD781F987"
+				"1E03CFD8DCDD990E"
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "3163BE5F88AF540A"
+			linked_quest: "3E324F7BE6F5A714"
+			x: 0.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				0705AB6BAB22E6CB: false
+			}
+		}
+		{
+			id: "70D6ADE857208C4A"
+			linked_quest: "0083B1442C7F38EB"
+			x: 7.875d
+			y: -2.2d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				6E0D1518E1204151: false
+				1BEB6CB6A68932FF: false
+			}
+		}
+		{
+			id: "60C4A502AD9722B8"
+			linked_quest: "63C2ABC8B57CDDAF"
+			x: -2.3d
+			y: 1.0d
+			shape: "diamond"
+			size: 0.8d
+			dep_line_visibility: {
+				552C18957E5E2248: false
+			}
+		}
+	]
+	images: [
+		{
+			x: 3.5d
+			y: -5.45d
+			width: 17.1562d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_cosmos.png"
+			order: 0
+		}
+	]
+}

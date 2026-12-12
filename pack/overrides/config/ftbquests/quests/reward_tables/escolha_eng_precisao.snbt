@@ -1,0 +1,34 @@
+{
+	id: "292C0E2E6B75CFB6"
+	order_index: 4
+	loot_size: 1
+	rewards: [
+		{
+			id: "2D061B53C3D2808E"
+			type: "item"
+			item: {
+				count: 1
+				id: "ars_nouveau:source_gem"
+			}
+			count: 16
+		}
+		{
+			id: "06B36FB60F2B4722"
+			type: "item"
+			item: {
+				count: 1
+				id: "modernfoundry:cobalt_ingot"
+			}
+			count: 4
+		}
+		{
+			id: "092A67A67F222BC7"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 3
+		}
+	]
+}

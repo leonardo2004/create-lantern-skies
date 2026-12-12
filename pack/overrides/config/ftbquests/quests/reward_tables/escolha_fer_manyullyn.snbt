@@ -1,0 +1,33 @@
+{
+	id: "320A842DF581C53D"
+	order_index: 6
+	loot_size: 1
+	rewards: [
+		{
+			id: "7AEF012176115B8B"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+		}
+		{
+			id: "46B3CC5689287C00"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+			count: 2
+		}
+		{
+			id: "41077A0EFD2F4A98"
+			type: "item"
+			item: {
+				count: 1
+				id: "irons_spellbooks:arcane_ingot"
+			}
+			count: 4
+		}
+	]
+}

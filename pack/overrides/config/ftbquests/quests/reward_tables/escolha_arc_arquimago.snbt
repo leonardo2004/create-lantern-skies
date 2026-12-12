@@ -1,0 +1,34 @@
+{
+	id: "5B7D078F7853053C"
+	order_index: 7
+	loot_size: 1
+	rewards: [
+		{
+			id: "2D500C77716954F6"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			count: 16
+		}
+		{
+			id: "0B11694D8AA69E55"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 3
+		}
+		{
+			id: "14E8EED9A0C9F676"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			count: 8
+		}
+	]
+}

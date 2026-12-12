@@ -1,0 +1,53 @@
+# Apothic Spawners + ApotSpawner Nexus, Apothic Enchanting, and the 1.0.4 additions to older chapters.
+# Texts in en/37_Spawners.txt, en/38_Encantamento.txt and the chapter files of the older chapters.
+C("Spawners", "Mundo", "Spawners", "minecraft:spawner")
+Q("sp_guia", 0, 0, "Spawners", "minecraft:spawner", "check", "", [], "xp:5", tamanho=1.8, forma="hexagon")
+Q("sp_capturar", 2, -1.5, "Take It Home", "minecraft:spawner", "minecraft:spawner", "sp_guia", [], "xp:20", tamanho=1.4)
+Q("sp_modificar", 4, -1.5, "Spawner Modifiers", "minecraft:sugar", "check", "sp_capturar", [], "xp:10")
+Q("sp_sem_ia", 6, -2.5, "No Brains", "minecraft:chorus_fruit", "check", "sp_modificar", [], "xp:10")
+Q("sp_sem_jogador", 6, -0.5, "Nobody Home", "minecraft:nether_star", "check", "sp_modificar", [], "xp:25", opcional=True)
+Q("sp_nexus", 2, 1.5, "Nexus", "minecraft:redstone", "check", "sp_capturar", [], "xp:10")
+Q("sp_ferramenta", 4, 1.5, "Tool Upgrade", "apotspawner:tool_upgrade", "apotspawner:tool_upgrade", "sp_nexus", [], "xp:25", tamanho=1.4)
+Q("sp_tinkers", 6, 1.5, "A Blade That Learns", "modernfoundry:cleaver", "check", "sp_ferramenta fer_nivel", [], "xp:20")
+Q("sp_vis", 2, 3, "Bottled Vis", "thaumaturge:jar_normal", "thaumaturge:jar_normal", "sp_nexus", [], "xp:20", opcional=True)
+Q("sp_armazem", 4, 3, "More Room", "apotspawner:storage_upgrade", "apotspawner:storage_upgrade", "sp_nexus", [], "xp:15", opcional=True)
+Q("sp_pilha", 6, 3, "Deeper Stacks", "apotspawner:stack_upgrade", "apotspawner:stack_upgrade", "sp_armazem", [], "xp:20", opcional=True)
+
+C("Encantamento", "Magia", "Apothic Enchanting", "minecraft:enchanting_table")
+Q("en_guia", 0, 0, "Enchanting, Reworked", "minecraft:enchanting_table", "minecraft:enchanting_table", "", [], "xp:5", tamanho=1.8)
+Q("en_estantes", 2, 0, "Better Shelves", "apothic_enchanting:stoneshelf", "minecraft:bookshelf*15", "en_guia", [], "xp:8")
+Q("en_inferno", 4, -1.5, "Hellshelf", "apothic_enchanting:hellshelf", "apothic_enchanting:hellshelf", "en_estantes", [], "xp:12")
+Q("en_mar", 4, 1.5, "Seashelf", "apothic_enchanting:seashelf", "apothic_enchanting:seashelf", "en_estantes", [], "xp:12")
+Q("en_infundir", 6, 0, "Infusion", "apothic_enchanting:infused_hellshelf", "apothic_enchanting:infused_hellshelf apothic_enchanting:infused_seashelf", "en_inferno en_mar", [], "xp:20", dep_um=True)
+Q("en_fundo", 8, -1.5, "Deepshelf", "apothic_enchanting:deepshelf", "apothic_enchanting:deepshelf", "en_infundir", [], "xp:25")
+Q("en_fim", 8, 1.5, "Endshelf", "apothic_enchanting:endshelf", "apothic_enchanting:endshelf", "en_infundir", [], "xp:25")
+Q("en_tomos", 2, 2, "Tomes", "apothic_enchanting:scrap_tome", "apothic_enchanting:scrap_tome", "en_guia", [], "xp:10", opcional=True)
+Q("en_biblioteca", 10, 0, "The Library", "apothic_enchanting:library", "apothic_enchanting:library", "en_fundo en_fim", [], "xp:30", dep_um=True, tamanho=1.4)
+Q("en_ender", 12, 0, "Ender Library", "apothic_enchanting:ender_library", "apothic_enchanting:ender_library", "en_biblioteca", [], "xp:40", opcional=True)
+
+em("Ferreiro")
+Q("fer_sorte", 4, -1, "Five-Leaf Clover", "minecraft:rabbit_foot", "check", "fer_modificar", [], "xp:20")
+Q("fer_encantos", 5, -1, "Old Magic, New Metal", "minecraft:enchanted_book", "check", "fer_modificar", [], "xp:20")
+Q("fer_alem", 4, -2, "Past the Old Limits", "minecraft:quartz", "check", "fer_modificar", [], "xp:20")  # 1.0.5
+Q("fer_afinidade", 6, -1, "Room for More Magic", "apothic_enchanting:infused_breath", "check", "fer_encantos", [], "xp:30")
+Q("fer_cabecas", 3, -2, "Heads Will Roll", "minecraft:zombie_head", "minecraft:zombie_head", "fer_modificar", [], "xp:20")
+Q("fer_veterano", 6, 4, "Veteran Tools", "minecraft:netherite_pickaxe", "check", "fer_nivel", [], "xp:20")
+Q("fer_experiente", 7, 4, "Quick Learner", "minecraft:experience_bottle", "check", "fer_veterano", [], "xp:15")
+Q("fer_drops", 5, 1, "Nothing Wasted", "minecraft:phantom_membrane", "check", "fer_molde_ouro", [], "xp:15")
+Q("fer_aquecedor_nether", 10, 2, "Scorched Heat", "caminhos:scorched_electric_heater", "caminhos:scorched_electric_heater", "fer_aquecedor", [], "xp:20", opcional=True)
+Q("fer_aquecedor", 9, 2, "Electric Heat", "caminhos:electric_heater", "caminhos:electric_heater", "fer_fundicao_grande", [], "xp:20")
+Q("fer_minerios", 8, 3, "Melting Other Worlds", "rocketnautics:raw_titanium", "rocketnautics:raw_titanium*4", "fer_metais fer_fundicao_grande", [], "xp:15")
+
+em("Oritech")
+Q("ori_minerios", 5, -1, "Every Ore Counts", "tfmg:raw_lithium", "check", "ori_triturador", [], "xp:10")
+
+em("OritechAvancado")
+Q("ora_combustiveis", 3, 2, "Any Fuel Will Do", "tfmg:gasoline_bucket", "check", "ora_combustivel", [], "xp:10")
+Q("ora_lava", 2, 3, "Blazing Generator", "oritech:lava_generator_block", "oritech:lava_generator_block modernfoundry:blazing_blood_bucket", "ora_combustivel", [], "xp:15")
+
+em("Gourmet")
+Q("gm_banquete", 8, 1.5, "Bottomless Appetite", "minecraft:cake", "check", "gm_coracoes", [], "xp:40", opcional=True)
+
+em("Inicio")
+Q("inicio_cosmetico", 3, -1, "Dress the Part", "minecraft:leather_chestplate", "check", "", [], "xp:5", opcional=True)
+Q("inicio_sons", 3, 2.8, "Peace and Quiet", "minecraft:note_block", "check", "inicio_desempenho", [], "xp:5", opcional=True)

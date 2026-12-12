@@ -1,0 +1,33 @@
+## MundosLuz | Lanterns: Corps Worlds
+@ml_oa | Oa
+S At the center of the universe, a green flame never goes out.
+- The world of the Guardians. The Central Power Battery restores its own charge 10 times faster here. It is the home planet of the green light.
+- Tip: look for lakes and springs of liquid light and bring buckets. It is another way to get it besides the recipes.
+@ml_korugar | Korugar
+S Here even the silence feels threatening.
+- A world bound to the light of fear. It is the home planet of the yellow light.
+- Tip: look for lakes and springs of liquid light and bring buckets. It is another way to get it besides the recipes.
+@ml_ysmault | Ysmault
+S A world that seems never to have forgotten an insult.
+- A world bound to the light of rage. It is the home planet of the red light.
+- Tip: look for lakes and springs of liquid light and bring buckets. It is another way to get it besides the recipes.
+@ml_odym | Odym
+S After so much darkness, a landscape that calms you.
+- A world bound to the light of hope. It is the home planet of the blue light.
+- Tip: look for lakes and springs of liquid light and bring buckets. It is another way to get it besides the recipes.
+@ml_zamaron | Zamaron
+S Violet crystals reflect whatever each visitor carries inside.
+- A world bound to the light of love. It is the home planet of the violet light.
+- Tip: look for lakes and springs of liquid light and bring buckets. It is another way to get it besides the recipes.
+@ml_okaara | Okaara
+S Everything here seems to belong to someone who will not share.
+- A world bound to the light of avarice. It is the home planet of the orange light.
+- Tip: look for lakes and springs of liquid light and bring buckets. It is another way to get it besides the recipes.
+@ml_ryut | Ryut
+S A place where nothing should be moving.
+- A world bound to the light of death. It is the home planet of the black light.
+- Tip: look for lakes and springs of liquid light and bring buckets. It is another way to get it besides the recipes.
+@mestre_mundos | Spectrum Traveler
+S Few have seen so many different skies.
+- Goal of your choice: complete any 3 of the 7 quests connected here.
+- Visit the worlds that match your light.

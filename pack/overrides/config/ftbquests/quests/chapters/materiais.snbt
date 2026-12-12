@@ -1,0 +1,2220 @@
+{
+	id: "763ACDFAB04E62D7"
+	group: "7B6CFABB884CB868"
+	order_index: 12
+	filename: "materiais"
+	icon: {
+		count: 1
+		id: "modernfoundry:pickaxe"
+	}
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "562D6D40F6A46B85"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:book"
+			}
+			tasks: [
+				{
+					id: "1741E9495F600E28"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "616897C343881D12"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "784E05863DA4ECA4"
+			x: 3.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "modernfoundry:pickaxe"
+			}
+			tasks: [
+				{
+					id: "5B7D44695C8F01B0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1BA6F1A1B128B518"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"562D6D40F6A46B85"
+			]
+		}
+		{
+			id: "572D962A558D4580"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:sword"
+			}
+			tasks: [
+				{
+					id: "235013B104D731AD"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "230BE2CD3B4B1595"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"562D6D40F6A46B85"
+			]
+		}
+		{
+			id: "125D9C7D7A1CDE84"
+			x: 3.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "minecraft:anvil"
+			}
+			tasks: [
+				{
+					id: "35287C7A7078CACE"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1AF9817857DDD329"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"562D6D40F6A46B85"
+			]
+		}
+		{
+			id: "019B238A123FB5FD"
+			x: 7.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "modernfoundry:tool_handle"
+			}
+			tasks: [
+				{
+					id: "466195C1B5227A45"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F885B71D6905842"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"784E05863DA4ECA4"
+			]
+		}
+		{
+			id: "26A4CB9C63D01562"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:plate_chestplate"
+			}
+			tasks: [
+				{
+					id: "65C55F9C025E612F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0E4403824C895499"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"572D962A558D4580"
+			]
+		}
+		{
+			id: "2B95910D677F53D5"
+			x: 7.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "modernfoundry:longbow"
+			}
+			tasks: [
+				{
+					id: "59E702640227DC5F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7276FAB1C008CE4D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"125D9C7D7A1CDE84"
+			]
+		}
+		{
+			id: "7258630447AA8264"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			tasks: [
+				{
+					id: "126B86CA788A1763"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4B3B0B39722D5A33"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"019B238A123FB5FD"
+				"26A4CB9C63D01562"
+				"2B95910D677F53D5"
+			]
+			dependency_requirement: "one_completed"
+		}
+		{
+			id: "396AEA16F4C65596"
+			x: 0.0d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "minecraft:feather"
+			}
+			tasks: [
+				{
+					id: "448F3FEC30A5B346"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3EBE139D8AF7DC78"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "1506B49E0A4FA4C1"
+			x: 1.75d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			tasks: [
+				{
+					id: "142EA1A400C0E6AC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1CAAD88B591FB97F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "38B3F17A6D8901E5"
+			x: 3.5d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "minecraft:string"
+			}
+			tasks: [
+				{
+					id: "29400E002830BC06"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6798751235CB80AE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "7EEE2E7C09021F85"
+			x: 5.25d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "minecraft:oak_planks"
+			}
+			tasks: [
+				{
+					id: "458545D3B960D199"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "07C5EF685B8A627A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "074FD0E0C5575E69"
+			x: 0.0d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			tasks: [
+				{
+					id: "6185F76276FBA7C1"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "319E34ADC1ACEA50"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "44336BB2E0B5595B"
+			x: 1.75d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "minecraft:bamboo_block"
+			}
+			tasks: [
+				{
+					id: "473DF463C1C91EA0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2C8368FE5F1817E2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "6384687277587602"
+			x: 3.5d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			tasks: [
+				{
+					id: "5FDA53C7A158F9BB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3F6947F4F0158837"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "3ED02ADDA0DC8075"
+			x: 5.25d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "minecraft:cactus"
+			}
+			tasks: [
+				{
+					id: "50EE59F18F775836"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "68D4FCA5A6675230"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "3B61DE93AC492BB6"
+			x: 7.0d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "minecraft:popped_chorus_fruit"
+			}
+			tasks: [
+				{
+					id: "61D12B1A70E71C55"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5E7C1AB4F37BE3E2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "19AC9C6D98064115"
+			x: 8.75d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
+			tasks: [
+				{
+					id: "767AE7B2C5F7789F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4922F7A221013BD7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "531B6AB477793E7A"
+			x: 10.5d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			tasks: [
+				{
+					id: "6D748A66ED691D9D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6827190252556155"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "21B505FB20EFE145"
+			x: 12.25d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "minecraft:goat_horn"
+			}
+			tasks: [
+				{
+					id: "706FE540854CD912"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "36DE54BD6175D53D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "771198B276A5F69B"
+			x: 14.0d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "minecraft:jungle_leaves"
+			}
+			tasks: [
+				{
+					id: "0164D3788EA637F0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "168052052B6253EC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "1B0D594AECBCEC28"
+			x: 15.75d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "minecraft:paper"
+			}
+			tasks: [
+				{
+					id: "0E9DB6D01440DD94"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "66A3A99FF4C0978E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "2A4540ECAEB231AE"
+			x: 17.5d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "minecraft:vine"
+			}
+			tasks: [
+				{
+					id: "53E6C242CA240D34"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2892A6693B1315AC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "0784B8585118A29B"
+			x: 0.0d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "tfmg:aluminum_ingot"
+			}
+			tasks: [
+				{
+					id: "55B4F40A81B8997C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3C0B09D8590211C3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "469FE5F681F635B3"
+			x: 1.75d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "minecraft:amethyst_shard"
+			}
+			tasks: [
+				{
+					id: "3DF134169B8AF65E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7DF49014F7A948A5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "4E988ADB83F05F26"
+			x: 3.5d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			tasks: [
+				{
+					id: "056CDE74368294BB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7F6FBEFCD6A1C467"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "2C757E10F71C0D8A"
+			x: 5.25d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "createbigcannons:cast_iron_ingot"
+			}
+			tasks: [
+				{
+					id: "78EE0C57977E207B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "373039AB18F39258"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "7D9EEEEDC10BA877"
+			x: 7.0d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:cheese_ingot"
+			}
+			tasks: [
+				{
+					id: "424A9BA9BA385C7B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2D969BF7E7897A8F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "4203F8A105FB5BC5"
+			x: 8.75d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "minecraft:clay_ball"
+			}
+			tasks: [
+				{
+					id: "5D39C16DE1790CCE"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "06150755798F6291"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "70A3FC92428B9EA6"
+			x: 10.5d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:earth_slime_crystal"
+			}
+			tasks: [
+				{
+					id: "79F6DC1D2199D6BC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5BA8AF5DFA268E4B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "0A1DCBFA1863187E"
+			x: 12.25d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "minecraft:glass_pane"
+			}
+			tasks: [
+				{
+					id: "60E02F8EF40BBD33"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1ADAEA4FBA7D5D01"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "4B06CFF4B4CEF4AC"
+			x: 14.0d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			tasks: [
+				{
+					id: "49C7C728DB3B8C9A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "665242137E7FDBEB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "075F65D06128EE4B"
+			x: 15.75d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "minecraft:gunpowder"
+			}
+			tasks: [
+				{
+					id: "187E12C831FAC703"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0B272409B1A06F38"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "553547B66D4AECF4"
+			x: 17.5d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			tasks: [
+				{
+					id: "1D1A9E5CD61B7121"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "015348B15BF059A4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "5ECEB96992498304"
+			x: 19.25d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			tasks: [
+				{
+					id: "2289AF2E419A5A34"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "350BBF61676D4591"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "2E710CDC1804AB2F"
+			x: 0.0d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "createnuclear:lead_ingot"
+			}
+			tasks: [
+				{
+					id: "33BD2B171FB119D4"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2BA02AD8192C6956"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "487EDC12265930E9"
+			x: 1.75d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "minecraft:nautilus_shell"
+			}
+			tasks: [
+				{
+					id: "1A72DBD3F2EAF9F5"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6A67D1BAD9C8DE45"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "10EBDA78FBF5DDA1"
+			x: 3.5d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:necrotic_bone"
+			}
+			tasks: [
+				{
+					id: "263295352697622B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2E8CAED845CBA6A5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "2472526AF159C5E3"
+			x: 5.25d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "tfmg:nickel_ingot"
+			}
+			tasks: [
+				{
+					id: "1E6D3129FA74A4B3"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "293925F5F810B93A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "3DDCFF0C2CBA7004"
+			x: 7.0d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "minecraft:phantom_membrane"
+			}
+			tasks: [
+				{
+					id: "469906A19B0CA7E9"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1F6435B13BE2C59E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "265D57B54A94E998"
+			x: 8.75d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "minecraft:prismarine_crystals"
+			}
+			tasks: [
+				{
+					id: "000C8E97A3DF41FD"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "42FFC364B3858CD3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "48F7BE2B51BF7FAD"
+			x: 10.5d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			tasks: [
+				{
+					id: "3B39150452A3DC0A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "142E5F08CAFE34A6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "046B7B53912C8BC4"
+			x: 12.25d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "create:polished_rose_quartz"
+			}
+			tasks: [
+				{
+					id: "27003E98DD5958FD"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "52C4E35D1DE6B4DA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "609113580CD05505"
+			x: 14.0d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:scorched_brick"
+			}
+			tasks: [
+				{
+					id: "72337F7F29180E23"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7DFA756706B71A69"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "0D84F5911F40E5F6"
+			x: 15.75d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:seared_brick"
+			}
+			tasks: [
+				{
+					id: "0BE21C2DA2F52F4F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "009D7FB643BD6E0B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "4E3F2CB963DA27EA"
+			x: 17.5d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:sky_slime_crystal"
+			}
+			tasks: [
+				{
+					id: "617CF6CF6040A148"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "789FBF7C1FC6459F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "43E63356E9809CE7"
+			x: 19.25d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:sky_slime_vine"
+			}
+			tasks: [
+				{
+					id: "12C9CEC33F0BBD8A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0DD89699D9B92380"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "34B64FD9A9156520"
+			x: 0.0d
+			y: 13.5d
+			icon: {
+				count: 1
+				id: "minecraft:turtle_scute"
+			}
+			tasks: [
+				{
+					id: "3BED7E1F9F47BA45"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "012EECA6185F81A2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "61FC236BA30F0F26"
+			x: 1.75d
+			y: 13.5d
+			icon: {
+				count: 1
+				id: "minecraft:twisting_vines"
+			}
+			tasks: [
+				{
+					id: "4BB0C845F48D72AD"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "61368A1F6E812886"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "5232FF68B2DE48EA"
+			x: 3.5d
+			y: 13.5d
+			icon: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			tasks: [
+				{
+					id: "21C4C32F8D84A721"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "536A9BD3A4E1A2D3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "4361F2BAA0A59682"
+			x: 5.25d
+			y: 13.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:venombone"
+			}
+			tasks: [
+				{
+					id: "2DF277125B59730F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1A6914EF5C7F4D98"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "573EB5D0EFA80D7C"
+			x: 7.0d
+			y: 13.5d
+			icon: {
+				count: 1
+				id: "minecraft:weeping_vines"
+			}
+			tasks: [
+				{
+					id: "051E061497842496"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "459C9C4DDF5996F8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "3C572E38DFB5DF0C"
+			x: 8.75d
+			y: 13.5d
+			icon: {
+				count: 1
+				id: "create:zinc_ingot"
+			}
+			tasks: [
+				{
+					id: "31111C197A8DD723"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "79C040BE074CC3AA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "31FEFF3DFFF7962C"
+			x: 0.0d
+			y: 15.75d
+			icon: {
+				count: 1
+				id: "modernfoundry:amethyst_bronze_ingot"
+			}
+			tasks: [
+				{
+					id: "4DCD0755744A5C7A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "647DBDE98F39E591"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "2D7D0BFB30EE45AC"
+			x: 1.75d
+			y: 15.75d
+			icon: {
+				count: 1
+				id: "oritech:biosteel_ingot"
+			}
+			tasks: [
+				{
+					id: "3C0FEAC35D7CD252"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "028FDA85526BFFA9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "2F6C922159E2DA77"
+			x: 3.5d
+			y: 15.75d
+			icon: {
+				count: 1
+				id: "minecraft:blaze_rod"
+			}
+			tasks: [
+				{
+					id: "46AFBEB33BACEC12"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "06315A5E355C4CD6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "68A7741E9946B420"
+			x: 5.25d
+			y: 15.75d
+			icon: {
+				count: 1
+				id: "createbigcannons:bronze_ingot"
+			}
+			tasks: [
+				{
+					id: "1B010933BD517023"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "519AC0D439307AEE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "72EC36366DA84EA0"
+			x: 7.0d
+			y: 15.75d
+			icon: {
+				count: 1
+				id: "modernfoundry:cobalt_ingot"
+			}
+			tasks: [
+				{
+					id: "30E71D6753DBE7CD"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2B7F1F531A93019B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "441A52EA253E09DC"
+			x: 8.75d
+			y: 15.75d
+			icon: {
+				count: 1
+				id: "tfmg:constantan_ingot"
+			}
+			tasks: [
+				{
+					id: "4D5EF3AFBBE6763D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1C049666709E9FF9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "4189C1763F7B0CE0"
+			x: 10.5d
+			y: 15.75d
+			icon: {
+				count: 1
+				id: "oritech:electrum_ingot"
+			}
+			tasks: [
+				{
+					id: "179ED21EDBF558AB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4527BA129B34BF5C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "0872113256E028B1"
+			x: 12.25d
+			y: 15.75d
+			icon: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			tasks: [
+				{
+					id: "0FBDB23C98520962"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6CB6393A58375A21"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "6A26A728E65E1054"
+			x: 14.0d
+			y: 15.75d
+			icon: {
+				count: 1
+				id: "oritech:energite_ingot"
+			}
+			tasks: [
+				{
+					id: "26255AEC09439091"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "036AE3069ED4A851"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "11B979B396387C74"
+			x: 15.75d
+			y: 15.75d
+			icon: {
+				count: 1
+				id: "minecraft:glowstone"
+			}
+			tasks: [
+				{
+					id: "69BB37A023468E77"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "02C26AD1E7675A30"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "24812ABF005C1C63"
+			x: 17.5d
+			y: 15.75d
+			icon: {
+				count: 1
+				id: "minecraft:packed_ice"
+			}
+			tasks: [
+				{
+					id: "10448E6D06AA2090"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "080A8A482F9B0915"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "69D9C921B5DC342C"
+			x: 19.25d
+			y: 15.75d
+			icon: {
+				count: 1
+				id: "modernfoundry:ichor_slime_crystal"
+			}
+			tasks: [
+				{
+					id: "79C7AF89DA80C01B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0889B7521024611D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "590F8E275450B1A6"
+			x: 0.0d
+			y: 17.25d
+			icon: {
+				count: 1
+				id: "modernfoundry:cobalt_shard"
+			}
+			tasks: [
+				{
+					id: "765901FEA1CCB32E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2D7097BE3EC43332"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "37A81BC03C69B0AA"
+			x: 1.75d
+			y: 17.25d
+			icon: {
+				count: 1
+				id: "minecraft:magma_cream"
+			}
+			tasks: [
+				{
+					id: "46544C883F48D734"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4CA2D2CBB51286CF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "48DF08FEF30A34EC"
+			x: 3.5d
+			y: 17.25d
+			icon: {
+				count: 1
+				id: "modernfoundry:steel_shard"
+			}
+			tasks: [
+				{
+					id: "07C188ACAEE4D6E9"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "67F32EF299D817A5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "24D002F3B4FC0D6A"
+			x: 5.25d
+			y: 17.25d
+			icon: {
+				count: 1
+				id: "irons_spellbooks:mithril_ingot"
+			}
+			tasks: [
+				{
+					id: "46ED44FA8F9FCE0D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1D9814262D843A41"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "4D3F3C444E833EF1"
+			x: 7.0d
+			y: 17.25d
+			icon: {
+				count: 1
+				id: "modernfoundry:nahuatl"
+			}
+			tasks: [
+				{
+					id: "5C169A2FAF0F0160"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6D4980F6D79F59E4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "0CB07A2D77A8D492"
+			x: 8.75d
+			y: 17.25d
+			icon: {
+				count: 1
+				id: "modernfoundry:obsidian_pane"
+			}
+			tasks: [
+				{
+					id: "72A278019E49D671"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "02C5861CD9A882D7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "72A312AF89847D74"
+			x: 10.5d
+			y: 17.25d
+			icon: {
+				count: 1
+				id: "modernfoundry:pig_iron_ingot"
+			}
+			tasks: [
+				{
+					id: "518AC4FB1A1858E1"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "23489DD34D21DDBC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "01CEE540DAFF420E"
+			x: 12.25d
+			y: 17.25d
+			icon: {
+				count: 1
+				id: "minecraft:quartz"
+			}
+			tasks: [
+				{
+					id: "46D595C3B3D97102"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3CF1060C4C49E592"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "5DBE86A2FB099CF3"
+			x: 14.0d
+			y: 17.25d
+			icon: {
+				count: 1
+				id: "modernfoundry:rose_gold_ingot"
+			}
+			tasks: [
+				{
+					id: "1B97E503B36E8CF4"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "173EC4415CA1B7CC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "5275EB2E02FADBBD"
+			x: 15.75d
+			y: 17.25d
+			icon: {
+				count: 1
+				id: "modernfoundry:slimesteel_ingot"
+			}
+			tasks: [
+				{
+					id: "0103263FD445F2B9"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "14ED93A65E2B4572"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "7181292EF16D0E54"
+			x: 17.5d
+			y: 17.25d
+			icon: {
+				count: 1
+				id: "createnuclear:steel_ingot"
+			}
+			tasks: [
+				{
+					id: "437F2360CE4C99E1"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7EB780F0E3018D8C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "74A2D7B5B1A04392"
+			x: 19.25d
+			y: 17.25d
+			icon: {
+				count: 1
+				id: "thaumaturge:ingot_thaumium"
+			}
+			tasks: [
+				{
+					id: "1E7ED72137322EE6"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7F097C9C222F68FE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "712020A2E5665279"
+			x: 0.0d
+			y: 18.75d
+			icon: {
+				count: 1
+				id: "rocketnautics:titanium_ingot"
+			}
+			tasks: [
+				{
+					id: "3CD58F0E6ACC9B2A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6630C8A2A448E24E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "5A480D8221D3D98D"
+			x: 0.0d
+			y: 21.0d
+			icon: {
+				count: 1
+				id: "oritech:adamant_ingot"
+			}
+			tasks: [
+				{
+					id: "58F843F96711CE2F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3E1EB219813D113F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "317EA02778BC372C"
+			x: 1.75d
+			y: 21.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:blazewood"
+			}
+			tasks: [
+				{
+					id: "01F094708E8A7987"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "221677517FC7E717"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "6CC150F48AD732C5"
+			x: 3.5d
+			y: 21.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:blazing_bone"
+			}
+			tasks: [
+				{
+					id: "07AE48BF69502693"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3646D59D2083FAB4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "2BC72462564DFC93"
+			x: 5.25d
+			y: 21.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:cinderslime_ingot"
+			}
+			tasks: [
+				{
+					id: "39E5C81BB754EA86"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0BEB40FF505913E3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "080C4FF0C0776EB1"
+			x: 7.0d
+			y: 21.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:dragon_scale"
+			}
+			tasks: [
+				{
+					id: "5D4C89525AAB8994"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0A7F4AF476BB2CFE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "4E6678BD9E5AECEA"
+			x: 8.75d
+			y: 21.0d
+			icon: {
+				count: 1
+				id: "oritech:duratium_ingot"
+			}
+			tasks: [
+				{
+					id: "50E1754E0FD1358F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "040863D9A9CFDBEB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "1B1C46F560A7CF70"
+			x: 10.5d
+			y: 21.0d
+			icon: {
+				count: 1
+				id: "minecraft:end_rod"
+			}
+			tasks: [
+				{
+					id: "10264865069E988B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "04C5AF22B9CFB314"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "37298D30F6C2ED69"
+			x: 12.25d
+			y: 21.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:ender_slime_crystal"
+			}
+			tasks: [
+				{
+					id: "73C2920DE68B5BD6"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "088B856C989304A4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "44442DF567F85043"
+			x: 14.0d
+			y: 21.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:hepatizon_ingot"
+			}
+			tasks: [
+				{
+					id: "5F73B9EB8C54DCA1"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "08A6355822B303C9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "126C3720D3BACB83"
+			x: 15.75d
+			y: 21.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:knightmetal_shard"
+			}
+			tasks: [
+				{
+					id: "45D5B9E28A9017B6"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "345150963B0E40EC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "5A78F61DB6C2C734"
+			x: 17.5d
+			y: 21.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:knightmetal_ingot"
+			}
+			tasks: [
+				{
+					id: "4CB13F0D2D484C96"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7BF1B473CF7E0860"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "524A0092EC14CFC8"
+			x: 19.25d
+			y: 21.0d
+			icon: {
+				count: 1
+				id: "modernfoundry:knightslime_ingot"
+			}
+			tasks: [
+				{
+					id: "6F556B1CC90C150E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "72AD77157753378E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "32AEBF9F97635451"
+			x: 0.0d
+			y: 22.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:manyullyn_ingot"
+			}
+			tasks: [
+				{
+					id: "64842725279C03E3"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "284121FC88CAE14C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "6ED63E6AC0267838"
+			x: 1.75d
+			y: 22.5d
+			icon: {
+				count: 1
+				id: "createbigcannons:nethersteel_ingot"
+			}
+			tasks: [
+				{
+					id: "0628996D464047E9"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6EAFF75FAB9321A7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "0F616E313B3EABDD"
+			x: 3.5d
+			y: 22.5d
+			icon: {
+				count: 1
+				id: "oritech:prometheum_ingot"
+			}
+			tasks: [
+				{
+					id: "73AF24F73D1C5AFE"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6BD6F788DDC8B6C6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "229DCFFBC62C12E5"
+			x: 5.25d
+			y: 22.5d
+			icon: {
+				count: 1
+				id: "irons_spellbooks:pyrium_ingot"
+			}
+			tasks: [
+				{
+					id: "33DA5857842B61C0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "38C190EDA6B277A7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "601188F9225180A3"
+			x: 7.0d
+			y: 22.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:queens_slime_ingot"
+			}
+			tasks: [
+				{
+					id: "03956454542AC650"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1D1156B75528E234"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "6997EF02AA1BB488"
+			x: 8.75d
+			y: 22.5d
+			icon: {
+				count: 1
+				id: "minecraft:shulker_shell"
+			}
+			tasks: [
+				{
+					id: "641CE54245E10687"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "710B98F9C28875B8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "57861180D2A77C76"
+			x: 10.5d
+			y: 22.5d
+			icon: {
+				count: 1
+				id: "modernfoundry:ender_slime_vine"
+			}
+			tasks: [
+				{
+					id: "5721133C07DEF9FC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3979664AF1AEB360"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "65EC2CE1C545EEE5"
+			x: 12.25d
+			y: 22.5d
+			icon: {
+				count: 1
+				id: "rocketnautics:titanium_alloy"
+			}
+			tasks: [
+				{
+					id: "1D8410A8048910B1"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0B03D79BEC11947A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "22C7192ADFAEC7BF"
+			x: 14.0d
+			y: 22.5d
+			icon: {
+				count: 1
+				id: "thaumaturge:ingot_void"
+			}
+			tasks: [
+				{
+					id: "3E71174E9AB91162"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "15706A663C53072A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+	]
+	quest_links: []
+	images: []
+}

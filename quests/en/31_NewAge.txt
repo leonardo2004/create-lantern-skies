@@ -1,0 +1,51 @@
+## NewAge | Create: New Age
+@na_guia | A Current Affair
+S Rotation is not the only thing a machine can give you.
+- Create: New Age adds electricity, magnets, motors, heat systems and a nuclear reactor to Create.
+- Generator coils turn rotation into electricity, and motors do the opposite.
+- Tip: it sits next to Crafts and Additions and TFMG. Each has its own electricity.
+@na_fios | Wiring
+S A wire is a promise.
+- Copper wire blocks and electrical connectors carry electricity between your machines.
+- Ponder the wiring scene to see how to connect them.
+@na_gerador | Generator Coil
+S Spin it and it pays you back.
+- When rotated, generator coils generate electricity as long as magnets surround them. The Carbon Brushes block collects the electricity.
+- Generator coils do not generate rotation, only electricity.
+@na_ima | Magnets
+S Stronger magnets, better coils.
+- As the magnetic force around the coils increases, the share of rotation turned into electricity increases.
+- A stronger magnet also makes the coil use more rotation, so the stress on your network goes up.
+@na_motor | Motors
+S Electricity in, rotation out.
+- Motors generate rotation from electricity. A wrench sets the speed, but the amount of stress units it supplies stays the same.
+- A redstone signal disables the motor. Right click it to invert that.
+- Motor extensions add to the output.
+@na_energizador | Energizer
+S Charging things the hard way.
+- Given electricity and rotation, the energizer energizes the items on depots and belts under it.
+@na_calor | Solar Heat
+S Free heat, during the day.
+- A solar heating plate makes heat during the day. A stirling engine above it slowly starts to rotate, faster with more heat.
+- Heat pipes spread heat around.
+- Warning: a block that overheats turns into lava.
+@na_aquecedor | Boiler Heater
+S A blaze burner that runs on heat.
+- The Boiler Heater acts like a blaze burner but uses heat instead of burnable fuel. The more heat it receives, the more it gives.
+@na_bomba_calor | Heat Pump
+S Heat goes where you push it.
+- A heat pump pumps heat forward, so you can move it away from where it is made.
+@na_reator | Nuclear Energy
+S A great deal of heat, from a very small amount of fuel.
+- The reactor rods allow the nuclear reaction. The fuel acceptor inserts fuel, and the heat vent collects heat and passes it to connected pipes.
+- Warning: the reactor gives off deadly radiation. Leather armor helps, and so does completely encasing the reactor.
+@na_combustivel | Reactor Fuel
+S The reaction needs something to react.
+- Nuclear fuel goes into the reactor through the fuel acceptor.
+- Tip: the Create: Nuclear chapter has a different take on reactors.
+@na_poste | Street Lights
+S Electricity, for the street.
+- Lamp posts and street lights are lit with electricity from your grid.
+@na_central | Power Plant
+S Generators, a heat system and a reactor, all on the same grid.
+- Confirm here when your power plant feeds machines at full load.

@@ -1,0 +1,512 @@
+{
+	id: "79BEF3F0E1A56294"
+	group: "008DEE2B8E2ACB1C"
+	order_index: 35
+	filename: "oficina"
+	icon: {
+		count: 1
+		id: "createpropulsion:thruster"
+	}
+	default_quest_shape: "octagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "441C968665D2466F"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createpropulsion:thruster"
+			}
+			tasks: [
+				{
+					id: "7A4ED60444A506B0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "69A1429CBBFE6600"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"552C18957E5E2248"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "0D77B297B862B1DF"
+			x: 3.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "createpropulsion:thruster"
+			}
+			tasks: [
+				{
+					id: "069171D084C7C0AF"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:thruster"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1D9E4FC8D734BA9C"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"441C968665D2466F"
+			]
+		}
+		{
+			id: "5AA7CE8003FF5FCD"
+			x: 7.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "createpropulsion:turpentine_bucket"
+			}
+			tasks: [
+				{
+					id: "1A521E8A019F49B6"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:turpentine_bucket"
+					}
+				}
+				{
+					id: "60BDB97ABF150687"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:pine_resin"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "057136F5E610BA30"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"0D77B297B862B1DF"
+			]
+		}
+		{
+			id: "1A5A08B0FF5D743D"
+			x: 10.5d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "createpropulsion:solid_fuel_thruster"
+			}
+			tasks: [
+				{
+					id: "57268207125035DA"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:solid_fuel_thruster"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7536622FC6DF879C"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"0D77B297B862B1DF"
+			]
+			optional: true
+		}
+		{
+			id: "43863713152EF94C"
+			x: 14.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "createpropulsion:vector_thruster"
+			}
+			tasks: [
+				{
+					id: "538E74FF06DB7737"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:vector_thruster"
+					}
+				}
+				{
+					id: "2749F785666AC1D7"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:vector_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "743C16E4B3D4F875"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"0D77B297B862B1DF"
+			]
+			optional: true
+		}
+		{
+			id: "309B52B410B33A91"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createpropulsion:rcs_thruster"
+			}
+			tasks: [
+				{
+					id: "72D6108642899ABE"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:rcs_thruster"
+					}
+				}
+				{
+					id: "44B09E9958E572A0"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:single_rcs_thruster"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4B7D95D57B360137"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"441C968665D2466F"
+			]
+		}
+		{
+			id: "5BFDC9B020499869"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createpropulsion:wing"
+			}
+			tasks: [
+				{
+					id: "7DEBC1CDE06CB1F0"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:wing"
+					}
+				}
+				{
+					id: "05D10CED6026DC68"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:symmetric_wing"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "038CDCF7EC7B3B2A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"441C968665D2466F"
+			]
+			optional: true
+		}
+		{
+			id: "5713D2A337893239"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createpropulsion:stirling_engine"
+			}
+			tasks: [
+				{
+					id: "15C0E6A2B5C328C1"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:stirling_engine"
+					}
+				}
+				{
+					id: "7830DC3F636B51FE"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:liquid_burner"
+					}
+				}
+				{
+					id: "5A995DC96B3B0884"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:solid_burner"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2B7F9C60BF781947"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"441C968665D2466F"
+			]
+			optional: true
+		}
+		{
+			id: "203AFB09F73DCA1E"
+			x: 3.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "aeroworks:control_desk"
+			}
+			tasks: [
+				{
+					id: "00270A6F450E94AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeroworks:control_desk"
+					}
+				}
+				{
+					id: "3A1AD153073AE8A0"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeroworks:control_stand"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "195EF8EFE7924ECC"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"441C968665D2466F"
+			]
+		}
+		{
+			id: "7539759FE7A3B6C9"
+			x: 7.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "aeroworks:joystick_module"
+			}
+			tasks: [
+				{
+					id: "3FC062860D4AFC12"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeroworks:joystick_module"
+					}
+				}
+				{
+					id: "6F66BEBC9912245B"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeroworks:throttle_quadrant_module"
+					}
+				}
+				{
+					id: "6097DA28BEC18F72"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeroworks:yoke_module"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1744D8613C865D84"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"203AFB09F73DCA1E"
+			]
+		}
+		{
+			id: "2DA866F5DBC5BE62"
+			x: 10.5d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "aeroworks:mechanical_servo"
+			}
+			tasks: [
+				{
+					id: "0C1FFA4164E6459E"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeroworks:mechanical_servo"
+					}
+				}
+				{
+					id: "5F04EEF1597FADBD"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeroworks:stepper_servo"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5E85362F4D16D576"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"203AFB09F73DCA1E"
+			]
+		}
+		{
+			id: "424A96AD4B64774F"
+			x: 14.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "aeroworks:gyroscope"
+			}
+			tasks: [
+				{
+					id: "7E14CEDD722F900C"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeroworks:gyroscope"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "692463A8C14766D9"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"2DA866F5DBC5BE62"
+			]
+			optional: true
+		}
+		{
+			id: "4761E9F94A1BD6E2"
+			x: 3.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "minecraft:spyglass"
+			}
+			tasks: [
+				{
+					id: "43DB13B84A43B5E2"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4426B66A5E2347FE"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			dependencies: [
+				"441C968665D2466F"
+			]
+			optional: true
+		}
+		{
+			id: "22C2178F0C8D84CB"
+			x: 17.5d
+			y: 1.125d
+			icon: {
+				count: 1
+				id: "createpropulsion:thruster"
+			}
+			tasks: [
+				{
+					id: "0663CDFEAE043ADD"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "304E4FD8BCADB270"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+			dependencies: [
+				"0D77B297B862B1DF"
+				"7539759FE7A3B6C9"
+				"309B52B410B33A91"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 8.75d
+			y: -3.95d
+			width: 10.5938d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_oficina.png"
+			order: 0
+		}
+	]
+}

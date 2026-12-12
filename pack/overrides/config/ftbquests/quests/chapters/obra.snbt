@@ -1,0 +1,347 @@
+{
+	id: "37B013D1CC83CF96"
+	group: "09850A011E646375"
+	order_index: 26
+	filename: "obra"
+	icon: {
+		count: 1
+		id: "constructionwand:iron_wand"
+	}
+	default_quest_shape: "square"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "78E40FBF66654AF4"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:scaffolding"
+			}
+			tasks: [
+				{
+					id: "44936FB00FCF9958"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "55CF8D895E5747DC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.6d
+			shape: "hexagon"
+		}
+		{
+			id: "121D3AE4E95364AA"
+			x: 3.5d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "constructionwand:stone_wand"
+			}
+			tasks: [
+				{
+					id: "2A384F0EAD21B552"
+					type: "item"
+					item: {
+						count: 1
+						id: "constructionwand:stone_wand"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3EBA6B61204E7203"
+					type: "item"
+					item: {
+						count: 1
+						id: "constructionwand:iron_wand"
+					}
+				}
+			]
+		}
+		{
+			id: "7A40352CF4BFC4A2"
+			x: 6.125d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "constructionwand:diamond_wand"
+			}
+			tasks: [
+				{
+					id: "1E09FBD242072CF3"
+					type: "item"
+					item: {
+						count: 1
+						id: "constructionwand:diamond_wand"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0BF81BF38D1D50DF"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+		}
+		{
+			id: "5AE2E3D099FBC0FB"
+			x: 8.75d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "constructionwand:iron_wand"
+			}
+			tasks: [
+				{
+					id: "28ABD9A11C3E2EB8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "636C1BA6EFDA2EAC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "55A05AFD109CB8CA"
+			x: 11.375d
+			y: -4.05d
+			icon: {
+				count: 1
+				id: "constructionwand:core_angel"
+			}
+			tasks: [
+				{
+					id: "6419C16C664227CE"
+					type: "item"
+					item: {
+						count: 1
+						id: "constructionwand:core_angel"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "53A961F44FE1629A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "039D80723EF69CD1"
+			x: 11.375d
+			y: -1.95d
+			icon: {
+				count: 1
+				id: "constructionwand:core_destruction"
+			}
+			tasks: [
+				{
+					id: "20802BF2A693C9FE"
+					type: "item"
+					item: {
+						count: 1
+						id: "constructionwand:core_destruction"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "211A672066C46A3B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			optional: true
+		}
+		{
+			id: "725B45E4C8942DFA"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:brick_wall"
+			}
+			tasks: [
+				{
+					id: "65B80581DAD64C21"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7A24C4C4B21B91E4"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+		}
+		{
+			id: "1472E1C7F931D350"
+			x: 6.125d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:glass_pane"
+			}
+			tasks: [
+				{
+					id: "44D910E801213D47"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4F13CB63A760DD81"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+		}
+		{
+			id: "4996AFA808458616"
+			x: 8.75d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "effortlessbuilding:randomizer_tool"
+			}
+			tasks: [
+				{
+					id: "6DBB212EB2A82211"
+					type: "item"
+					item: {
+						count: 1
+						id: "effortlessbuilding:randomizer_tool"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3AE256C666F14A59"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			size: 1.4d
+		}
+		{
+			id: "665D34C20CF2D965"
+			x: 3.5d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "create:schematicannon"
+			}
+			tasks: [
+				{
+					id: "4528CDE782E15DDD"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:schematicannon"
+					}
+				}
+				{
+					id: "1F57624A9C25DF02"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:schematic_table"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7BEAF7868CEF498D"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+		}
+		{
+			id: "622D6C4272EE7995"
+			x: 6.125d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "rechiseled:chisel"
+			}
+			tasks: [
+				{
+					id: "5D1DDD84C7E6D9AD"
+					type: "item"
+					item: {
+						count: 1
+						id: "rechiseled:chisel"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "54B167FE8B0AEDA7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "2238159803672765"
+			x: 15.75d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "constructionwand:diamond_wand"
+			}
+			tasks: [
+				{
+					id: "6A2801D6D8E06491"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "483E162A8F16BA37"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"7A40352CF4BFC4A2"
+				"5AE2E3D099FBC0FB"
+				"725B45E4C8942DFA"
+				"1472E1C7F931D350"
+				"4996AFA808458616"
+				"665D34C20CF2D965"
+				"622D6C4272EE7995"
+			]
+			min_required_dependencies: 4
+			size: 1.8d
+			shape: "gear"
+			optional: true
+		}
+	]
+	quest_links: []
+	images: [
+		{
+			x: 7.925d
+			y: -5.75d
+			width: 11.1562d
+			height: 1.5d
+			rotation: 0.0d
+			image: "caminhos:textures/gui/quests/banner_obra.png"
+			order: 0
+		}
+	]
+}

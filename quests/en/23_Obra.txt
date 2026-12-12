@@ -1,0 +1,53 @@
+## Obra | Building Tools
+@ob_inicio | Building Site
+S Every great build starts with a clean corner and good tools.
+- Two new helpers: Effortless Building (shapes and repetition) and the construction wand (extending walls).
+- The keys are in Options, Controls. If one does nothing, look there for conflicts.
+- The tracks in this chapter are independent. Check this off to mark it as read.
+@ob_varinha | First Wand
+S One tap, and the wall grows.
+- Click the face of a block and the wand extends the whole surface at once, using blocks from your inventory.
+- How: stone tool material and two sticks, in a column.
+@ob_varinha_dim | Better Wand
+S The bigger the build, the better your wand needs to be.
+- Better wands place more blocks per click. Check the limit in the item description.
+@ob_varinha_opcoes | Options and Randomness
+S Small settings save hours of fixing.
+- The wand has options: direction, line lock, replacing water and plants, and which blocks count as the same.
+- Randomizer: with the Random option on, it draws from the blocks in your hotbar. Put your palette there; repeating a block in more slots raises its chance.
+- How: hold the option key (see Controls) and right click. Holding the key and scrolling locks the build in one direction. The item tooltip shows how to undo. Check this off after testing.
+@ob_anjo | Angel Core
+S For when there is nothing to rest the first block on.
+- Lets you place blocks behind other blocks and in mid-air.
+- How: combine the core with the wand on a crafting table.
+@ob_destruir | Destruction Core
+S Sometimes building starts with taking things apart.
+- Removes the blocks on the face you aim at.
+- Warning: check the area before you click.
+@ob_roda | Shape Wheel
+S What used to take an afternoon now takes two clicks.
+- Effortless Building makes lines, walls, floors, slopes, cubes, circles, cylinders, spheres, pyramids, cones and domes.
+- How: open the mode wheel (left Alt by default), pick a shape and mark the points with clicks.
+- Tip: the Disable mode goes back to normal building. There are undo and redo keys. Check this off after raising a wall.
+@ob_espelho | Mirror and Repeat
+S Build one side and watch the other appear by itself.
+- Modifiers copy what you place: mirror (plain or radial) for symmetry, and array to repeat columns and windows.
+- How: in this pack, F8 opens the modifier screen.
+- Warning: turn the modifier off when you finish, or it keeps copying. Check this off after testing.
+@ob_sorteio | Randomizer
+S Nature never repeats the same block in a row.
+- A tool that mixes blocks in the proportions you set, great for walls with an aged look.
+- How: 3 iron bars, 1 flower and 1 redstone; see the pattern in EMI.
+- Use: sneak and right click to configure; scroll over a block to change its share; right click to place.
+- Tip: start with 70% main block, 20% a similar one and 10% a detail one.
+@ob_canhao | Blueprint Cannon
+S Sit back and watch the house put itself together.
+- In survival, Create's schematicannon assembles a blueprint on its own using the blocks you supply.
+- How: the schematic table writes the file onto a schematic; the cannon sits next to a chest of materials and uses gunpowder.
+@ob_cinzel | Chisel Variants
+S The same stone, many faces.
+- The chisel swaps a block for its variants without using extra material. It adds texture without changing your palette.
+@mestre_obra | Foreman
+S Your build already speaks for you.
+- Goal of your choice: complete any 4 of the 7 quests connected here.
+- Master the tools that best suit your way of building.

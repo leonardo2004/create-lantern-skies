@@ -1,0 +1,124 @@
+## Logistica | Logistics: Create and Ars
+@log_guia | Stock on the Move
+S The best warehouse is the one that delivers.
+- Create: mechanical logistics with vaults, funnels, addressed packages and remote orders.
+- Ars Nouveau: a lectern that joins inventories, and creatures that carry items, with no rotation needed.
+- The tracks are independent. The last one shows how to join both with the other storage mods.
+@log_c_cofre | Item Vault
+S Iron on the outside, plenty on the inside.
+- Vaults merge into one big store: a base up to 3 by 3 and a length up to three times the width.
+- Warning: you cannot insert or remove items by hand. Use funnels, chutes and other transport.
+@log_c_funil | In and Out
+S Everything coming in needs a door.
+- Funnels join belts and inventories; chutes move items vertically. The andesite funnel takes one item at a time.
+@log_c_latao | Picky Funnel
+S Now the door knows whom to let through.
+- The brass funnel moves whole stacks and lets you choose the amount.
+- How: put an item or a filter in its filter slot to sort.
+@log_c_tunel | Belt Sorter
+S The belt splits and nothing gets lost.
+- Brass tunnels have a filter on each exit and share items between belts.
+- Tip: hold W over the item to see the distribution modes in Ponder.
+@log_c_monitor | Measuring Stock
+S The factory knows when to stop.
+- The threshold switch toggles redstone based on how full a storage is. The smart observer detects specific items.
+@log_c_movel | Cargo in Motion
+S Unload without getting off the vehicle.
+- With one interface on the moving contraption and another one fixed 1 or 2 blocks away, every inventory on the contraption is accessible as it passes.
+@log_p_embalar | Packing
+S Wrap it, label it, ship it.
+- Attached to an inventory and given a redstone pulse, the packager makes a package. A package that enters another packager is unpacked into its inventory.
+- Tip: a sign on the packager sets the address of its packages.
+@log_p_endereco | Addresses
+S Without an address every parcel gets lost.
+- The package filter routes packages by the address written on them.
+@log_p_correntes | Chain Delivery
+S Frog tongues catching boxes in mid-air.
+- Link two chain conveyors with chains and give them rotation. Each package frogport gets an address, and the package travels the network to the right one.
+- How: click a conveyor while holding the frogport and place it nearby. It can sit on top of an inventory.
+@log_p_correio | Train Mail
+S The letter arrives even when the base is far away.
+- Postboxes linked to stations send and receive packages by train.
+@log_p_rede | Stock Network
+S Every warehouse answers the same call.
+- A stock link on a packager publishes that inventory to the network.
+- How: before placing another link, click an existing one with it to join them. The signal has no range limit, but packages still need transport.
+@log_p_balcao | Order Counter
+S Order from your chair and let the factory do the rest.
+- Request items from the whole network on one screen.
+- How: seat a mob in front of the stock ticker, or use a blaze burner, and talk to it. Enter the delivery address.
+@log_p_reembalar | The Whole Order
+S No more receiving half the order first.
+- Send the fragments of an order into an inventory with a repackager. With redstone, it merges them into one package once all parts have arrived.
+@log_p_pulso | Redstone Orders
+S One button, the usual order.
+- Repeats a configured order on every redstone pulse.
+@log_p_medidor | Self-Restocking
+S Stock that maintains itself.
+- Keeps a target amount: when it runs short, it refills a chest or sends ingredients to a production address.
+- Warning: the products must come back to an inventory on the network. Follow Ponder; this is the most advanced part.
+@log_p_loja | Your Own Shop
+S Your workshop turns into a business.
+- Table cloths display goods for sale at a price you choose. Handy on servers.
+@log_a_atril | Lectern: First Steps
+S A book that knows where everything is.
+- Browse, sort and craft using many inventories.
+- How: 4 chests and a lectern; check EMI.
+@log_a_varinha | Dominion Wand
+S Point, and the bond is made.
+- To link an inventory to the lectern, use the wand on the inventory and then on the lectern. The range is 30 blocks.
+@log_a_bookwyrm | More Connections
+S Little winged librarians.
+- The number of inventories depends on the bookwyrms bound to the lectern.
+- How: the charm comes from the Ritual of Awakening augmented with a book and a feather. Use it on the lectern.
+@log_a_repositorio | Repositories
+S Shelves of enchanted wood.
+- Each holds as much as a double chest. If you name one, the lectern can use it as a tab.
+- How: they need archwood.
+@log_a_catalogo | Catalog
+S One index card for the whole library.
+- Gives access to a chain of linked repositories and fills existing stacks first.
+- Tip: link the catalog to the lectern; the mod recommends it for good performance.
+@log_a_carregador | Living Courier
+S Small, fast and crazy about gold.
+- Offer a gold nugget to a wild starbuncle to get its shard. The charm summons one that carries items.
+- How: with the wand, click the source inventory and then the starbuncle; for the destination, click the starbuncle and then the inventory.
+@log_a_listas | Allow Lists
+S Even a curious helper needs rules.
+- Scrolls tell a starbuncle what to carry and what to ignore.
+- How: write items onto them at the scribe's table while sneaking. They also work in an item frame on the inventory.
+@log_a_imitar | Mimic the Contents
+S Show an example and they repeat it.
+- In a frame on a chest, it makes helpers insert only items that are already inside. It is the easiest automatic sorting.
+@log_a_vigia | Far Sight
+S An eye where you are not.
+- Lets you view a place marked with the crystal and a scrying scroll. Handy for checking on a farm or storage.
+@log_i_roda | Starbuncle Wheel
+S Magic turns the cogwheel.
+- Ars Creo makes rotation for Create with a starbuncle. A gold block in front of the wheel makes it faster.
+- How: a starbuncle charm and a water wheel.
+@log_i_painel | Source on a Board
+S Magic numbers in mechanical letters.
+- With Ars Creo, a display link shows on a Create display board how much Source a jar holds, or the spell in a turret.
+@log_i_pocoes | Potions in Pipes
+S An alchemist's plumbing.
+- With Ars Creo, Create tanks and pipes store and carry potions.
+@log_i_ponte | Bridging the Stores
+S Where the cogwheel stops, the creature carries on.
+- Project: a Create funnel fills an input chest, and a starbuncle takes it from there to the Ars repositories (or the other way round).
+- How: use a plain chest as the hand-over point; both sides work with it.
+- Test with a few items and check this off once it works.
+@log_i_terminal | One Search for Everything
+S Could a single book really see everything?
+- Experiment: link a Create vault or a drawer controller to the Tom's Storage connector, or to the Ars lectern with the dominion wand.
+- Warning: these combinations are untested in this pack. Try a few items first and avoid linking the same inventory through two routes.
+- Check this off if it works.
+@log_i_central | Warehouse on Order
+S Your first order crosses the base.
+- Project: set aside a main warehouse, publish it with a packager and a stock link, and order items to your workshop from the stock ticker.
+- Tip: you can put a searchable terminal or the lectern on the same warehouse for hand use.
+- Check this off after your first order arrives.
+@log_mestre | Logistics Master
+S Nothing needs to be carried by hand any more.
+- Goal of your choice: complete any 4 of the 10 quests connected here.
+- Cogwheels, magic, or both.

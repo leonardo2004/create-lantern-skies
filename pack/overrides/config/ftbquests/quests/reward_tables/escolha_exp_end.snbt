@@ -1,0 +1,34 @@
+{
+	id: "66004FC574781379"
+	order_index: 10
+	loot_size: 1
+	rewards: [
+		{
+			id: "29E0D1E9445BAD5C"
+			type: "item"
+			item: {
+				count: 1
+				id: "aeronautics:andesite_propeller"
+			}
+			count: 4
+		}
+		{
+			id: "563801EC918F6047"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:shulker_shell"
+			}
+			count: 2
+		}
+		{
+			id: "00F8798C3A0A5405"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 3
+		}
+	]
+}

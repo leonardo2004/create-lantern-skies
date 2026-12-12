@@ -1,0 +1,239 @@
+package lstest;
+
+import com.mojang.blaze3d.platform.Window;
+import dev.ftb.mods.ftbquests.client.ClientQuestFile;
+import java.io.IOException;
+import java.lang.reflect.Field;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.StandardOpenOption;
+import java.util.ArrayDeque;
+import java.util.Deque;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.Screenshot;
+import net.minecraft.client.gui.components.AbstractWidget;
+import net.minecraft.client.gui.components.events.GuiEventListener;
+import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.world.Difficulty;
+import net.minecraft.world.level.GameRules;
+import net.minecraft.world.level.GameType;
+import net.minecraft.world.level.LevelSettings;
+import net.minecraft.world.level.WorldDataConfiguration;
+import net.minecraft.world.level.levelgen.WorldOptions;
+import net.minecraft.world.level.levelgen.presets.WorldPresets;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.loading.FMLPaths;
+import net.neoforged.neoforge.client.event.ClientTickEvent;
+import net.neoforged.neoforge.common.NeoForge;
+import org.lwjgl.glfw.GLFW;
+
+/**
+ * Local test helper, never shipped: runs the commands dropped in testdriver/cmd.txt inside the game, so
+ * screens can be exercised and captured without touching the desktop.
+ */
+@Mod(value = "lstestdriver", dist = Dist.CLIENT)
+public final class Driver {
+    private final Path dir = FMLPaths.GAMEDIR.get().resolve("testdriver");
+    private final Deque<String> queue = new ArrayDeque<>();
+    private int sleep;
+    private int holdTicks;
+    private final java.util.List<net.minecraft.client.KeyMapping> held = new java.util.ArrayList<>();
+    private int waited;
+    private int poll;
+
+    public Driver() {
+        NeoForge.EVENT_BUS.addListener(ClientTickEvent.Post.class, event -> tick());
+    }
+
+    private void log(String line) {
+        try {
+            Files.createDirectories(dir);
+            Files.writeString(dir.resolve("out.log"), line + "\n", StandardCharsets.UTF_8,
+                    StandardOpenOption.CREATE, StandardOpenOption.APPEND);
+        } catch (IOException e) {
+            throw new IllegalStateException(e);
+        }
+    }
+
+    private void tick() {
+        if (++poll % 10 == 0) {
+            Path in = dir.resolve("cmd.txt");
+            if (Files.exists(in)) {
+                try {
+                    for (String line : Files.readAllLines(in)) {
+                        if (!line.isBlank()) queue.add(line.trim());
+                    }
+                    Files.delete(in);
+                } catch (IOException e) {
+                    log("read error " + e);
+                }
+            }
+        }
+        if (holdTicks > 0 && --holdTicks == 0) {
+            for (net.minecraft.client.KeyMapping k : held) k.setDown(false);
+            held.clear();
+        }
+        if (sleep > 0) {
+            sleep--;
+            return;
+        }
+        while (!queue.isEmpty() && sleep == 0) {
+            String line = queue.poll();
+            try {
+                run(line);
+            } catch (Throwable e) {
+                log("ERROR " + line + " -> " + e);
+                for (StackTraceElement el : e.getStackTrace()) log("    " + el);
+            }
+        }
+    }
+
+    private void run(String line) throws Exception {
+        Minecraft mc = Minecraft.getInstance();
+        String[] a = line.split(" ");
+        Screen screen = mc.screen;
+        Window window = mc.getWindow();
+        switch (a[0]) {
+            case "wait" -> sleep = Integer.parseInt(a[1]);
+            case "waitscreen", "waitworld" -> {
+                boolean world = a[0].equals("waitworld");
+                boolean ok = world ? mc.level != null && mc.player != null && mc.screen == null && mc.getOverlay() == null
+                        : screen != null && screen.getClass().getSimpleName().equals(a[1]) && mc.getOverlay() == null;
+                int limit = Integer.parseInt(a[a.length - 1]);
+                if (ok) {
+                    log("reached " + line + " after " + waited + " ticks");
+                    waited = 0;
+                } else if (++waited > limit) {
+                    log("TIMEOUT " + line + ", screen is " + (screen == null ? "none" : screen.getClass().getName()));
+                    waited = 0;
+                    queue.clear();
+                } else {
+                    queue.addFirst(line);
+                    sleep = 1;
+                }
+            }
+            case "state" -> log("state screen=" + (screen == null ? "none" : screen.getClass().getName())
+                    + " window=" + window.getScreenWidth() + "x" + window.getScreenHeight()
+                    + " gui=" + window.getGuiScaledWidth() + "x" + window.getGuiScaledHeight()
+                    + " scale=" + window.getGuiScale() + " fps=" + mc.getFps() + " world=" + (mc.level != null));
+            case "widgets" -> {
+                for (GuiEventListener child : screen.children()) {
+                    if (child instanceof AbstractWidget w) {
+                        log("widget " + w.getClass().getSimpleName() + " " + w.getX() + "," + w.getY() + " "
+                                + w.getWidth() + "x" + w.getHeight() + " " + w.getMessage().getString());
+                    }
+                }
+            }
+            case "shot" -> {
+                Screenshot.grab(mc.gameDirectory, a[1] + ".png", mc.getMainRenderTarget(), message -> {});
+                log("shot " + a[1]);
+            }
+            case "click" -> {
+                double x = Double.parseDouble(a[1]), y = Double.parseDouble(a[2]);
+                move(mc, x, y);
+                int button = a.length > 3 ? Integer.parseInt(a[3]) : 0;
+                boolean used = screen.mouseClicked(x, y, button);
+                if (mc.screen != null) mc.screen.mouseReleased(x, y, button);
+                log("click " + x + "," + y + " handled=" + used);
+            }
+            case "move" -> move(mc, Double.parseDouble(a[1]), Double.parseDouble(a[2]));
+            case "scroll" -> {
+                double x = Double.parseDouble(a[1]), y = Double.parseDouble(a[2]);
+                move(mc, x, y);
+                screen.mouseScrolled(x, y, 0, Double.parseDouble(a[3]));
+            }
+            case "key" -> screen.keyPressed(Integer.parseInt(a[1]), 0, 0);
+            case "close" -> {
+                if (screen != null) screen.onClose();
+            }
+            case "world" -> {
+                LevelSettings settings = new LevelSettings(a[1], GameType.CREATIVE, false, Difficulty.NORMAL, true,
+                        new GameRules(), WorldDataConfiguration.DEFAULT);
+                mc.createWorldOpenFlows().createFreshLevel(a[1], settings, WorldOptions.defaultWithRandomSeed(),
+                        WorldPresets::createNormalWorldDimensions, screen);
+                log("creating world " + a[1]);
+            }
+            case "cmd" -> mc.player.connection.sendCommand(line.substring(4));
+            case "hold" -> {  // hold <forward|back|left|right|jump|sneak|sprint>[,...] <ticks>
+                var o = mc.options;
+                for (String k : a[1].split(",")) {
+                    var km = switch (k) {
+                        case "forward" -> o.keyUp; case "back" -> o.keyDown; case "left" -> o.keyLeft; case "right" -> o.keyRight;
+                        case "jump" -> o.keyJump; case "sneak" -> o.keyShift; default -> o.keySprint;
+                    };
+                    km.setDown(true);
+                    held.add(km);
+                }
+                holdTicks = Integer.parseInt(a[2]);
+            }
+            case "fly" -> {
+                mc.player.getAbilities().flying = true;
+                mc.player.onUpdateAbilities();
+            }
+            case "pos" -> {
+                var p = mc.player;
+                log("pos " + (a.length > 1 ? a[1] + " " : "") + p.level().dimension().location() + String.format(" %.2f %.2f %.2f", p.getX(), p.getY(), p.getZ())
+                        + String.format(" vel %.3f %.3f %.3f", p.getDeltaMovement().x, p.getDeltaMovement().y, p.getDeltaMovement().z)
+                        + " ground=" + p.onGround() + " flying=" + p.getAbilities().flying + " mayfly=" + p.getAbilities().mayfly
+                        + " nogravity=" + p.isNoGravity() + " pose=" + p.getPose() + " vehicle=" + p.getVehicle()
+                        + " input=" + p.input.forwardImpulse + "/" + p.input.leftImpulse + " speed=" + p.getSpeed());
+            }
+            case "useon" -> {  // useon x y z face: right-click that block face with the held item
+                var pos = new net.minecraft.core.BlockPos(Integer.parseInt(a[1]), Integer.parseInt(a[2]), Integer.parseInt(a[3]));
+                var face = net.minecraft.core.Direction.byName(a[4]);
+                var hit = new net.minecraft.world.phys.BlockHitResult(net.minecraft.world.phys.Vec3.atCenterOf(pos).relative(face, 0.5), face, pos, false);
+                log("useon " + mc.gameMode.useItemOn(mc.player, net.minecraft.world.InteractionHand.MAIN_HAND, hit));
+            }
+            case "use" -> mc.gameMode.useItem(mc.player, net.minecraft.world.InteractionHand.MAIN_HAND);
+            case "slot" -> mc.player.getInventory().selected = Integer.parseInt(a[1]);
+            case "quests" -> ClientQuestFile.openGui();
+            case "chapter" -> ClientQuestFile.INSTANCE.getQuestScreen().orElseThrow()
+                    .selectChapter(ClientQuestFile.INSTANCE.getChapter(Long.parseUnsignedLong(a[1], 16)));
+            case "quest" -> ClientQuestFile.INSTANCE.getQuestScreen().orElseThrow()
+                    .viewQuest(ClientQuestFile.INSTANCE.getQuest(Long.parseUnsignedLong(a[1], 16)));
+            case "closequest" -> ClientQuestFile.INSTANCE.getQuestScreen().orElseThrow().closeQuest();
+            case "zoom" -> ClientQuestFile.INSTANCE.getQuestScreen().orElseThrow().addZoom(Double.parseDouble(a[1]));
+            case "guiscale" -> {
+                mc.options.guiScale().set(Integer.parseInt(a[1]));
+                mc.resizeDisplay();
+            }
+            case "size" -> GLFW.glfwSetWindowSize(window.getWindow(), Integer.parseInt(a[1]), Integer.parseInt(a[2]));
+            case "mem" -> memory(a.length > 1 ? a[1] : "");
+            case "gc" -> System.gc();
+            case "quit" -> {
+                log("quit");
+                mc.stop();
+            }
+            default -> log("unknown command " + line);
+        }
+    }
+
+    private static void move(Minecraft mc, double x, double y) throws ReflectiveOperationException {
+        Window window = mc.getWindow();
+        set(mc, "xpos", x * window.getScreenWidth() / window.getGuiScaledWidth());
+        set(mc, "ypos", y * window.getScreenHeight() / window.getGuiScaledHeight());
+    }
+
+    private static void set(Minecraft mc, String name, double value) throws ReflectiveOperationException {
+        Field field = mc.mouseHandler.getClass().getDeclaredField(name);
+        field.setAccessible(true);
+        field.setDouble(mc.mouseHandler, value);
+    }
+
+    private void memory(String label) throws IOException {
+        Runtime rt = Runtime.getRuntime();
+        StringBuilder out = new StringBuilder("mem " + label + " heapUsed=" + (rt.totalMemory() - rt.freeMemory()) / 1048576
+                + "MB heapCommitted=" + rt.totalMemory() / 1048576 + "MB heapMax=" + rt.maxMemory() / 1048576 + "MB");
+        Path status = Path.of("/proc/self/status");
+        if (Files.exists(status)) {
+            for (String line : Files.readAllLines(status)) {
+                if (line.startsWith("VmRSS") || line.startsWith("VmHWM") || line.startsWith("VmSwap")) {
+                    out.append(' ').append(line.replaceAll("\\s+", ""));
+                }
+            }
+        }
+        log(out.toString());
+    }
+}
