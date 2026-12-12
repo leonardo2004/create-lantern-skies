@@ -13,7 +13,7 @@ This repository holds how the pack is made, not the mods themselves (they come f
 | `tools/` | export to the CurseForge zip and the server zip, quest preview and checks |
 | `art/` | generators for the logo, the menu and the Create-style textures (Applied Energistics, Tinkers, Oritech) |
 | `testdriver/` | small client mod that drives the game from a file, used for in-game tests |
-| `publish/`, `docs/curseforge/` | CurseForge descriptions and changelogs |
+| `docs/curseforge/` | CurseForge descriptions and changelogs |
 
 Related projects: [Lantern Skies Core](https://github.com/leonardo2004/lantern-skies-core) (the companion mod) and the
 [Modern Foundry fork](https://www.curseforge.com/minecraft/mc-mods/modern-foundry-lantern-skies-fork).

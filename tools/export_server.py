@@ -24,39 +24,33 @@ CLIENT_CONFIG = ("sodium", "iris", "immediatelyfast", "bad_optimizations", "bado
                  "searchables", "showthelyrics", "craftpresence", "unilib", "athena", "fusion", "betteradvancements",
                  "particle_core", "cloth", "fzzy_config", "cupboard", "memorysettings")
 
-README = """PACOTE DO SERVIDOR - Create Lantern Skies %s - Minecraft 1.21.1 / NeoForge 21.1.267 / Java 21
+README = """CREATE LANTERN SKIES %s SERVER PACK - Minecraft 1.21.1 / NeoForge 21.1.267 / Java 21
 
-Contem: mods/ (so os mods que o servidor usa), config/ (com as quests) e defaultconfigs/.
-Nao contem: o NeoForge, o mundo, nem a EULA aceita.
+Contains mods/ (only what the server uses), config/ (with the quests) and defaultconfigs/.
+Does not contain NeoForge, the world or an accepted EULA.
 
-BAIXE ESTES 5 MODS E COLOQUE EM mods/ (a licenca nao permite incluir aqui; sem eles os jogadores nao entram)
-- netherportalfix-neoforge-1.21.1-21.1.1.jar      https://www.curseforge.com/minecraft/mc-mods/netherportalfix
-- sophisticatedcore-1.21.1-1.5.43.2504.jar        https://www.curseforge.com/minecraft/mc-mods/sophisticated-core
-- sophisticatedbackpacks-1.21.1-3.26.23.2263.jar  https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks
-- sophisticatedstorage-1.21.1-1.6.22.2244.jar     https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage
+DOWNLOAD THESE 5 MODS INTO mods/ (their licence forbids redistributing them here; players cannot join without them)
+- netherportalfix-neoforge-1.21.1-21.1.1.jar       https://www.curseforge.com/minecraft/mc-mods/netherportalfix
+- sophisticatedcore-1.21.1-1.5.43.2504.jar         https://www.curseforge.com/minecraft/mc-mods/sophisticated-core
+- sophisticatedbackpacks-1.21.1-3.26.23.2263.jar   https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks
+- sophisticatedstorage-1.21.1-1.6.22.2244.jar      https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage
 - cookingforblockheads-neoforge-1.21.1-21.1.25.jar https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads
-Os mesmos arquivos ficam na pasta mods/ de quem instalou o modpack.
 
-PASSO A PASSO
-1. No painel, escolha NeoForge 21.1.267, Minecraft 1.21.1, Java 21. Pare o servidor.
-2. Se o servidor for novo, apague mods/, config/ e defaultconfigs/ que ja existirem (copie antes o que quiser guardar).
-   Se for um mundo existente, mantenha o mundo e troque so essas tres pastas.
-3. Envie este .zip para a pasta principal e extraia ali. mods/, config/ e defaultconfigs/ ficam na raiz.
-4. Aceite a EULA depois de ler (eula.txt).
-5. server.properties:
-      allow-flight=true      (aneis, jetpack e naves)
-      online-mode=true
-      white-list=true
-      view-distance=6
-      simulation-distance=5
-6. Memoria: comece com 4 GB ou mais (ponto de partida, nao medido).
-7. Portas: TCP 25565 e UDP 24454 (Simple Voice Chat).
+STEPS
+1. Pick NeoForge 21.1.267, Minecraft 1.21.1, Java 21. Stop the server.
+2. New server: delete any existing mods/, config/ and defaultconfigs/. Existing world: keep the world, replace only those three.
+3. Upload this zip to the server root and extract it there.
+4. Read and accept the EULA (eula.txt).
+5. server.properties: allow-flight=true (rings, jetpacks, ships), online-mode=true, white-list=true,
+   view-distance=6, simulation-distance=5
+6. Memory: start at 4 GB or more (a starting point, not measured).
+7. Ports: TCP 25565 and UDP 24454 (Simple Voice Chat).
 
-OBSERVACOES
-- config/sable-common.toml ja usa disable_udp_pipeline = true (evita erros de pacote UDP atras de Docker/NAT).
-- config/spark/config.json desliga o profiler em segundo plano (senao o servidor demora a fechar).
-- Jogadores usam o modpack Create Lantern Skies do CurseForge, na mesma versao.
-- Mundo novo: chunks gerados antes de uma atualizacao nao ganham os minerios novos dos mods adicionados depois.
+NOTES
+- config/sable-common.toml sets disable_udp_pipeline = true (avoids UDP packet errors behind Docker/NAT).
+- config/spark/config.json turns the background profiler off (otherwise the server is slow to stop).
+- Players use the same version of the Create Lantern Skies modpack from CurseForge.
+- Existing chunks do not get the ores of mods added later.
 """ % VERSION
 
 
