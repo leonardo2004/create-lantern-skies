@@ -1,5 +1,7 @@
 # Create: Lantern Skies
 
+![The main menu, with the ring selector](docs/images/menu.png)
+
 A NeoForge 1.21.1 modpack where engineering, magic and exploration lead to the Lantern Corps: an 847-quest book,
 Create with space travel, Applied Energistics tied into Create, and Tinkers-style smithing.
 Download: search for "Create Lantern Skies" on CurseForge.
