@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.dont_write_bytecode = True
 import pack
 
-NAME, VERSION = "Create Lantern Skies", "1.0.7"
+NAME, VERSION = "Create Lantern Skies", "1.0.8"
 MINECRAFT, LOADER = "1.21.1", "neoforge-21.1.267"
 
 

@@ -1,0 +1,14 @@
+key 256
+wait 40
+state
+shot menu-1.0.7
+world teste-final
+waitworld 3600
+wait 200
+state
+shot mundo
+quests
+wait 100
+shot livro-quests
+closequest
+mem

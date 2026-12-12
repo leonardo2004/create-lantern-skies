@@ -1,4 +1,12 @@
 {
- "tinkers": {"projectID": 1846027, "fileID": 10125806, "sha1": "e38adf3615a58a37cb08f5c72c55d2794a418b0a"},
- "core": {"projectID": 1846020, "fileID": 10126894, "sha1": "e2da59212cdf43f1389196a7bac41e8569812ff3"}
+ "tinkers": {
+  "projectID": 1846027,
+  "fileID": 10125806,
+  "sha1": "e38adf3615a58a37cb08f5c72c55d2794a418b0a"
+ },
+ "core": {
+  "projectID": 1846020,
+  "fileID": 10254441,
+  "sha1": "b6ddbe40c448e3997c32b3dbeff62a43dde5d933"
+ }
 }
