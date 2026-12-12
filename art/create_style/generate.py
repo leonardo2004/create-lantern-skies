@@ -2,12 +2,12 @@
 """Lantern Skies Create-style textures for Tinkers (Modern Foundry) and Oritech -> art/create_style/out/assets/...
 (estilo_create.py in core/ puts them in the Core's built-in pack).
 
-Tinkers smeltery and foundry: the central pieces are redrawn (desenho.compor: Create-like bricks or panels, copper on
+Tinkers smeltery and foundry: the central pieces are redrawn (drawing.compose: Create-like bricks or panels, copper on
 the smeltery, brass on the foundry, the original alpha kept); everything else gets the palette restyle.
 Oritech machines: Oritech's own recolouring scheme (the exact orange and blue it ships for its colour variants), mapped
 to Create's brass (copper for the heat machines) and dark wood, with the slate greys moved to Create's andesite.
 
-    python3 gerar.py   (needs Pillow)"""
+    python3 generate.py   (needs Pillow)"""
 import io
 import json
 import shutil
@@ -21,8 +21,8 @@ RAIZ = AQUI.parents[1]
 sys.path.insert(0, str(AQUI))
 sys.path.insert(0, str(RAIZ / "tools"))
 import pack  # noqa: E402
-from paleta import RAMPAS, restyle, lum  # noqa: E402
-from desenho import compor, e_vidro, e_lava, e_roxo  # noqa: E402
+from palette import RAMPAS, restyle, lum  # noqa: E402
+from drawing import compor, e_vidro, e_lava, e_roxo  # noqa: E402
 
 OUT = AQUI / "out"
 

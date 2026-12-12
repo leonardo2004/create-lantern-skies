@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Writes en/40_Materiais.txt: the Tinkers material rankings, from materiais_tinkers.json.
+"""Writes en/40_Materials.txt: the Tinkers material rankings, from tinkers_materials.json.
 
-materiais_tinkers.json is what a dedicated server running the pack reports (Modern Foundry's material registry after
+tinkers_materials.json is what a dedicated server running the pack reports (Modern Foundry's material registry after
 every data pack, so materials whose ingredient no mod adds are left out, and our extra metals are in). To refresh it,
-export it again from a server with the pack and run this script; gerar.py only reads the text it writes."""
+export it again from a server with the pack and run this script; generate.py only reads the text it writes."""
 import glob, json, re, zipfile
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent
-MATERIAIS = [m for m in json.loads((AQUI / "materiais_tinkers.json").read_text()) if m["items"] > 0]
+MATERIAIS = [m for m in json.loads((AQUI / "tinkers_materials.json").read_text()) if m["items"] > 0]
 LANG = json.loads(zipfile.ZipFile(glob.glob(str(RAIZ / "dist/mods/TinkersConstruct-*.jar"))[0]).read("assets/modernfoundry/lang/en_us.json"))
 LANG.update(json.loads(zipfile.ZipFile(glob.glob(str(RAIZ / "dist/mods/lantern-skies-core-*.jar"))[0]).read("assets/modernfoundry/lang/en_us.json")))
 TIER = {"WOOD": 0, "GOLD": 1, "STONE": 2, "IRON": 3, "DIAMOND": 4, "NETHERITE": 5}
@@ -244,6 +244,6 @@ for m in sorted(MATERIAIS, key=lambda m: (m["tier"], nome(m))):
     linhas.append(f"@mat_{mid} | {nome(m)}")
     linhas.append(f"S {'The best metal there is.' if mid == 'prometheum' else 'Know your material before you forge with it.'}")
     linhas.extend(f"- {t.replace('&', 'and')}" for t in texto)
-(AQUI / "materiais_quests.json").write_text(json.dumps(MAT_QUESTS, indent=1))
-(AQUI / "en/40_Materiais.txt").write_text("\n".join(linhas) + "\n", encoding="utf-8")
+(AQUI / "material_quests.json").write_text(json.dumps(MAT_QUESTS, indent=1))
+(AQUI / "en/40_Materials.txt").write_text("\n".join(linhas) + "\n", encoding="utf-8")
 print(f"{len(MATERIAIS)} materials, {len(cabecas)} heads, {len(placas)} platings, {len(arcos)} limbs")

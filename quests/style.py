@@ -1,5 +1,5 @@
 """Look of the quest book: group and chapter colors, default quest shapes and lantern tints.
-Shared by gerar.py (writes the book) and art/quests.py (draws banners, shape, background and theme)."""
+Shared by generate.py (writes the book) and art/quests.py (draws banners, shape, background and theme)."""
 
 # group id: (English title, color)
 GRUPOS = {

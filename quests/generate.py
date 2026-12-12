@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Builds the Lantern Skies quest book (FTB Quests) into pack/overrides.
 
-    python3 gerar.py [--check-only]
+    python3 generate.py [--check-only]
 
 Structure (positions, tasks, dependencies, rewards) lives in conteudo_*.py; every text shown in game lives in
-en/*.txt (the Portuguese strings still inside conteudo_*.py are ignored). Colors and shapes: estilo.py.
+en/*.txt (the Portuguese strings still inside conteudo_*.py are ignored). Colors and shapes: style.py.
 
 IDs come from each quest's internal name (qid) and task order, exactly like the book of the earlier pack
 versions, so worlds that already played keep their progress. Never rename a qid or reorder its tasks."""
@@ -14,7 +14,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path[:0] = [str(AQUI), str(AQUI.parent / "tools")]
 from en_loader import load
-from estilo import GRUPOS, CORES, FORMAS, FORMAS_CAPITULO, LUZES, luz_da_quest
+from style import GRUPOS, CORES, FORMAS, FORMAS_CAPITULO, LUZES, luz_da_quest
 import pack
 
 SAIDA = pack.ROOT / "pack/overrides/config/ftbquests/quests"
@@ -35,9 +35,9 @@ def Q(qid, col, lin, titulo, icone, tarefas, deps, linhas, premio="", dep_um=Fal
                        premio=premio.split(), dep_um=dep_um, dep_min=dep_min, tamanho=tamanho, forma=forma, opcional=opcional)
 
 
-for nome in ("conteudo_magia_mundo.py", "conteudo_tecnologia.py", "conteudo_lanternas_espaco.py", "conteudo_rotas.py",
-             "conteudo_novos.py", "conteudo_addons.py", "conteudo_thaum_mundos.py", "conteudo_obra_exploracao.py", "conteudo_inicio_armazem.py",
-             "conteudo_encruzilhada.py", "conteudo_gourmet.py", "conteudo_apothic.py", "conteudo_materiais.py", "conteudo_energistics.py"):
+for nome in ("content_magic_world.py", "content_technology.py", "content_lanterns_space.py", "content_routes.py",
+             "content_new.py", "content_addons.py", "content_thaum_worlds.py", "content_build_exploration.py", "content_start_storage.py",
+             "content_crossroads.py", "content_gourmet.py", "content_apothic.py", "content_materials.py", "content_energistics.py"):
     exec((AQUI / nome).read_text(encoding="utf-8"))
 
 ORDEM = ["Inicio", "Encruzilhada", "Armazenamento", "Logistica", "Engenheiro", "Latao", "Industria", "Aeronautica",
@@ -45,7 +45,7 @@ ORDEM = ["Inicio", "Encruzilhada", "Armazenamento", "Logistica", "Engenheiro", "
          "LanternasPoder", "MundosLuz", "Cosmos", "Explorador", "Masmorras", "Criaturas", "Cozinha", "Arquiteto",
          "Obra", "Paletas", "Planetas", "Nuclear", "Abismo", "Ferrovia", "Tfmg", "NewAge", "Artilharia", "Oficina", "Comida", "Estrogen", "Gourmet", "Spawners", "Encantamento"]
 assert sorted(ORDEM) == sorted(CAPITULOS), set(ORDEM) ^ set(CAPITULOS)
-ANTIGAS = json.loads((AQUI / "recompensas_antigas.json").read_text())
+ANTIGAS = json.loads((AQUI / "old_rewards.json").read_text())
 TAMANHOS_BANNER = json.loads((AQUI / "banners.json").read_text())
 
 erros = []

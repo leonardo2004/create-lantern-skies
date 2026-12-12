@@ -11,7 +11,7 @@ from pixelfont import SMALL, text_cells
 from gui import lantern_sprite, glow_sprite
 from pcraft import composite
 from helpers import mix, clamp, noise01
-from estilo import CORES, LUZES
+from style import CORES, LUZES
 from en_loader import load
 
 RES = HERE.parent / "core/src/main/resources/assets"

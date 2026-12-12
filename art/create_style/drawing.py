@@ -5,7 +5,7 @@ ten tones, so the grain, chips and gradients of the original stay), and Create's
 highlight under each mortar line and a shadow above it, a bevelled casing frame on panels, and metal fittings with an
 edge bevel, corner rivets and a dark outline where they meet the stone."""
 from PIL import Image
-from paleta import RAMPAS, lum, sat_quente
+from palette import RAMPAS, lum, sat_quente
 
 
 def fina(nome, n=10):

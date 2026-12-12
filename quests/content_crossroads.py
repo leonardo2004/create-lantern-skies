@@ -1,6 +1,6 @@
 # Crossroads: bridges between mods. Added in Lantern Skies 1.0.
 # Every bridge depends only on quests that already existed, so a world that finished them sees the bridge
-# unlocked right away. Existing quests get no new requirements. English texts: en/25_Encruzilhada.txt.
+# unlocked right away. Existing quests get no new requirements. English texts: en/25_Crossroads.txt.
 # Each prerequisite appears only once as a link in this chapter, otherwise FTB Quests crosses the lines.
 
 C("Encruzilhada", "Comeco", "Crossroads", "waystones:warp_stone")

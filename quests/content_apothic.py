@@ -1,5 +1,5 @@
 # Apothic Spawners + ApotSpawner Nexus, Apothic Enchanting, and the 1.0.4 additions to older chapters.
-# Texts in en/37_Spawners.txt, en/38_Encantamento.txt and the chapter files of the older chapters.
+# Texts in en/37_Spawners.txt, en/38_Enchanting.txt and the chapter files of the older chapters.
 C("Spawners", "Mundo", "Spawners", "minecraft:spawner")
 Q("sp_guia", 0, 0, "Spawners", "minecraft:spawner", "check", "", [], "xp:5", tamanho=1.8, forma="hexagon")
 Q("sp_capturar", 2, -1.5, "Take It Home", "minecraft:spawner", "minecraft:spawner", "sp_guia", [], "xp:20", tamanho=1.4)

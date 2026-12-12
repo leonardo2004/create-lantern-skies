@@ -1,6 +1,6 @@
 # Quests of the mods added after the first book: Cosmonautics rocket tutorial, Planetary Expansion,
 # Create: Nuclear and Create: Deep Seas. Only structure lives here (positions, tasks, dependencies, rewards);
-# every text shown in game is in en/17_Cosmos.txt (rocket) and en/26..28_*.txt. Runs after conteudo_rotas.py.
+# every text shown in game is in en/17_Cosmos.txt (rocket) and en/26..28_*.txt. Runs after content_routes.py.
 # Existing quests are never touched: new ones only depend on them.
 
 # ====================================================================== COSMOS: YOUR FIRST ROCKET
