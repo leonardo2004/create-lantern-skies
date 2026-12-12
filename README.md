@@ -2,7 +2,7 @@
 
 A NeoForge 1.21.1 modpack where engineering, magic and exploration lead to the Lantern Corps: an 847-quest book,
 Create with space travel, Applied Energistics tied into Create, and Tinkers-style smithing.
-Download: [CurseForge](https://www.curseforge.com/minecraft/modpacks/create-lantern-skies).
+Download: search for "Create Lantern Skies" on CurseForge.
 
 This repository holds how the pack is made, not the mods themselves (they come from CurseForge through the manifest).
 
