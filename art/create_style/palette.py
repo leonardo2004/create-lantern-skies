@@ -17,6 +17,10 @@ RAMPAS = {
     "vidro": hexes("1d2a33", "33505c", "5b8594", "9cc4cc", "d8eef0"),
     "lava": hexes("8c2a12", "c4481a", "eb7424", "fba93c", "ffd86a", "fff2b0"),
     "azul_tela": hexes("12303a", "1f5866", "3c8f9c", "7fd0d6", "c6f4f2"),
+    "andesito_cr": hexes("2d2f2d", "43463f", "5e635b", "7a8077", "979f93"),  # darker casing, like Create Energistics machines
+    "nether": hexes("574f47", "786e62", "988d7d", "b8ad9b", "d6ccb9", "ede5d4"),  # nether quartz: warm cream
+    "quartzo": hexes("4d5961", "6d7b85", "8d9ca7", "aebcc5", "ccd8de", "e9f0f3"),  # certus quartz: pale cool stone
+    "fluix": hexes("231a30", "3b2b52", "58427a", "77599f", "9c80c3"),  # fluix and purple glow
 }
 
 
