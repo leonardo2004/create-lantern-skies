@@ -20,7 +20,7 @@ CORES = {
     "Lanternas": "#4CF07A", "LanternasPoder": "#FFDB4D", "MundosLuz": "#F274D2",
     "Cosmos": "#7FA8FF",
     "Explorador": "#8EE07A", "Masmorras": "#FF6B6B", "Criaturas": "#FFA66B", "Cozinha": "#FFC25C",
-    "Arquiteto": "#6FD6E6", "Obra": "#F2C566", "Paletas": "#FF9BBB",
+    "Arquiteto": "#6FD6E6", "Obra": "#F2C566",
     "Planetas": "#E8825A", "Nuclear": "#B8E65A", "Abismo": "#3AB7C9",
     "Ferrovia": "#D9A05B", "Tfmg": "#E2C24A", "NewAge": "#5AD6FF", "Artilharia": "#C9625A", "Oficina": "#8FE3C8",
     "Comida": "#FFB86B", "Estrogen": "#FF9ECF", "Gourmet": "#FFD27F", "Spawners": "#9AA6B8", "Encantamento": "#B38CFF", "Materiais": "#C9A66B",

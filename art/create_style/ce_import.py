@@ -95,6 +95,9 @@ def main():
         if "--verificar" in sys.argv or not LISTA.exists():
             LISTA.write_text(json.dumps(sorted(incompativeis(z)), indent=1))
         fora = set(json.loads(LISTA.read_text()))
+        import ae2  # blocks whose faces would mix Create Energistics art with our recolour are recoloured whole
+        with zipfile.ZipFile(AE2) as ae:
+            fora |= ae2.misturados(ae, z, fora)
         for nome in z.namelist():
             if not nome.startswith("assets/ae2/") or nome.endswith("/"):
                 continue

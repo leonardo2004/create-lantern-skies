@@ -80,7 +80,7 @@ S Past that hill there is something nobody has described yet.
 @inicio_tour_construcao | Path: Building
 S An empty world is a plot waiting for a project.
 - Furniture, roofs, windows, bridges and decoration blocks, plus ready-made shapes, mirroring, randomizers and hologram blueprints.
-- Where to read: the Master Builders group. The Block Palettes tab suggests easy combinations.
+- Where to read: the Master Builders group.
 @inicio_tour_armazenamento | Base: Storage
 S Explore a lot and you will pile up a lot.
 - Every path gathers heaps of stuff. There are four answers: backpacks, upgraded chests, drawers and searchable networks. Create and Ars Nouveau also have logistics of their own.

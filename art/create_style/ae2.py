@@ -73,8 +73,79 @@ def estilo(nome):
     return dict(base="andesito_cr", acento="latao", outros=[(azul, "azul_tela"), (roxo, "fluix")])
 
 
+def modelo_json(nome, ae, ce):
+    """the model AE2 will actually use here: Create Energistics' when it ships one, else AE2's own"""
+    for z in (ce, ae):
+        if nome in z.namelist():
+            try:
+                return json.loads(z.read(nome))
+            except ValueError:
+                return {}
+    return {}
+
+
+def texturas_do_modelo(ref, ae, ce, fundo=0):
+    """every ae2 texture a model reaches through its parent chain"""
+    if fundo > 6 or not ref.startswith("ae2:"):
+        return set()
+    dados = modelo_json(f"assets/ae2/models/{ref[4:]}.json", ae, ce)
+    achadas = {f"{PRE}{v[4:]}.png" for v in dados.get("textures", {}).values() if isinstance(v, str) and v.startswith("ae2:")}
+    achadas |= texturas_do_modelo(dados.get("parent", ""), ae, ce, fundo + 1)
+    return achadas
+
+
+def misturados(ae, ce, inc):
+    """Create Energistics textures that share a block with a texture we recolour ourselves. Faces of one block must come from
+    one source, or the top and the sides read as two different materials; those CE textures are recoloured from AE2's own
+    art instead. Blocks are linked through shared textures, so a whole family converts together."""
+    a = {n for n in ae.namelist() if n.startswith(PRE) and n.endswith(".png")}
+    c = {n for n in ce.namelist() if n.startswith(PRE) and n.endswith(".png")}
+    do_ce = (a & c) - inc
+    nossas = {n for n in a if n not in do_ce and not MANTER.search(n)}
+    pai = {}
+
+    def raiz(x):
+        while pai.setdefault(x, x) != x:
+            pai[x] = pai[pai[x]]
+            x = pai[x]
+        return x
+
+    for nome in ae.namelist():
+        if not (nome.startswith("assets/ae2/blockstates/") and nome.endswith(".json")):
+            continue
+        dados = modelo_json(nome, ae, ce)
+        refs = set()
+
+        def varrer(o):
+            if isinstance(o, dict):
+                if isinstance(o.get("model"), str):
+                    refs.add(o["model"])
+                for v in o.values():
+                    varrer(v)
+            elif isinstance(o, list):
+                for v in o:
+                    varrer(v)
+
+        varrer(dados)
+        tex = set()
+        for r in refs:
+            tex |= texturas_do_modelo(r, ae, ce)
+        tex = {t for t in tex if t in do_ce or t in nossas}
+        for t in tex:
+            pai[raiz(t)] = raiz(next(iter(tex)))
+    grupos = {}
+    for t in list(pai):
+        grupos.setdefault(raiz(t), set()).add(t)
+    converter = set()
+    for g in grupos.values():
+        if g & do_ce and g & nossas:
+            converter |= g & do_ce
+    return converter
+
+
 def alvos(ae, ce):
     inc = set(json.loads(LISTA.read_text()))
+    inc |= misturados(ae, ce, inc)
     a = {n for n in ae.namelist() if n.startswith(PRE) and n.endswith(".png")}
     c = {n for n in ce.namelist() if n.startswith(PRE) and n.endswith(".png")}
     return sorted(n for n in (a - ((a & c) - inc)) if not MANTER.search(n))

@@ -43,7 +43,7 @@ for nome in ("content_magic_world.py", "content_technology.py", "content_lantern
 ORDEM = ["Inicio", "Encruzilhada", "Armazenamento", "Logistica", "Engenheiro", "Latao", "Industria", "Aeronautica",
          "Oritech", "OritechAvancado", "Energistics", "Ferreiro", "Materiais", "Arcanista", "Ferro", "Thaum", "ThaumArtes", "Lanternas",
          "LanternasPoder", "MundosLuz", "Cosmos", "Explorador", "Masmorras", "Criaturas", "Cozinha", "Arquiteto",
-         "Obra", "Paletas", "Planetas", "Nuclear", "Abismo", "Ferrovia", "Tfmg", "NewAge", "Artilharia", "Oficina", "Comida", "Estrogen", "Gourmet", "Spawners", "Encantamento"]
+         "Obra", "Planetas", "Nuclear", "Abismo", "Ferrovia", "Tfmg", "NewAge", "Artilharia", "Oficina", "Comida", "Estrogen", "Gourmet", "Spawners", "Encantamento"]
 assert sorted(ORDEM) == sorted(CAPITULOS), set(ORDEM) ^ set(CAPITULOS)
 ANTIGAS = json.loads((AQUI / "old_rewards.json").read_text())
 TAMANHOS_BANNER = json.loads((AQUI / "banners.json").read_text())

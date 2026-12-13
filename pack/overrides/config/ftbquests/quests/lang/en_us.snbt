@@ -149,7 +149,7 @@
 		"&7&oAn empty world is a plot waiting for a project.&r"
 		""
 		"Furniture, roofs, windows, bridges and decoration blocks, plus ready-made shapes, mirroring, randomizers and hologram blueprints."
-		"Where to read: the Master Builders group. The Block Palettes tab suggests easy combinations."
+		"Where to read: the Master Builders group."
 	]
 	"quest.3939A574B0DB9FB4.title": "Base: Storage"
 	"quest.3939A574B0DB9FB4.quest_desc": [
@@ -5373,140 +5373,6 @@
 		""
 		"Goal of your choice: complete any 4 of the 7 quests connected here."
 		"Master the tools that best suit your way of building."
-	]
-	"chapter.6AD802BCE2CBD5FD.title": "&#FF9BBBBlock Palettes"
-	"quest.055D5EB5BAB9A3BF.title": "How to Use a Palette"
-	"quest.055D5EB5BAB9A3BF.quest_desc": [
-		"&7&oBefore the first block, choose your colors.&r"
-		""
-		"Each quest is a ready-made suggestion with easy blocks. Do them in any order, or just look them up."
-		"A simple rule: about 60% main block, 30% secondary and 10% detail. The frame is usually darker than the wall, and the roof is the most striking part."
-		"For texture, mix similar blocks with the randomizer (see Building Tools)."
-		"The tasks ask for a small sample of each block. The items are not consumed."
-	]
-	"quest.766BE158443D7169.title": "Rustic Cabin"
-	"quest.766BE158443D7169.quest_desc": [
-		"&7&oSmoke from the chimney and the smell of fresh-cut wood.&r"
-		""
-		"Colors: brown and gray."
-		"Wall: oak planks. Frame and corners: spruce logs. Base: cobblestone. Roof: spruce stairs."
-		"Where to get it: wood from forests and taiga; cobblestone from any mine."
-		"Texture: cobblestone mixed with andesite and a little mossy cobblestone at the base."
-	]
-	"quest.529C778A8F127C80.title": "Medieval Village"
-	"quest.529C778A8F127C80.quest_desc": [
-		"&7&oExposed beams and stone streets.&r"
-		""
-		"Colors: white, gray and dark wood."
-		"Ground floor: stone bricks. Upper floor: white wool as plaster. Beams: dark oak logs. Foundation: cobblestone."
-		"Where to get it: dark oak comes from the dark forest; wool comes from sheep."
-		"Texture: stone bricks with a few cracked and mossy ones."
-	]
-	"quest.28C947FCC2B88618.title": "Desert Oasis"
-	"quest.28C947FCC2B88618.quest_desc": [
-		"&7&oPale walls that keep the shade.&r"
-		""
-		"Colors: sand, cream and orange."
-		"Wall: smooth sandstone. Bands: cut sandstone. Doors and beams: acacia. Detail: orange terracotta."
-		"Where to get it: sand in the desert, acacia in the savanna, clay in rivers; dye the terracotta."
-		"Texture: smooth sandstone with plain sandstone."
-	]
-	"quest.6CCBDA9FAA0530FF.title": "Nordic Lodge"
-	"quest.6CCBDA9FAA0530FF.quest_desc": [
-		"&7&oIt snows outside; inside, there is a fire.&r"
-		""
-		"Colors: white, cold blue and spruce."
-		"Beams: stripped spruce. Wall: spruce planks. Base: smelted stone. Touches of snow on the roof."
-		"Where to get it: taiga and snowy biomes; stone comes out of the furnace."
-		"Texture: stone with andesite."
-	]
-	"quest.5030ADB286DE2DD4.title": "Mediterranean Coast"
-	"quest.5030ADB286DE2DD4.quest_desc": [
-		"&7&oWhite in the sun and the blue of the sea.&r"
-		""
-		"Colors: white, blue and terracotta."
-		"Wall: white concrete. Doors and windows: blue terracotta. Roof: bricks. Floor: oak."
-		"Where to get it: concrete takes sand, gravel and dye, and hardens in water; bricks come from clay."
-		"Texture: white concrete with a bit of calcite, if you find any."
-	]
-	"quest.58BEC1CA7A801DED.title": "Forest Burrow"
-	"quest.58BEC1CA7A801DED.quest_desc": [
-		"&7&oA house that seems to have sprouted right there.&r"
-		""
-		"Colors: moss green and dark brown."
-		"Base and low walls: mossy cobblestone. Wall: dark oak. Pillars: oak logs. Garden: moss block."
-		"Where to get it: cobblestone with vines or moss; moss blocks appear in lush caves or from the wandering trader."
-		"Texture: plain and mossy cobblestone in patches."
-	]
-	"quest.0CD442F4A343C2C6.title": "Hall of the Deep"
-	"quest.0CD442F4A343C2C6.quest_desc": [
-		"&7&oA hall worthy of those who live under the mountain.&r"
-		""
-		"Colors: dark gray."
-		"Wall: deepslate bricks. Columns: polished deepslate. Roof and floor: deepslate tiles. Warmth: dark oak."
-		"Where to get it: deepslate is plentiful at the bottom of the world."
-		"Texture: plain and cracked bricks."
-	]
-	"quest.7AF3A64213861BB2.title": "Modern House"
-	"quest.7AF3A64213861BB2.quest_desc": [
-		"&7&oStraight lines, plenty of light.&r"
-		""
-		"Colors: white, graphite and glass."
-		"Volumes: white concrete. Contrast: gray concrete. Large openings: glass. Floor and deck: birch."
-		"Where to get it: sand, gravel and dye; birch in birch forests."
-		"Texture: keep it smooth: here, less mixing is better."
-	]
-	"quest.1F3443BCAFA9B259.title": "Industrial Factory"
-	"quest.1F3443BCAFA9B259.quest_desc": [
-		"&7&oBrick, iron and the noise of cogwheels.&r"
-		""
-		"Colors: brick, metal and stone."
-		"Wall: bricks. Base and corners: polished andesite. Windows: iron bars. Beams: stripped dark oak."
-		"Where to get it: clay for bricks; andesite is common underground."
-		"Texture: bricks with a little polished granite. It goes very well with Create."
-	]
-	"quest.70DCEEB4AF5CF634.title": "Autumn House"
-	"quest.70DCEEB4AF5CF634.quest_desc": [
-		"&7&oThe colors of an afternoon of fallen leaves.&r"
-		""
-		"Colors: terracotta, amber and mud."
-		"Wall: mud bricks. Plaster: packed mud. Frame: spruce. Roof: orange terracotta."
-		"Where to get it: mud: use a water bottle on dirt; pack it with wheat."
-		"Texture: mud bricks with packed mud."
-	]
-	"quest.1881EF8C17578D66.title": "Eastern Pavilion"
-	"quest.1881EF8C17578D66.quest_desc": [
-		"&7&oSilence, water and wood.&r"
-		""
-		"Colors: light, dark and red."
-		"Panels: birch. Structure: dark oak logs. Roof or gate: red terracotta. Garden: gravel."
-		"Where to get it: birch and dark oak; clay and red dye from flowers."
-		"Texture: gravel with loose stones in the garden."
-	]
-	"quest.4E00CD238AC05D93.title": "Storybook Chalet"
-	"quest.4E00CD238AC05D93.quest_desc": [
-		"&7&oIt looks as if it came out of a storybook.&r"
-		""
-		"Colors: white, soft pink and light wood."
-		"Wall: polished diorite. Roof: pink terracotta. Doors: oak. Details: stripped birch."
-		"Where to get it: diorite is common underground; pink dye comes from flowers."
-		"Texture: polished diorite with a little white wool."
-	]
-	"quest.0381E8E85A2DA95A.title": "Blackstone Fort"
-	"quest.0381E8E85A2DA95A.quest_desc": [
-		"&7&oDark walls that do not ask for permission.&r"
-		""
-		"Colors: black with warm touches."
-		"Wall: blackstone bricks. Base: blackstone. Columns: smooth basalt. Accent: crimson wood."
-		"Where to get it: it takes a trip to the Nether; it is the only palette that does."
-		"Texture: blackstone with cracked bricks."
-	]
-	"quest.756231BD0BBA1B2B.title": "Artist's Eye"
-	"quest.756231BD0BBA1B2B.quest_desc": [
-		"&7&oYour eyes have learned to match.&r"
-		""
-		"Goal of your choice: complete any 3 of the 13 quests connected here."
-		"Try three different styles."
 	]
 	"chapter.2284C8ED5A8ED28E.title": "&#E8825APlanetary Expansion"
 	"quest.0E767649FB6E6903.title": "A Sky Full of Worlds"
