@@ -20,6 +20,8 @@ RAMPAS = {
     "andesito_cr": hexes("2d2f2d", "43463f", "5e635b", "7a8077", "979f93"),  # darker casing, like Create Energistics machines
     "nether": hexes("574f47", "786e62", "988d7d", "b8ad9b", "d6ccb9", "ede5d4"),  # nether quartz: warm cream
     "quartzo": hexes("4d5961", "6d7b85", "8d9ca7", "aebcc5", "ccd8de", "e9f0f3"),  # certus quartz: pale cool stone
+    "certus": hexes("34506a", "4e728f", "6f95b4", "94b8d2", "b9d6e8", "e1f0f8"),  # certus quartz: restrained ice blue, still not vanilla quartz
+    "certus_carregado": hexes("3a5a78", "5a86a8", "83b2d2", "ade0f0", "d2f4fb", "f4fdff"),  # charged: lighter, a touch cyan
     "fluix": hexes("231a30", "3b2b52", "58427a", "77599f", "9c80c3"),  # fluix and purple glow
 }
 

@@ -68,7 +68,8 @@ def estilo(nome):
         return dict(base="fluix", acento="latao")
     if fam == "quartzo":
         acento = "madeira" if p.startswith("item/") and FERRAMENTA.search(p) else "latao"
-        return dict(base="nether" if "nether" in p else "quartzo", acento=acento)
+        base = "nether" if "nether" in p else ("certus_carregado" if "charged" in p else "certus")
+        return dict(base=base, acento=acento)
     return dict(base="andesito_cr", acento="latao", outros=[(azul, "azul_tela"), (roxo, "fluix")])
 
 
