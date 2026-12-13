@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lantern Skies Create-style textures for Tinkers (Modern Foundry) and Oritech -> art/create_style/out/assets/...
+"""Lantern Skies Create-style textures for Tinkers (Modern Foundry) and Oritech -> lantern-skies-create-style/packs/{tinkers,oritech}/assets/...
 (create_style.py in core/ puts them in the Core's built-in pack).
 
 Tinkers smeltery and foundry: the central pieces are redrawn (drawing.compose: Create-like bricks or panels, copper on
@@ -24,7 +24,7 @@ import pack  # noqa: E402
 from palette import RAMPAS, restyle, lum  # noqa: E402
 from drawing import compor, e_vidro, e_lava, e_roxo  # noqa: E402
 
-OUT = AQUI / "out"
+PACKS = AQUI.parent.parent.parent / "lantern-skies-create-style/packs"
 
 # ---------------------------------------------------------------- Tinkers
 FUNDO = {  # texture (without .png) -> background of the redraw
@@ -210,9 +210,9 @@ def variantes(z, nomes, saida):
 
 
 def main():
-    shutil.rmtree(OUT, ignore_errors=True)
-    OUT.mkdir()
-    print(f"create style: {tinkers(OUT)} Tinkers textures, {oritech(OUT)} Oritech textures -> {OUT}")
+    for pack, ns in (("tinkers", "modernfoundry"), ("oritech", "oritech")):
+        shutil.rmtree(PACKS / pack / "assets" / ns, ignore_errors=True)
+    print(f"create style: {tinkers(PACKS / 'tinkers')} Tinkers textures, {oritech(PACKS / 'oritech')} Oritech textures -> {PACKS}")
 
 
 if __name__ == "__main__":

@@ -25,7 +25,7 @@ RAIZ = AQUI.parent.parent
 AE2 = RAIZ / "thirdparty/appliedenergistics2-19.2.20.jar"
 CE = RAIZ / "art/source/create-energistics-1.1.2-mc1.20.4.zip"
 LISTA = AQUI / "ae2_incompatible.json"
-SAIDA = RAIZ.parent / "lantern-skies-ae2-style"  # a separate resource pack: AE2 art is CC BY-NC-SA, the Core is MIT
+SAIDA = RAIZ.parent / "lantern-skies-create-style/packs/ae2"  # AE2 art is CC BY-NC-SA, so it lives in its own pack, never in the MIT Core
 PRE = "assets/ae2/textures/"
 
 MANTER = re.compile(r"(/guis?/|/patchouli/|/particle/|/entity/|/debug/|/unused/|/part/cable/|light|_led|glow|channels|color|tint|mask"

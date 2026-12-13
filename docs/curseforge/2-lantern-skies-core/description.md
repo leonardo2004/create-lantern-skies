@@ -31,7 +31,8 @@ gives a modifier slot and a stat bonus. Tools level up to 50, and the levels aft
 modifier also speeds up tool experience. The MIT licence is
 inside the jar, in META-INF/licenses. It needs Modern Foundry.
 
-**Create Style resource pack.** Built in and always on: Applied Energistics 2, the Tinkers smeltery and foundry and
-Oritech's machines in Create's look. The AE2 textures are
-[Create Energistics by Halex](https://modrinth.com/resourcepack/create-energistics) (MIT), updated for AE2 19; the
-credits and licence are in the jar, in resourcepacks/create_style/CREDITS.txt. Nothing in it is copied from Create.
+**Create Style resource packs (optional, separate downloads).** Applied Energistics 2, the Tinkers smeltery and foundry and
+Oritech's machines in Create's look, as three independent packs: *AE2 Create Style* (CC BY-NC-SA 3.0, built on AE2 art and on
+[Create Energistics by Halex](https://modrinth.com/resourcepack/create-energistics), MIT), *Tinkers Create Style* (MIT) and
+*Oritech Create Style* (CC0). Put the zips in `resourcepacks/` and this mod switches them on by itself; without them nothing
+changes. This jar contains none of that art. Nothing in the packs is copied from Create.
