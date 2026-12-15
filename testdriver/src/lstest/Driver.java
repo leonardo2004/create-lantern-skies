@@ -156,6 +156,12 @@ public final class Driver {
                 screen.mouseScrolled(x, y, 0, Double.parseDouble(a[3]));
             }
             case "key" -> screen.keyPressed(Integer.parseInt(a[1]), 0, 0);
+            case "gamekey" -> {  // gamekey <glfw>: press and release a key as the game sees it, no screen needed
+                long w = mc.getWindow().getWindow();
+                int k = Integer.parseInt(a[1]);
+                mc.keyboardHandler.keyPress(w, k, 0, 1, 0);
+                mc.keyboardHandler.keyPress(w, k, 0, 0, 0);
+            }
             case "close" -> {
                 if (screen != null) screen.onClose();
             }
