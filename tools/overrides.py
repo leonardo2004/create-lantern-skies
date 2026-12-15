@@ -131,6 +131,13 @@ def tweaks():
     text, n = re.subn(r"(?m)^(\s*)deedWorths = \[\]$", rf"\1deedWorths = [{lista}]", text)
     assert n == 1, "createlanterns-server.toml: deedWorths not found"
     path.write_text(text, encoding="utf-8")
+    # Spawners were too strong (a captured spawner plus the ApotSpawner Nexus is an item farm with no killing room): Carry On
+    # cannot move them (Silk Touch is the only way, and now costs 1000 durability, see extra-config/apothic_spawners.cfg), and the
+    # Nexus wears its tool 10 times faster (extra-config/apotspawner-server.toml)
+    path = OUT / "config/carryon-common.toml"
+    text, n = re.subn(r'forbiddenTiles = \["', 'forbiddenTiles = ["minecraft:spawner", "minecraft:trial_spawner", "', path.read_text(encoding="utf-8"), count=1)
+    assert n == 1, "carryon-common.toml: forbiddenTiles not found"
+    path.write_text(text, encoding="utf-8")
     # ModernFix: drop Mixin's class metadata once launch finishes (less RAM on client and server)
     path = OUT / "config/modernfix-mixins.properties"
     lines = [l for l in path.read_text(encoding="utf-8").splitlines() if not l.startswith("mixin.perf.clear_mixin_classinfo=")]

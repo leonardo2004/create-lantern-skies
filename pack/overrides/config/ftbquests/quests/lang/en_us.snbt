@@ -6555,7 +6555,8 @@
 	"quest.3C074EE70874DB77.quest_desc": [
 		"&7&oThe dungeon's heart fits in your backpack.&r"
 		""
-		"Break a spawner with a Silk Touch tool to keep it. It costs a lot of the tool's durability."
+		"Break a spawner with a Silk Touch tool to keep it. It costs 1000 durability, so bring a tough tool."
+		"&cWarning:&r Carry On cannot pick up spawners in this pack; Silk Touch is the only way to move one."
 		"&aTip:&r the Capturing enchantment makes mobs drop their spawn eggs, so you can change what a spawner spawns."
 	]
 	"quest.5DC76C4B24A319E9.title": "Spawner Modifiers"
@@ -6594,7 +6595,8 @@
 	"quest.530C8481EBAD662E.quest_desc": [
 		"&7&oGive the spawner a weapon.&r"
 		""
-		"Apply it to unlock the tool slot. The stored tool counts as the killer: Looting works and the tool loses durability."
+		"Apply it to unlock the tool slot. The stored tool counts as the killer: Looting works and the tool loses 10 durability for every mob processed."
+		"&aTip:&r at that rate the tool wears down quickly, so pick one you can repair."
 	]
 	"quest.7BA89BFE46378B24.title": "A Blade That Learns"
 	"quest.7BA89BFE46378B24.quest_desc": [

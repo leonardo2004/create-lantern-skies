@@ -1,0 +1,21 @@
+[interaction]
+	#Allows an unlocked spawner menu to open while the player is holding a non-upgrade item.
+	allowMenuWithHeldItem = true
+
+[virtualKilling]
+	#Master switch for virtual mob killing. Per-spawner settings still apply when enabled.
+	enabled = true
+	#Durability consumed from the installed virtual tool for each processed mob. Set to 0 to disable tool damage.
+	# Default: 1
+	# Range: 0 ~ 1024
+	toolDurabilityCostPerMob = 10
+
+[automation]
+	#Exposes stored drops to hoppers and item pipes through NeoForge's item capability.
+	enableItemExtraction = true
+	#Exposes stored XP to fluid pipes through NeoForge's fluid capability.
+	enableFluidExtraction = true
+
+[security]
+	#Restricts spawner menus, settings, and upgrades to the owner and players trusted by the owner.
+	enabled = true

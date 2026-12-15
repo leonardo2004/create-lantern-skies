@@ -5,7 +5,8 @@ S A cage of fire that never runs out of monsters, and now you can tame it.
 - ApotSpawner Nexus turns a spawner into a farm that needs no killing room: drops and experience go straight into its storage.
 @sp_capturar | Take It Home
 S The dungeon's heart fits in your backpack.
-- Break a spawner with a Silk Touch tool to keep it. It costs a lot of the tool's durability.
+- Break a spawner with a Silk Touch tool to keep it. It costs 1000 durability, so bring a tough tool.
+- Warning: Carry On cannot pick up spawners in this pack; Silk Touch is the only way to move one.
 - Tip: the Capturing enchantment makes mobs drop their spawn eggs, so you can change what a spawner spawns.
 @sp_modificar | Spawner Modifiers
 S Each item teaches the cage a new rule.
@@ -29,7 +30,8 @@ S No mobs, no lag, all the loot.
 - Tip: mobs processed this way cannot be melted in the smeltery, but their drops can: phantom membranes, ghast tears, shulker shells, turtle scutes, glow ink sacs and pufferfish melt into potions, raw meat into meat soup and rotten flesh into a little molten iron.
 @sp_ferramenta | Tool Upgrade
 S Give the spawner a weapon.
-- Apply it to unlock the tool slot. The stored tool counts as the killer: Looting works and the tool loses durability.
+- Apply it to unlock the tool slot. The stored tool counts as the killer: Looting works and the tool loses 10 durability for every mob processed.
+- Tip: at that rate the tool wears down quickly, so pick one you can repair.
 @sp_tinkers | A Blade That Learns
 S Even a weapon that never leaves its slot grows wiser.
 - A Tinkers' weapon in the Nexus tool slot earns experience for every mob processed, just as if you had killed it.
