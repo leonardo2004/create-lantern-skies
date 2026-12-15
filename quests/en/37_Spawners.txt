@@ -5,7 +5,7 @@ S A cage of fire that never runs out of monsters, and now you can tame it.
 - ApotSpawner Nexus turns a spawner into a farm that needs no killing room: drops and experience go straight into its storage.
 @sp_capturar | Take It Home
 S The dungeon's heart fits in your backpack.
-- Break a spawner with a Silk Touch tool to keep it. It costs 1000 durability, so bring a tough tool.
+- Break a spawner with a Silk Touch tool to keep it. It costs 1000 durability: a netherite pickaxe survives it, a weaker tool breaks.
 - Warning: Carry On cannot pick up spawners in this pack; Silk Touch is the only way to move one.
 - Tip: the Capturing enchantment makes mobs drop their spawn eggs, so you can change what a spawner spawns.
 @sp_modificar | Spawner Modifiers

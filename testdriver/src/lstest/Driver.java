@@ -41,6 +41,8 @@ public final class Driver {
     private int holdTicks;
     private final java.util.List<net.minecraft.client.KeyMapping> held = new java.util.ArrayList<>();
     private int waited;
+    private net.minecraft.core.BlockPos digPos;
+    private int digTicks;
     private int poll;
 
     public Driver() {
@@ -74,6 +76,15 @@ public final class Driver {
         if (holdTicks > 0 && --holdTicks == 0) {
             for (net.minecraft.client.KeyMapping k : held) k.setDown(false);
             held.clear();
+        }
+        if (digPos != null) {
+            Minecraft mc = Minecraft.getInstance();
+            if (mc.level == null || mc.player == null || --digTicks <= 0 || mc.level.getBlockState(digPos).isAir()) {
+                log("dig finished air=" + (mc.level != null && mc.level.getBlockState(digPos).isAir()) + " ticksLeft=" + digTicks);
+                digPos = null;
+            } else {
+                mc.gameMode.continueDestroyBlock(digPos, net.minecraft.core.Direction.NORTH);
+            }
         }
         if (sleep > 0) {
             sleep--;
@@ -156,12 +167,12 @@ public final class Driver {
                 log("creating world " + a[1]);
             }
             case "cmd" -> mc.player.connection.sendCommand(line.substring(4));
-            case "hold" -> {  // hold <forward|back|left|right|jump|sneak|sprint>[,...] <ticks>
+            case "hold" -> {  // hold <forward|back|left|right|jump|sneak|attack|sprint>[,...] <ticks>
                 var o = mc.options;
                 for (String k : a[1].split(",")) {
                     var km = switch (k) {
                         case "forward" -> o.keyUp; case "back" -> o.keyDown; case "left" -> o.keyLeft; case "right" -> o.keyRight;
-                        case "jump" -> o.keyJump; case "sneak" -> o.keyShift; default -> o.keySprint;
+                        case "jump" -> o.keyJump; case "sneak" -> o.keyShift; case "attack" -> o.keyAttack; default -> o.keySprint;
                     };
                     km.setDown(true);
                     held.add(km);
@@ -185,6 +196,16 @@ public final class Driver {
                 var face = net.minecraft.core.Direction.byName(a[4]);
                 var hit = new net.minecraft.world.phys.BlockHitResult(net.minecraft.world.phys.Vec3.atCenterOf(pos).relative(face, 0.5), face, pos, false);
                 log("useon " + mc.gameMode.useItemOn(mc.player, net.minecraft.world.InteractionHand.MAIN_HAND, hit));
+            }
+            case "dig" -> {  // dig x y z [ticks]: break that block with the held tool, through the client game mode
+                digPos = new net.minecraft.core.BlockPos(Integer.parseInt(a[1]), Integer.parseInt(a[2]), Integer.parseInt(a[3]));
+                digTicks = a.length > 4 ? Integer.parseInt(a[4]) : 400;
+                log("dig start " + mc.gameMode.startDestroyBlock(digPos, net.minecraft.core.Direction.NORTH));
+            }
+            case "carrykey" -> {  // carrykey true|false: holds Carry On's key down (reflection, the mod is not a build dependency)
+                var key = (net.minecraft.client.KeyMapping) Class.forName("tschipp.carryon.client.keybinds.CarryOnKeybinds").getField("carryKey").get(null);
+                key.setDown(Boolean.parseBoolean(a[1]));
+                log("carrykey " + a[1] + " isDown=" + key.isDown());
             }
             case "use" -> mc.gameMode.useItem(mc.player, net.minecraft.world.InteractionHand.MAIN_HAND);
             case "slot" -> mc.player.getInventory().selected = Integer.parseInt(a[1]);

@@ -6555,7 +6555,7 @@
 	"quest.3C074EE70874DB77.quest_desc": [
 		"&7&oThe dungeon's heart fits in your backpack.&r"
 		""
-		"Break a spawner with a Silk Touch tool to keep it. It costs 1000 durability, so bring a tough tool."
+		"Break a spawner with a Silk Touch tool to keep it. It costs 1000 durability: a netherite pickaxe survives it, a weaker tool breaks."
 		"&cWarning:&r Carry On cannot pick up spawners in this pack; Silk Touch is the only way to move one."
 		"&aTip:&r the Capturing enchantment makes mobs drop their spawn eggs, so you can change what a spawner spawns."
 	]
