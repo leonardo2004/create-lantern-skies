@@ -6555,7 +6555,8 @@
 	"quest.3C074EE70874DB77.quest_desc": [
 		"&7&oThe dungeon's heart fits in your backpack.&r"
 		""
-		"Break a spawner with a Silk Touch tool to keep it. It costs 1000 durability: a netherite pickaxe survives it, a weaker tool breaks."
+		"Break a spawner with a Silk Touch tool to keep it. It costs 1000 durability: a netherite pickaxe survives it. A weaker vanilla tool is destroyed; a Tinkers' tool is only left broken until you repair it."
+		"&aTip:&r a Tinkers' tool needs the Silky modifier for this."
 		"&cWarning:&r Carry On cannot pick up spawners in this pack; Silk Touch is the only way to move one."
 		"&aTip:&r the Capturing enchantment makes mobs drop their spawn eggs, so you can change what a spawner spawns."
 	]
@@ -6566,6 +6567,7 @@
 		"Right-click the spawner with an item to change it: sugar spawns faster, a fermented spider eye spawns more at once, a ghast tear raises the mob limit, a piston widens the area."
 		"Hold quartz in the other hand to undo a change."
 		"&aTip:&r EMI and JEI list every modifier and its limit."
+		"In this pack a spawner never goes faster than one spawn every 5 seconds, and takes at most 8 mobs at a time and 16 nearby."
 	]
 	"quest.7F286B9F2DF49650.title": "No Brains"
 	"quest.7F286B9F2DF49650.quest_desc": [

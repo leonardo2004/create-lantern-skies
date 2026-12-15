@@ -5,7 +5,8 @@ S A cage of fire that never runs out of monsters, and now you can tame it.
 - ApotSpawner Nexus turns a spawner into a farm that needs no killing room: drops and experience go straight into its storage.
 @sp_capturar | Take It Home
 S The dungeon's heart fits in your backpack.
-- Break a spawner with a Silk Touch tool to keep it. It costs 1000 durability: a netherite pickaxe survives it, a weaker tool breaks.
+- Break a spawner with a Silk Touch tool to keep it. It costs 1000 durability: a netherite pickaxe survives it. A weaker vanilla tool is destroyed; a Tinkers' tool is only left broken until you repair it.
+- Tip: a Tinkers' tool needs the Silky modifier for this.
 - Warning: Carry On cannot pick up spawners in this pack; Silk Touch is the only way to move one.
 - Tip: the Capturing enchantment makes mobs drop their spawn eggs, so you can change what a spawner spawns.
 @sp_modificar | Spawner Modifiers
@@ -13,6 +14,7 @@ S Each item teaches the cage a new rule.
 - Right-click the spawner with an item to change it: sugar spawns faster, a fermented spider eye spawns more at once, a ghast tear raises the mob limit, a piston widens the area.
 - Hold quartz in the other hand to undo a change.
 - Tip: EMI and JEI list every modifier and its limit.
+- In this pack a spawner never goes faster than one spawn every 5 seconds, and takes at most 8 mobs at a time and 16 nearby.
 @sp_sem_ia | No Brains
 S Mobs that only stand and wait.
 - Right-click with a chorus fruit: mobs spawn without AI. They do not move, attack or despawn.
