@@ -6,7 +6,21 @@
  },
  "core": {
   "projectID": 1846020,
-  "fileID": 10254441,
-  "sha1": "b6ddbe40c448e3997c32b3dbeff62a43dde5d933"
+  "fileID": 10265435,
+  "sha1": "7e98c61201217768c6ecfe91547a60a4e5782614"
+ },
+ "styles": {
+  "ae2": {
+   "projectID": 1871247,
+   "fileID": 10265549
+  },
+  "tinkers": {
+   "projectID": 1871253,
+   "fileID": 10265590
+  },
+  "oritech": {
+   "projectID": 1871260,
+   "fileID": 10265612
+  }
  }
 }

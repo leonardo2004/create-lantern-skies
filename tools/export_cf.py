@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.dont_write_bytecode = True
 import pack
 
-NAME, VERSION = "Create Lantern Skies", "1.0.8"
+NAME, VERSION = "Create Lantern Skies", "1.0.9"
 MINECRAFT, LOADER = "1.21.1", "neoforge-21.1.267"
 
 
@@ -47,6 +47,9 @@ def main():
             files.append((known[jar.name]["projectID"], known[jar.name]["fileID"]))
         else:
             problems.append(f"{jar.name}: no verified CurseForge id")
+    # the three Create-style resource packs (approved on CurseForge): CurseForge puts them in resourcepacks/ and the Core turns them on
+    for pack_id in own["styles"].values():
+        files.append((pack_id["projectID"], pack_id["fileID"]))
     if problems:
         sys.exit("\n".join(problems))
 
