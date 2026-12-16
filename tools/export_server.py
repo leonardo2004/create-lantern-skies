@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pack
 
-VERSION = "1.0.9"
+VERSION = "1.0.10"
 OUT = pack.ROOT / f"dist/Create-Lantern-Skies-{VERSION}-Server.zip"
 
 # jar name prefixes of mods that only do something on the client (checked against a real dedicated server start)

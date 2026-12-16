@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.dont_write_bytecode = True
 import pack
 
-NAME, VERSION = "Create Lantern Skies", "1.0.9"
+NAME, VERSION = "Create Lantern Skies", "1.0.10"
 MINECRAFT, LOADER = "1.21.1", "neoforge-21.1.267"
 
 
@@ -48,8 +48,10 @@ def main():
         else:
             problems.append(f"{jar.name}: no verified CurseForge id")
     # the three Create-style resource packs (approved on CurseForge): CurseForge puts them in resourcepacks/ and the Core turns them on
+    optional = set()
     for pack_id in own["styles"].values():
         files.append((pack_id["projectID"], pack_id["fileID"]))
+        optional.add(pack_id["projectID"])  # the player can switch these off
     if problems:
         sys.exit("\n".join(problems))
 
@@ -57,7 +59,7 @@ def main():
         "minecraft": {"version": MINECRAFT, "modLoaders": [{"id": LOADER, "primary": True}]},
         "manifestType": "minecraftModpack", "manifestVersion": 1,
         "name": NAME, "version": VERSION, "author": "Create Lantern Skies",
-        "files": [{"projectID": p, "fileID": f, "required": True} for p, f in sorted(files)],
+        "files": [{"projectID": p, "fileID": f, "required": p not in optional} for p, f in sorted(files)],
         "overrides": "overrides",
     }
     assert len({p for p, _ in files}) == len(files), "a project appears twice"
