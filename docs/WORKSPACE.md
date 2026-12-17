@@ -15,6 +15,7 @@ All of them sit side by side in one folder, the *workspace* (any name, for examp
 | `lantern-skies-create-style/` | the three optional Create Style resource packs | none yet (local Git only) |
 | `dist/` | build outputs: `mods/` (our two current jars), `upload/` (what was sent to CurseForge), `releases-github/` | not in Git |
 | `thirdparty/` | the 50 extra mod jars listed in `create-lantern-skies/pack/extra-mods.json` | not in Git (re-downloadable) |
+| `base/` | what the next version is built on: the mods of the last release (without the extra mods and our two jars) and the configs it shipped | not in Git (made by `setup_workspace.py --base`) |
 
 The repositories find each other through symbolic links that Git ignores:
 
@@ -33,9 +34,14 @@ lantern-skies-core/tools         -> ../create-lantern-skies/tools
 
 ### What lives outside the workspace
 
-- **The source instance.** The pack's base mod list (151 jars) and its configs are read from a playtested Prism Launcher
-  instance, `instances/mf fix/minecraft`, never written. `tools/pack.py` points at it. `tools/pack.py: DROPPED` lists the
-  jars of that instance the pack replaces, and `pack/extra-mods.json` lists the mods added on top of it.
+- **The last release, installed in Prism.** `base/` is made from it: install the modpack from CurseForge in Prism (or update
+  that instance to the release) and run `python3 create-lantern-skies/tools/setup_workspace.py --base`. That copies the
+  instance's mods minus the extra ones and our two builds (146 jars at 1.0.11), and takes the configs from `pack/overrides`
+  in Git; the instance is only read, and its version must match `VERSION`. `tools/pack.py` reads `base/`, adds
+  `pack/extra-mods.json` and `dist/mods` on top, and leaves out `tools/pack.py: DROPPED`. Until 1.0.11 the base was the
+  playtested instance `mf fix`; since then every version is built on the one before.
+- **`pack/curseforge-ids.json`** gives the CurseForge project and file of every base jar, checked by sha1. A mod added to
+  the base by hand needs an entry there (or goes into `pack/extra-mods.json`).
 - **Prism Launcher's libraries.** The Core and the test mods compile with plain `javac` against the Minecraft 1.21.1 and
   NeoForge 21.1.267 libraries Prism downloaded, with Prism's bundled Java 21 (`java/java-runtime-delta`).
 - **Create Energistics 1.1.2** (MIT, by Halex, Modrinth) in `create-lantern-skies/art/source/`. Only needed to regenerate the
@@ -46,8 +52,7 @@ lantern-skies-core/tools         -> ../create-lantern-skies/tools
 On the old machine, copy:
 
 1. the whole workspace folder (repositories with any uncommitted work, `dist/`, `thirdparty/`);
-2. the Prism instance folder `~/.local/share/PrismLauncher/instances/mf fix/` (about 540 MB);
-3. optionally the `LanternSkies-Teste` instance (it is rebuilt by `tools/test_instance.py` anyway).
+2. nothing from Prism: the base is remade from the release on CurseForge, and `LanternSkies-Teste` by `tools/test_instance.py`.
 
 On the new machine:
 
@@ -56,21 +61,22 @@ On the new machine:
 2. Put the workspace anywhere. If you only have Git: clone `create-lantern-skies` into an empty workspace folder and run
    `python3 create-lantern-skies/tools/setup_workspace.py --clone --fetch`. That clones the other repositories and downloads the
    extra mods into `thirdparty/`, checked against their sha1. `lantern-skies-create-style` has no remote, so copy that folder.
-3. Copy `mf fix` into Prism's `instances/` and launch it once from Prism, so Prism downloads Minecraft, NeoForge 21.1.267
-   and Java 21. Close the game.
-4. Run `python3 create-lantern-skies/tools/setup_workspace.py` until it prints `All set.`
+3. Install the modpack's current release from CurseForge in Prism and launch it once, so Prism downloads Minecraft, NeoForge
+   21.1.267 and Java 21. Close the game.
+4. Run `python3 create-lantern-skies/tools/setup_workspace.py --base` (it finds the instance by the modpack's CurseForge
+   project; name it if there are several), then without arguments until it prints `All set.`
 
 If Prism or the instance is elsewhere, set the environment variables:
 
 | Variable | Default | Used by |
 |---|---|---|
 | `PRISM` | `~/.local/share/PrismLauncher` | `tools/pack.py`, `core/build.py` and everything built on them |
-| `LS_SOURCE` | `$PRISM/instances/mf fix/minecraft` | `tools/pack.py` (mod list and configs) |
+| `LS_SOURCE` | `<workspace>/base` | `tools/pack.py` (mod list and configs) |
 | `JDK` | `$PRISM/java/java-runtime-delta` | `core/build.py`, the test mods |
 | `CREATELANTERNS` | first `createlanterns-*.jar` in a Prism instance | `core/build.py` |
 
-`dist/mods/` must hold exactly our two jars (the Tinkers fork and the Core). They are copied from the old machine, or rebuilt as
-below. The CurseForge export refuses jars whose sha1 does not match `pack/own-projects.json`, so a rebuilt jar must be
+`dist/mods/` must hold exactly our two jars (the Tinkers fork and the Core). They are copied from the old machine or from the
+release instance's `mods/` (same sha1 as `pack/own-projects.json`), or rebuilt as below. The CurseForge export refuses jars whose sha1 does not match `pack/own-projects.json`, so a rebuilt jar must be
 uploaded to CurseForge and its file ID and sha1 recorded before it can be shipped.
 
 ## Building
@@ -143,7 +149,9 @@ Order matters: the modpack can only reference files CurseForge has already appro
    project, wait for approval. Record the file ID and the jar's sha1 in `pack/own-projects.json`.
 2. **Modpack**: bump `VERSION`, run the commands above, write `docs/curseforge/3-modpack/changelog-<version>.md` and prepend it
    to `docs/curseforge/3-modpack/changelog.md`, upload the CurseForge zip. Server owners also need the new server zip.
-3. **GitHub**: commit and push each repository. Releases with files: `gh release create v<version> --repo leonardo2004/<repo>
+3. **GitHub**: commit and push each repository.
+4. **Next base**: once CurseForge approves the modpack file, update the Prism instance to it, then run
+   `setup_workspace.py --base` so the next version starts from this one. Releases with files: `gh release create v<version> --repo leonardo2004/<repo>
    --notes-file <changelog> <files>`.
 
 CurseForge projects:

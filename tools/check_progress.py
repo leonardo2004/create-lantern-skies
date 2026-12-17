@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Proves that a world that played the earlier book keeps its progress with the new one.
 
-    python3 check_progress.py [OLD_QUESTS_DIR]     (default: the book of the playtested instance, read only)"""
+    python3 check_progress.py [OLD_QUESTS_DIR]     (default: the book of the last release, in base/, read only)"""
 import sys
 from collections import Counter
 from pathlib import Path

@@ -48,10 +48,10 @@
   "sha1": "9f62af344988a6e2d855b113e61cf0e1611c7e0f"
  },
  "FallingTree-1.21.1-1.21.1.11.jar": {
-  "checked": "CurseForge build with identical classes; only the build time in the manifest (or translations) differs",
+  "checked": "CurseForge file with the same SHA-1 (as installed by Prism from the 1.0.11 release)",
   "fileID": 6835168,
   "projectID": 349559,
-  "sha1": "7e1b3ee0ba89b556d5a468797bb1b5f4e2b8ccb7"
+  "sha1": "626e7ec3a979dcc15d8e65c53207572c41c1b255"
  },
  "FarmersDelight-1.21.1-1.3.4.jar": {
   "checked": "CurseForge file with the same SHA-1",
@@ -107,17 +107,17 @@
   "projectID": 858542,
   "sha1": "5b8a0b43a474c066371b2e16f9bfb88622552a74"
  },
- "Terralith_1.21.1_v2.6.2_Neoforge.jar": {
-  "checked": "CurseForge file with the same SHA-1",
+ "Terralith_1.21.x_v2.6.2.jar": {
+  "checked": "CurseForge file with the same SHA-1 (as installed by Prism from the 1.0.11 release)",
   "fileID": 8222737,
   "projectID": 513688,
   "sha1": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224"
  },
  "ToastControl-1.21.1-9.0.1.jar": {
-  "checked": "CurseForge build with identical classes; only the build time in the manifest (or translations) differs",
+  "checked": "CurseForge file with the same SHA-1 (as installed by Prism from the 1.0.11 release)",
   "fileID": 6751464,
   "projectID": 271740,
-  "sha1": "47f9b3eb9e499996c77a7567c85e6bb9d3d51be8"
+  "sha1": "33477c2db0479c9be33d1ca3b2fa47cf6c97988c"
  },
  "YungsApi-1.21.1-NeoForge-5.1.9.jar": {
   "checked": "CurseForge file with the same SHA-1",
@@ -275,8 +275,8 @@
   "projectID": 1382688,
   "sha1": "2f92561a985e1a81da2e4a7a685efb62739d0d4f"
  },
- "copycats-3.0.11+mc.1.21.1-neoforge.jar": {
-  "checked": "CurseForge file with the same SHA-1",
+ "copycats-3.0.11-mc.1.21.1-neoforge.jar": {
+  "checked": "CurseForge file with the same SHA-1 (as installed by Prism from the 1.0.11 release)",
   "fileID": 9504789,
   "projectID": 968398,
   "sha1": "020a921b43794bb2172d48a5e6ec4a4f56a681b9"
@@ -324,10 +324,10 @@
   "sha1": "4ad5c181c805a548e15892500b07c0c0f88f0734"
  },
  "create_connected-1.3.3-mc1.21.1.jar": {
-  "checked": "CurseForge build with identical classes; only the build time in the manifest (or translations) differs",
+  "checked": "CurseForge file with the same SHA-1 (as installed by Prism from the 1.0.11 release)",
   "fileID": 8777573,
   "projectID": 947914,
-  "sha1": "96ae45fa44cd7028a31b9613cb672009e811b145"
+  "sha1": "72c3653116562dbab38dac123f8effc73c747cc9"
  },
  "create_thaumaturgy-1.21.1-0.15.0.jar": {
   "checked": "installed from CurseForge (same SHA-1)",
@@ -365,8 +365,8 @@
   "projectID": 649832,
   "sha1": "9a76b86ec7470d4bd7332f22d6e50a3693098c10"
  },
- "curios-neoforge-9.6.1+1.21.1.jar": {
-  "checked": "CurseForge file with the same SHA-1",
+ "curios-neoforge-9.6.1-1.21.1.jar": {
+  "checked": "CurseForge file with the same SHA-1 (as installed by Prism from the 1.0.11 release)",
   "fileID": 9806453,
   "projectID": 309927,
   "sha1": "0655348ff267e114dff016332ea7ed4527b43284"
@@ -377,8 +377,8 @@
   "projectID": 659011,
   "sha1": "b6094adde68bd4b909bc75c64901e1f3fb99ad8f"
  },
- "dungeons-and-taverns-v4.4.4.jar": {
-  "checked": "CurseForge file with the same SHA-1",
+ "dungeons-and-taverns-v4.4.4 [NeoForge].jar": {
+  "checked": "CurseForge file with the same SHA-1 (as installed by Prism from the 1.0.11 release)",
   "fileID": 5768823,
   "projectID": 853794,
   "sha1": "249a5bdd0e8622b8a11f88758e6f5fd5fda036a3"
@@ -642,10 +642,10 @@
   "sha1": "d64475cd77444b056ece6472c79d40293dc63c6c"
  },
  "netherportalfix-neoforge-1.21.1-21.1.1.jar": {
-  "checked": "CurseForge build with identical classes; only the build time in the manifest (or translations) differs",
+  "checked": "CurseForge file with the same SHA-1 (as installed by Prism from the 1.0.11 release)",
   "fileID": 5623547,
   "projectID": 241160,
-  "sha1": "9f1ba483216aebce1ee6185601231158684f5de8"
+  "sha1": "7cf40ec774392823e709da7659a6d4a5a04c8c9d"
  },
  "oritech-neoforge-1.21.1-1.2.13.jar": {
   "checked": "CurseForge file with the same SHA-1",
@@ -756,28 +756,28 @@
   "sha1": "762251ab3d6825d5accfd89c3f02f1145376105e"
  },
  "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar": {
-  "checked": "CurseForge build with identical classes; only the build time in the manifest (or translations) differs",
+  "checked": "CurseForge file with the same SHA-1 (as installed by Prism from the 1.0.11 release)",
   "fileID": 9758733,
   "projectID": 422301,
-  "sha1": "63a84fe0e3bb78fdaa55a0b2e6d97b00c3765d79"
+  "sha1": "f6ac97e9792aaa57c6988f12d45c8c06a44f7380"
  },
  "sophisticatedcore-1.21.1-1.5.43.2504.jar": {
-  "checked": "CurseForge build with identical classes; only the build time in the manifest (or translations) differs",
+  "checked": "CurseForge file with the same SHA-1 (as installed by Prism from the 1.0.11 release)",
   "fileID": 9806995,
   "projectID": 618298,
-  "sha1": "f85718b839c7d330a8b8574de759d7edf13da672"
+  "sha1": "603542fe2073896d0912b7a1a89997c0d5c4ac76"
  },
  "sophisticatedinventoryinteractions-1.21.1-0.1.16.239.jar": {
-  "checked": "CurseForge build with identical classes; only the build time in the manifest (or translations) differs",
+  "checked": "CurseForge file with the same SHA-1 (as installed by Prism from the 1.0.11 release)",
   "fileID": 9651756,
   "projectID": 1491239,
-  "sha1": "c30740321589d424accbe4b8da91e7e5ed5d014e"
+  "sha1": "f244c06d0d24d276f2b3b19fdd68bd8397baffd3"
  },
  "sophisticatedstorage-1.21.1-1.6.22.2244.jar": {
-  "checked": "CurseForge build with identical classes; only the build time in the manifest (or translations) differs",
+  "checked": "CurseForge file with the same SHA-1 (as installed by Prism from the 1.0.11 release)",
   "fileID": 9806975,
   "projectID": 619320,
-  "sha1": "10684011407cc1c2b459ec90f2932c8c6f3e2366"
+  "sha1": "970cb64739c9100b40bc2d29f2c73ea1336f31b5"
  },
  "spark-1.10.124-neoforge.jar": {
   "checked": "CurseForge file with the same SHA-1",
@@ -846,10 +846,10 @@
   "sha1": "592af3bc4768c804c4929af16961ca2a1a916942"
  },
  "trashslot-neoforge-1.21.1-21.1.11.jar": {
-  "checked": "CurseForge build with identical classes; only the build time in the manifest (or translations) differs",
+  "checked": "CurseForge file with the same SHA-1 (as installed by Prism from the 1.0.11 release)",
   "fileID": 8163135,
   "projectID": 235577,
-  "sha1": "ce09d0128e6a7d225e731e1307f9c1deddac209a"
+  "sha1": "7343e4b563feb79122c8373a0d5416182ca436a8"
  },
  "waystones-neoforge-1.21.1-21.1.47.jar": {
   "checked": "CurseForge file with the same SHA-1",

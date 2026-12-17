@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Builds pack/overrides (config, defaultconfigs and the quest book) from the playtested
-instance, leaving out personal data and leftovers. The source instance is only read."""
+"""Builds pack/overrides (config, defaultconfigs and the quest book) from the base (pack.SOURCE),
+leaving out personal data and leftovers. The base is only read."""
 import fnmatch, json, re, shutil, subprocess, sys
 from pathlib import Path
 
@@ -84,7 +84,8 @@ def lyrics():
 
 
 def tweaks():
-    """Pack decisions applied on top of the copied configs, so they survive every rebuild."""
+    """Pack decisions applied on top of the copied configs, so they survive every rebuild. Each one also works on a
+    config that already has it (the base is taken from the last release, see tools/setup_workspace.py --base)."""
     # spark's background profiler keeps a non-daemon thread alive: a dedicated server then hangs 60 s after
     # "Stopping server" until the watchdog kills it and writes a crash report
     path = OUT / "config/spark/config.json"
@@ -100,26 +101,26 @@ def tweaks():
 
     # ServerCore lowers mob caps and tick/simulation distance by itself while the server is over 35 ms per tick
     path = OUT / "config/servercore/config.yml"
-    text, n = re.subn(r"(?m)^(dynamic:\n(?:\s*#.*\n)*\s*enabled: )false", r"\1true", path.read_text(encoding="utf-8"))
+    text, n = re.subn(r"(?m)^(dynamic:\n(?:\s*#.*\n)*\s*enabled: )(?:false|true)", r"\1true", path.read_text(encoding="utf-8"))
     assert n == 1, "servercore config.yml: dynamic.enabled not found"
     path.write_text(text, encoding="utf-8")
     # Create: Lanterns: deed points only change through deeds, they do not fade 3% per in-game day
     path = OUT / "config/createlanterns-server.toml"
-    text, n = re.subn(r"(?m)^(\s*)emotionDecay = true$", r"\1emotionDecay = false", path.read_text(encoding="utf-8"))
+    text, n = re.subn(r"(?m)^(\s*)emotionDecay = (?:true|false)$", r"\1emotionDecay = false", path.read_text(encoding="utf-8"))
     assert n == 1, "createlanterns-server.toml: emotionDecay not found"
     # Crash explosions and craters off: a bearer hitting the ground at speed is still shielded and still hurt, but blows
     # nothing up and digs nothing (too strong, and griefing/lag on servers)
     # spaceFlight off: with it on, a flying bearer in space is put on an orbit at thousands of blocks a second where the
     # keys add only a few dozen, so they look stuck. Off, the ring flies them around normally and ships do the travel.
     for chave in ("crashExplosions", "craters", "spaceFlight"):
-        text, n = re.subn(rf"(?m)^(\s*){chave} = true$", rf"\1{chave} = false", text)
+        text, n = re.subn(rf"(?m)^(\s*){chave} = (?:true|false)$", rf"\1{chave} = false", text)
         assert n == 1, f"createlanterns-server.toml: {chave} not found"
     # Calling balance: the giving lights (blue, indigo, violet) get few deed points and lose them to the common combat
     # and treasure deeds of their opposites (yellow, orange, red), so it was harder to become a Star Sapphire than a
     # Black Lantern. Their bars come down and their deeds are worth more; black (blackTimes) and white stay the rarest.
     barras = {"blue": 0.85, "indigo": 0.75, "violet": 0.65}
     for luz, barra in barras.items():
-        text, n = re.subn(rf"(?ms)^(\s*\[lights\.{luz}\]\n.*?^\s*callBar = )1\.0$", rf"\g<1>{barra}", text, count=1)
+        text, n = re.subn(rf"(?ms)^(\s*\[lights\.{luz}\]\n.*?^\s*callBar = )[0-9.]+$", rf"\g<1>{barra}", text, count=1)
         assert n == 1, f"createlanterns-server.toml: callBar of {luz} not found"
     feitos = {  # deed: points before deedWorth (the mod's value in brackets)
         "tame": 10, "breed": 2, "name": 6, "company": 1, "together": 1, "give_a_flower": 3,       # violet (8, 1, 5, .5, .5, 1.5)
@@ -128,15 +129,17 @@ def tweaks():
         "rescue": 6, "keep_watch": 1.5, "plant": 0.5,                                           # blue (4, 1, .3)
     }
     lista = ", ".join(f'"{k}={v}"' for k, v in feitos.items())
-    text, n = re.subn(r"(?m)^(\s*)deedWorths = \[\]$", rf"\1deedWorths = [{lista}]", text)
+    text, n = re.subn(r"(?m)^(\s*)deedWorths = \[.*\]$", rf"\1deedWorths = [{lista}]", text)
     assert n == 1, "createlanterns-server.toml: deedWorths not found"
     path.write_text(text, encoding="utf-8")
     # Spawners were too strong (a captured spawner plus the ApotSpawner Nexus is an item farm with no killing room): Carry On
     # cannot move them (Silk Touch is the only way, and now costs 1000 durability, see extra-config/apothic_spawners.cfg), and the
     # Nexus wears its tool 10 times faster (extra-config/apotspawner-server.toml)
     path = OUT / "config/carryon-common.toml"
-    text, n = re.subn(r'forbiddenTiles = \["', 'forbiddenTiles = ["minecraft:spawner", "minecraft:trial_spawner", "', path.read_text(encoding="utf-8"), count=1)
-    assert n == 1, "carryon-common.toml: forbiddenTiles not found"
+    text = path.read_text(encoding="utf-8")
+    if 'forbiddenTiles = ["minecraft:spawner", "minecraft:trial_spawner", ' not in text:  # not yet applied
+        text, n = re.subn(r'forbiddenTiles = \["', 'forbiddenTiles = ["minecraft:spawner", "minecraft:trial_spawner", ', text, count=1)
+        assert n == 1, "carryon-common.toml: forbiddenTiles not found"
     path.write_text(text, encoding="utf-8")
     # ModernFix: drop Mixin's class metadata once launch finishes (less RAM on client and server)
     path = OUT / "config/modernfix-mixins.properties"
@@ -150,7 +153,7 @@ def menu_version():
 
 
 def extra_config():
-    """Hand-written configs that the playtested instance does not have: pack/extra-config -> overrides/config."""
+    """Hand-written configs that the base did not have: pack/extra-config -> overrides/config."""
     base = pack.ROOT / "pack/extra-config"
     count = 0
     for path in sorted(base.rglob("*")):

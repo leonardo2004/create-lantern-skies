@@ -3,13 +3,14 @@ import hashlib, json, os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-# Prism Launcher data folder and the playtested instance the mod list and configs come from (only ever read).
-# Override with the PRISM and LS_SOURCE environment variables on another machine (see docs/WORKSPACE.md).
+# Prism Launcher data folder, and the base the mod list and configs come from (only ever read): the workspace's base/
+# folder, made from the last release by `tools/setup_workspace.py --base` (see docs/WORKSPACE.md). Until 1.0.11 the base
+# was the playtested Prism instance "mf fix". Override with the PRISM and LS_SOURCE environment variables.
 PRISM = Path(os.environ.get("PRISM", Path.home() / ".local/share/PrismLauncher"))
-SOURCE = Path(os.environ.get("LS_SOURCE", PRISM / "instances/mf fix/minecraft"))
+SOURCE = Path(os.environ.get("LS_SOURCE", ROOT.parent / "base"))
 MC_JAR = PRISM / "libraries/com/mojang/minecraft/1.21.1/minecraft-1.21.1-client.jar"
 
-# jars of the source instance replaced by our builds, or redundant with them
+# jars of the base replaced by our builds, or redundant with them (a base made from a release has none of them)
 DROPPED = {
     "friendsandfoes-neoforge-5.0.5": "replaced by 5.0.6 (pack/extra-mods.json): 5.0.5 crashes servers",
     "ModernFoundry-": "replaced by the Tinkers' Construct port build with the three fixes",
@@ -29,7 +30,7 @@ def mod_jars():
 
 
 def extra():
-    """Mods added on top of the playtested instance (downloaded into thirdparty/ from CurseForge)."""
+    """Mods added on top of the base (downloaded into thirdparty/ from CurseForge)."""
     return json.loads((ROOT / "pack/extra-mods.json").read_text())
 
 
