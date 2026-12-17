@@ -157,6 +157,26 @@ public final class Driver {
                 screen.mouseScrolled(x, y, 0, Double.parseDouble(a[3]));
             }
             case "key" -> screen.keyPressed(Integer.parseInt(a[1]), 0, 0);
+            case "type" -> {  // type <text>: types the rest of the line as the keyboard would (NeoForge screen events fire, so overlays such as EMI get it)
+                var m = mc.keyboardHandler.getClass().getDeclaredMethod("charTyped", long.class, int.class, int.class);
+                m.setAccessible(true);
+                for (char c : line.substring(5).toCharArray()) m.invoke(mc.keyboardHandler, mc.getWindow().getWindow(), (int) c, 0);
+            }
+            case "emihas" -> {  // emihas <item id>...: whether each item is in EMI's index (hidden items are not)
+                java.util.Set<String> ids = new java.util.HashSet<>();
+                for (Object st : (java.util.Collection<?>) Class.forName("dev.emi.emi.registry.EmiStackList").getField("filteredStacks").get(null))
+                    ids.add(String.valueOf(st.getClass().getMethod("getId").invoke(st)));
+                for (int i = 1; i < a.length; i++) log("emihas " + a[i] + " " + (ids.contains(a[i]) ? "shown" : "hidden"));
+            }
+            case "realclick" -> {  // realclick x y [button]: a click through the mouse handler, as a real one (overlays such as EMI see it)
+                move(mc, Double.parseDouble(a[1]), Double.parseDouble(a[2]));
+                int button = a.length > 3 ? Integer.parseInt(a[3]) : 0;
+                var m = mc.mouseHandler.getClass().getDeclaredMethod("onPress", long.class, int.class, int.class, int.class);
+                m.setAccessible(true);
+                m.invoke(mc.mouseHandler, mc.getWindow().getWindow(), button, GLFW.GLFW_PRESS, 0);
+                m.invoke(mc.mouseHandler, mc.getWindow().getWindow(), button, GLFW.GLFW_RELEASE, 0);
+                log("realclick " + a[1] + "," + a[2]);
+            }
             case "gamekey" -> {  // gamekey <glfw>: press and release a key as the game sees it, no screen needed
                 long w = mc.getWindow().getWindow();
                 int k = Integer.parseInt(a[1]);

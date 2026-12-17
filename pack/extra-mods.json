@@ -348,5 +348,12 @@
   "fileID": 9484209,
   "sha1": "6f471cc21f5bf1d950ec5bf78152d254b938422b",
   "why": "Schematicannon takes materials from the ME network (user request, 2026-12-07)"
+ },
+ {
+  "file": "almostunified-neoforge-1.21.1-1.4.2.jar",
+  "projectID": 633823,
+  "fileID": 8127603,
+  "sha1": "f9a58fa95780f4b045d30559c1fdaedaa7f0fba3",
+  "why": "one item per material: duplicate ores and metals of different mods unified (player feedback, 2026-12-17)"
  }
 ]

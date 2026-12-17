@@ -28,11 +28,18 @@ def book(root):
     return quests, chapters, tables
 
 
+# items Almost Unified hides in favour of another mod's (1.0.12): a task that asked for the hidden one now asks for the one
+# players get. Progress is stored per task id, so a finished task stays finished and a partial count carries over.
+UNIFIED = {"createnuclear:steel_ingot": "tfmg:steel_ingot", "oritech:steel_ingot": "tfmg:steel_ingot",
+           "oritech:nickel_ingot": "tfmg:nickel_ingot"}
+
+
 def target(t):
     """What a task asks for; item components added by FTB Quests when it re-saves are ignored."""
     if t["type"] == "item":
         i = t["item"]
-        return ("item", i["id"] if isinstance(i, dict) else i, t.get("count", 1))
+        i = i["id"] if isinstance(i, dict) else i
+        return ("item", UNIFIED.get(i, i), t.get("count", 1))
     return (t["type"], t.get("dimension") or t.get("structure") or t.get("advancement"))
 
 

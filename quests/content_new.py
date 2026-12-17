@@ -84,7 +84,7 @@ Q("nu_traje", 4, -1.5, "Anti-Radiation Suit", "createnuclear:default_anti_radiat
   "createnuclear:default_anti_radiation_helmet createnuclear:default_anti_radiation_chestplate "
   "createnuclear:default_anti_radiation_leggings createnuclear:default_anti_radiation_boots", "nu_vidro", [], "xp:20")
 
-Q("nu_aco", 0, 3, "Steel", "createnuclear:steel_ingot", "createnuclear:steel_ingot*16", "eng_precisao", [], "xp:10")
+Q("nu_aco", 0, 3, "Steel", "tfmg:steel_ingot", "tfmg:steel_ingot*16", "eng_precisao", [], "xp:10")
 Q("nu_grafite", 2, 4.5, "Graphite Rods", "createnuclear:graphite_rod", "createnuclear:graphite_rod*2", "nu_aco lat_fabricador", [], "xp:10")
 Q("nu_casco", 2, 3, "Reactor Casing", "createnuclear:reactor_casing", "createnuclear:reactor_casing*32", "nu_aco lat_carcaca", [], "xp:15")
 Q("nu_nucleo", 4, 3, "Reactor Core", "createnuclear:reactor_core", "createnuclear:reactor_core", "nu_casco nu_po", [], "xp:20")

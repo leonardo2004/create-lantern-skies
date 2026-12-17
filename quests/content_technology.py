@@ -146,9 +146,9 @@ Q("aer_tunel", 2, 3, "Tunnel Borer", "offroad:borehead_bearing", "offroad:borehe
 # ====================================================================== ORITECH: FABRICA
 C("Oritech", "Tecnologia", "Oritech: The Factory", "oritech:assembler_block")
 
-Q("ori_niquel", 0, 0, "Nickel", "oritech:nickel_ingot", "oritech:nickel_ingot*16", "",
+Q("ori_niquel", 0, 0, "Nickel", "tfmg:nickel_ingot", "tfmg:nickel_ingot*16", "",
   [])
-Q("ori_aco", 1, 0, "Steel and Coils", "oritech:magnetic_coil", "oritech:steel_ingot*8 oritech:magnetic_coil*4", "ori_niquel",
+Q("ori_aco", 1, 0, "Steel and Coils", "oritech:magnetic_coil", "tfmg:steel_ingot*8 oritech:magnetic_coil*4", "ori_niquel",
   [])
 Q("ori_gerador", 2, 0, "First Current", "oritech:basic_generator_block", "oritech:basic_generator_block", "ori_aco",
   [])

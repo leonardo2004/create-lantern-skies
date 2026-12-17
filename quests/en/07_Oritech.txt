@@ -3,6 +3,7 @@
 S A pale metal, common and indispensable, opens the door to a new technology.
 - Oritech is a mod of electric machines. Nickel shows up in almost everything early on.
 - How: mine and smelt it. Also gather copper, iron, coal and a little gold, redstone and diamond.
+- Tip: each metal has a single ore in this pack, so nickel ore is the TFMG one. Oritech recipes take it like their own.
 - Warning: new ores only generate in unexplored terrain. In an old world, travel beyond the area you have visited.
 @ori_aco | Steel and Coils
 S Tough and magnetic: the base of an electric factory.

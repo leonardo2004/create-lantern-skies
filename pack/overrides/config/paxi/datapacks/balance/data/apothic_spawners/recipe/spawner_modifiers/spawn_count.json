@@ -6,6 +6,6 @@
 	"stat_changes":[{
 		"type":"apothic_spawners:spawn_count",
 		"value":2,
-		"max":8
+		"max": 6
 	}]
 }

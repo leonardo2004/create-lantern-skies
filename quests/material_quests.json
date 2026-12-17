@@ -109,7 +109,7 @@
  },
  {
   "qid": "mat_cast_iron",
-  "icon": "createbigcannons:cast_iron_ingot",
+  "icon": "tfmg:cast_iron_ingot",
   "col": 3,
   "row": 7.0
  },
@@ -403,7 +403,7 @@
  },
  {
   "qid": "mat_steel",
-  "icon": "createnuclear:steel_ingot",
+  "icon": "tfmg:steel_ingot",
   "col": 10,
   "row": 11.5
  },

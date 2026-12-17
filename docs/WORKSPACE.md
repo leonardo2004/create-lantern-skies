@@ -121,7 +121,7 @@ python3 tools/export_server.py     # dist/Create-Lantern-Skies-<version>-Server.
 ```
 
 Version: `VERSION` in both export scripts. The CurseForge zip only references mods (manifest); the server zip carries the
-server-side jars, without client-only mods and without the 5 mods whose licence forbids redistribution (the server README
+server-side jars, without client-only mods and without the 6 mods whose licence forbids redistribution (the server README
 tells the owner to download them).
 
 ## Testing

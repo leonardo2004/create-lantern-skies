@@ -6,6 +6,6 @@
 	"stat_changes":[{
 		"type":"apothic_spawners:max_delay",
 		"value":-20,
-		"min":200
+		"min": 400
 	}]
 }

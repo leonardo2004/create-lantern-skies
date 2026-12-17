@@ -358,7 +358,7 @@
 		""
 		"&6Bridge:&r &#B782F0Thaumaturge: Secrets&r &7+&r &#4FE3D1Oritech: The Factory&r"
 		""
-		"In this pack, raw materials from other mods have Thaumaturge aspects: Create zinc, Oritech nickel, cobalt, titanium, lunar rock, Ars source gems and more."
+		"In this pack, raw materials from other mods have Thaumaturge aspects: Create zinc, nickel, cobalt, titanium, lunar rock, Ars source gems and more."
 		"&bTry it:&r scan five materials from other mods with your thaumometer."
 		"Check this off once you have scanned them."
 	]
@@ -1353,6 +1353,7 @@
 		""
 		"Oritech is a mod of electric machines. Nickel shows up in almost everything early on."
 		"&eHow:&r mine and smelt it. Also gather copper, iron, coal and a little gold, redstone and diamond."
+		"&aTip:&r each metal has a single ore in this pack, so nickel ore is the TFMG one. Oritech recipes take it like their own."
 		"&cWarning:&r new ores only generate in unexplored terrain. In an old world, travel beyond the area you have visited."
 	]
 	"quest.6E493BAD25778D9F.title": "Steel and Coils"
@@ -3027,7 +3028,7 @@
 	"quest.7181292EF16D0E54.quest_desc": [
 		"&7&oKnow your material before you forge with it.&r"
 		""
-		"&eHow:&r from Steel Ingot (Create Nuclear)."
+		"&eHow:&r from Steel Ingot (Create: The Factory Must Grow)."
 		"Material tier 3. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding."
 		"Head: 775 durability, 2.75 attack, 6 mining speed, mines up to diamond."
 		"Stands out: the second highest attack of its tier."
@@ -6564,10 +6565,10 @@
 	"quest.5DC76C4B24A319E9.quest_desc": [
 		"&7&oEach item teaches the cage a new rule.&r"
 		""
-		"Right-click the spawner with an item to change it: sugar spawns faster, a fermented spider eye spawns more at once, a ghast tear raises the mob limit, a piston widens the area."
+		"Right-click the spawner with an item to change it: a clock spawns faster, a fermented spider eye spawns more at once, a ghast tear raises the mob limit, a piston widens the area."
 		"Hold quartz in the other hand to undo a change."
 		"&aTip:&r EMI and JEI list every modifier and its limit."
-		"In this pack a spawner never goes faster than one spawn every 5 seconds, and takes at most 8 mobs at a time and 16 nearby."
+		"In this pack a spawner waits at least 10 to 20 seconds between spawns, and takes at most 6 mobs at a time and 16 nearby. Sugar only helps spawners slower than a vanilla one."
 	]
 	"quest.7F286B9F2DF49650.title": "No Brains"
 	"quest.7F286B9F2DF49650.quest_desc": [
@@ -6589,6 +6590,7 @@
 		""
 		"Right-click a spawner with redstone to unlock the Nexus. Then right-click it to open its storage."
 		"Mobs are processed virtually: drops and experience go into the spawner without any entity in the world."
+		"&cWarning:&r mobs never drop a whole ore, raw ore, ingot or gem in this pack, here or anywhere else. Each one becomes 1 to 3 nuggets of the same material. Diamond and emerald have nuggets too: nine make a gem."
 		"&aTip:&r hoppers and pipes can pull items out, and liquid experience comes out as Create Enchantment Industry's fluid."
 		"&aTip:&r with Thaumaturge, the vis these mobs release goes into an Essentia Reservoir touching the spawner (or a Warded Jar under it), ready for essentia tubes. Without one, it is lost."
 		"&aTip:&r mobs processed this way cannot be melted in the smeltery, but their drops can: phantom membranes, ghast tears, shulker shells, turtle scutes, glow ink sacs and pufferfish melt into potions, raw meat into meat soup and rotten flesh into a little molten iron."

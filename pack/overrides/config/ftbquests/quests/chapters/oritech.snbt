@@ -16,7 +16,7 @@
 			y: 0.0d
 			icon: {
 				count: 1
-				id: "oritech:nickel_ingot"
+				id: "tfmg:nickel_ingot"
 			}
 			tasks: [
 				{
@@ -24,7 +24,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "oritech:nickel_ingot"
+						id: "tfmg:nickel_ingot"
 					}
 					count: 16L
 				}
@@ -51,7 +51,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "oritech:steel_ingot"
+						id: "tfmg:steel_ingot"
 					}
 					count: 8L
 				}

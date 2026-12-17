@@ -62,7 +62,7 @@ S Black gold, burning a thousand blocks above the ground.
 - Check this off after a safe flight.
 @enc_aspectos | Reading the Machines
 S Even factory metal remembers what it is made of.
-- In this pack, raw materials from other mods have Thaumaturge aspects: Create zinc, Oritech nickel, cobalt, titanium, lunar rock, Ars source gems and more.
+- In this pack, raw materials from other mods have Thaumaturge aspects: Create zinc, nickel, cobalt, titanium, lunar rock, Ars source gems and more.
 - Try it: scan five materials from other mods with your thaumometer.
 - Check this off once you have scanned them.
 @enc_masmorra | Light in the Dark

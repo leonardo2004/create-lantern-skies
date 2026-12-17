@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pack
 
-VERSION = "1.0.11"
+VERSION = "1.0.12"
 OUT = pack.ROOT / f"dist/Create-Lantern-Skies-{VERSION}-Server.zip"
 
 # jar name prefixes of mods that only do something on the client (checked against a real dedicated server start)
@@ -29,12 +29,13 @@ README = """CREATE LANTERN SKIES %s SERVER PACK - Minecraft 1.21.1 / NeoForge 21
 Contains mods/ (only what the server uses), config/ (with the quests) and defaultconfigs/.
 Does not contain NeoForge, the world or an accepted EULA.
 
-DOWNLOAD THESE 5 MODS INTO mods/ (their licence forbids redistributing them here; players cannot join without them)
+DOWNLOAD THESE 6 MODS INTO mods/ (their licence forbids redistributing them here; players cannot join without them)
 - netherportalfix-neoforge-1.21.1-21.1.1.jar       https://www.curseforge.com/minecraft/mc-mods/netherportalfix
 - sophisticatedcore-1.21.1-1.5.43.2504.jar         https://www.curseforge.com/minecraft/mc-mods/sophisticated-core
 - sophisticatedbackpacks-1.21.1-3.26.23.2263.jar   https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks
 - sophisticatedstorage-1.21.1-1.6.22.2244.jar      https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage
 - cookingforblockheads-neoforge-1.21.1-21.1.25.jar https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads
+- almostunified-neoforge-1.21.1-1.4.2.jar          https://www.curseforge.com/minecraft/mc-mods/almost-unified
 
 STEPS
 1. Pick NeoForge 21.1.267, Minecraft 1.21.1, Java 21. Stop the server.
@@ -56,7 +57,7 @@ NOTES
 
 # CurseForge refuses to host these inside a server pack: whoever runs the server downloads them
 NOT_REDISTRIBUTABLE = ("netherportalfix-", "sophisticatedbackpacks-", "sophisticatedcore-", "sophisticatedstorage-",
-                       "cookingforblockheads-")
+                       "cookingforblockheads-", "almostunified-")
 
 
 def keep_jar(name):

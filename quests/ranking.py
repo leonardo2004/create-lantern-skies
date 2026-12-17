@@ -10,6 +10,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent
 MATERIAIS = [m for m in json.loads((AQUI / "tinkers_materials.json").read_text()) if m["items"] > 0]
+# items Almost Unified hides in favour of another mod's (pack/extra-config/almostunified): the quest shows the one players get
+UNIFICADO = {"createnuclear:steel_ingot": "tfmg:steel_ingot", "createbigcannons:cast_iron_ingot": "tfmg:cast_iron_ingot"}
+for _m in MATERIAIS:
+    _m["first_item"] = UNIFICADO.get(_m["first_item"], _m["first_item"])
 LANG = json.loads(zipfile.ZipFile(glob.glob(str(RAIZ / "dist/mods/TinkersConstruct-*.jar"))[0]).read("assets/modernfoundry/lang/en_us.json"))
 LANG.update(json.loads(zipfile.ZipFile(glob.glob(str(RAIZ / "dist/mods/lantern-skies-core-*.jar"))[0]).read("assets/modernfoundry/lang/en_us.json")))
 TIER = {"WOOD": 0, "GOLD": 1, "STONE": 2, "IRON": 3, "DIAMOND": 4, "NETHERITE": 5}

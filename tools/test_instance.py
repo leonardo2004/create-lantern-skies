@@ -3,7 +3,7 @@
 instance; worlds created there are kept between refreshes.
 
     python3 test_instance.py [--memory MB] [--no-driver]"""
-import argparse, shutil, subprocess, sys
+import argparse, json, shutil, subprocess, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -45,7 +45,12 @@ def main():
     options += [f"{k}:{v}" for k, v in forced.items()]
     (game / "options.txt").write_text("\n".join(options) + "\n")
 
-    shutil.copy(pack.SOURCE.parent / "mmc-pack.json", INSTANCE / "mmc-pack.json")
+    # Minecraft, its LWJGL and NeoForge: Prism resolves the rest (without LWJGL listed, the first launch starts before
+    # Prism has resolved it and the game dies at once)
+    (INSTANCE / "mmc-pack.json").write_text(json.dumps({"formatVersion": 1, "components": [
+        {"uid": "org.lwjgl3", "version": "3.3.3", "dependencyOnly": True},
+        {"uid": "net.minecraft", "version": "1.21.1", "important": True},
+        {"uid": "net.neoforged", "version": "21.1.267"}]}, indent=2) + "\n")
     (INSTANCE / "instance.cfg").write_text("\n".join([
         "[General]", "ConfigVersion=1.3", "InstanceType=OneSix", "name=Lantern Skies - Teste",
         "AutomaticJava=false", "OverrideJavaLocation=true", f"JavaPath={JAVA}",

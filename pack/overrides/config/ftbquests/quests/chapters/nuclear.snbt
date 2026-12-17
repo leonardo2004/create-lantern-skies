@@ -328,7 +328,7 @@
 			y: 4.5d
 			icon: {
 				count: 1
-				id: "createnuclear:steel_ingot"
+				id: "tfmg:steel_ingot"
 			}
 			tasks: [
 				{
@@ -336,7 +336,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "createnuclear:steel_ingot"
+						id: "tfmg:steel_ingot"
 					}
 					count: 16L
 				}

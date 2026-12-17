@@ -737,7 +737,7 @@ S Know your material before you forge with it.
 - Trait: Overslime: Tool consumes overslime instead of durability, until it runs out! Not friendly towards tools lacking slime.
 @mat_steel | Steel
 S Know your material before you forge with it.
-- How: from Steel Ingot (Create Nuclear).
+- How: from Steel Ingot (Create: The Factory Must Grow).
 - Material tier 3. Used for: bow grip, handle, bow limb, armor, armor plating, head, binding.
 - Head: 775 durability, 2.75 attack, 6 mining speed, mines up to diamond.
 - Stands out: the second highest attack of its tier.

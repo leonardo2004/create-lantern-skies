@@ -11,10 +11,10 @@ S The dungeon's heart fits in your backpack.
 - Tip: the Capturing enchantment makes mobs drop their spawn eggs, so you can change what a spawner spawns.
 @sp_modificar | Spawner Modifiers
 S Each item teaches the cage a new rule.
-- Right-click the spawner with an item to change it: sugar spawns faster, a fermented spider eye spawns more at once, a ghast tear raises the mob limit, a piston widens the area.
+- Right-click the spawner with an item to change it: a clock spawns faster, a fermented spider eye spawns more at once, a ghast tear raises the mob limit, a piston widens the area.
 - Hold quartz in the other hand to undo a change.
 - Tip: EMI and JEI list every modifier and its limit.
-- In this pack a spawner never goes faster than one spawn every 5 seconds, and takes at most 8 mobs at a time and 16 nearby.
+- In this pack a spawner waits at least 10 to 20 seconds between spawns, and takes at most 6 mobs at a time and 16 nearby. Sugar only helps spawners slower than a vanilla one.
 @sp_sem_ia | No Brains
 S Mobs that only stand and wait.
 - Right-click with a chorus fruit: mobs spawn without AI. They do not move, attack or despawn.
@@ -27,6 +27,7 @@ S The cage works even when you are away.
 S No mobs, no lag, all the loot.
 - Right-click a spawner with redstone to unlock the Nexus. Then right-click it to open its storage.
 - Mobs are processed virtually: drops and experience go into the spawner without any entity in the world.
+- Warning: mobs never drop a whole ore, raw ore, ingot or gem in this pack, here or anywhere else. Each one becomes 1 to 3 nuggets of the same material. Diamond and emerald have nuggets too: nine make a gem.
 - Tip: hoppers and pipes can pull items out, and liquid experience comes out as Create Enchantment Industry's fluid.
 - Tip: with Thaumaturge, the vis these mobs release goes into an Essentia Reservoir touching the spawner (or a Warded Jar under it), ready for essentia tubes. Without one, it is lost.
 - Tip: mobs processed this way cannot be melted in the smeltery, but their drops can: phantom membranes, ghast tears, shulker shells, turtle scutes, glow ink sacs and pufferfish melt into potions, raw meat into meat soup and rotten flesh into a little molten iron.
