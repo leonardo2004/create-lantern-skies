@@ -35,6 +35,7 @@ import org.lwjgl.glfw.GLFW;
  */
 @Mod(value = "lstestdriver", dist = Dist.CLIENT)
 public final class Driver {
+    private boolean watching;
     private final Path dir = FMLPaths.GAMEDIR.get().resolve("testdriver");
     private final Deque<String> queue = new ArrayDeque<>();
     private int sleep;
@@ -202,6 +203,88 @@ public final class Driver {
                 var face = net.minecraft.core.Direction.byName(a[4]);
                 var hit = new net.minecraft.world.phys.BlockHitResult(net.minecraft.world.phys.Vec3.atCenterOf(pos).relative(face, 0.5), face, pos, false);
                 log("useon " + mc.gameMode.useItemOn(mc.player, net.minecraft.world.InteractionHand.MAIN_HAND, hit));
+            }
+            case "tinkers" -> {  // tinkers <tool id> <block id>: gives a random-material Tinkers tool that can harvest that block (integrated server only)
+                var server = mc.getSingleplayerServer();
+                var uuid = mc.player.getUUID();
+                server.execute(() -> {
+                    try {
+                        var sp = server.getPlayerList().getPlayer(uuid);
+                        var item = net.minecraft.core.registries.BuiltInRegistries.ITEM.get(net.minecraft.resources.ResourceLocation.parse(a[1]));
+                        var target = net.minecraft.core.registries.BuiltInRegistries.BLOCK.get(net.minecraft.resources.ResourceLocation.parse(a[2])).defaultBlockState();
+                        var iface = Class.forName("modernmods.modernfoundry.library.tools.item.IModifiable");
+                        var build = Class.forName("modernmods.modernfoundry.library.tools.helper.ToolBuildHandler").getMethod("buildItemRandomMaterials", iface, net.minecraft.util.RandomSource.class);
+                        net.minecraft.world.item.ItemStack st = net.minecraft.world.item.ItemStack.EMPTY;
+                        for (int i = 0; i < 400 && (st.isEmpty() || !st.isCorrectToolForDrops(target)); i++)
+                            st = (net.minecraft.world.item.ItemStack) build.invoke(null, item, sp.getRandom());
+                        sp.getInventory().setItem(sp.getInventory().selected, st);
+                        log("tinkers " + st + " correct=" + st.isCorrectToolForDrops(target));
+                    } catch (Throwable t) { log("ERROR tinkers " + t); }
+                });
+            }
+            case "packed" -> {  // packed x y z: marks a Sophisticated storage as packed, like its packing tape
+                var server = mc.getSingleplayerServer();
+                var pos = new net.minecraft.core.BlockPos(Integer.parseInt(a[1]), Integer.parseInt(a[2]), Integer.parseInt(a[3]));
+                var dim = mc.level.dimension();
+                server.execute(() -> {
+                    try {
+                        var be = server.getLevel(dim).getBlockEntity(pos);
+                        be.getClass().getMethod("setPacked", boolean.class).invoke(be, true);
+                        log("packed " + be.getClass().getSimpleName() + " isPacked=" + be.getClass().getMethod("isPacked").invoke(be));
+                    } catch (Throwable t) { log("ERROR packed " + t); }
+                });
+            }
+            case "drops" -> {  // drops x y z: lists (server side) the item entities within 4 blocks and the player's inventory
+                var server = mc.getSingleplayerServer();
+                var pos = new net.minecraft.core.BlockPos(Integer.parseInt(a[1]), Integer.parseInt(a[2]), Integer.parseInt(a[3]));
+                var dim = mc.level.dimension();
+                var uuid = mc.player.getUUID();
+                server.execute(() -> {
+                    StringBuilder b = new StringBuilder("drops ground=[");
+                    for (var e : server.getLevel(dim).getEntitiesOfClass(net.minecraft.world.entity.item.ItemEntity.class, new net.minecraft.world.phys.AABB(pos).inflate(4)))
+                        b.append(e.getItem()).append(" ").append(e.getItem().getComponentsPatch()).append("; ");
+                    b.append("] inventory=[");
+                    var inv = server.getPlayerList().getPlayer(uuid).getInventory();
+                    for (int i = 0; i < inv.getContainerSize(); i++)
+                        if (!inv.getItem(i).isEmpty() && i != inv.selected) b.append(inv.getItem(i)).append(" ").append(inv.getItem(i).getComponentsPatch()).append("; ");
+                    log(b.append("]").toString());
+                });
+            }
+            case "srvbreak" -> {  // srvbreak x y z: the real server player breaks that block through ServerPlayerGameMode.destroyBlock
+                var server = mc.getSingleplayerServer();
+                var pos = new net.minecraft.core.BlockPos(Integer.parseInt(a[1]), Integer.parseInt(a[2]), Integer.parseInt(a[3]));
+                var uuid = mc.player.getUUID();
+                server.execute(() -> log("srvbreak " + server.getPlayerList().getPlayer(uuid).gameMode.destroyBlock(pos)));
+            }
+            case "watch" -> {  // watch: logs (server side) block drops events and item entities joining/leaving the level
+                if (!watching) {
+                    watching = true;
+                    NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.level.BlockDropsEvent e) ->
+                        log("watch BlockDropsEvent " + e.getState() + " at " + e.getPos() + " tool=" + e.getTool() + " breaker=" + e.getBreaker() + " drops=" + e.getDrops().stream().map(x -> x.getItem().toString()).toList() + " canceled=" + e.isCanceled()));
+                    NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST, true, (net.neoforged.neoforge.event.entity.EntityJoinLevelEvent e) -> {
+                        if (!e.getLevel().isClientSide && e.getEntity() instanceof net.minecraft.world.entity.item.ItemEntity it)
+                            log("watch join " + it.getItem() + " at " + it.blockPosition() + " canceled=" + e.isCanceled());
+                    });
+                    NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.entity.EntityLeaveLevelEvent e) -> {
+                        if (!e.getLevel().isClientSide && e.getEntity() instanceof net.minecraft.world.entity.item.ItemEntity it)
+                            log("watch leave " + it.getItem() + " removal=" + it.getRemovalReason());
+                    });
+                    NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.level.BlockEvent.BreakEvent e) -> {
+                        var pl = e.getPlayer();
+                        StringBuilder st = new StringBuilder();
+                        for (var f : Thread.currentThread().getStackTrace()) {
+                            String c = f.getClassName();
+                            if (c.startsWith("net.minecraft.server") || c.startsWith("modernmods") || c.contains("ServerGamePacket") || c.startsWith("net.neoforged.neoforge.common"))
+                                st.append(c.substring(c.lastIndexOf('.') + 1)).append('.').append(f.getMethodName()).append(':').append(f.getLineNumber()).append(" < ");
+                        }
+                        log("watch BreakEvent " + e.getState() + " at " + e.getPos() + " hand=" + pl.getMainHandItem() + " slot=" + pl.getInventory().selected
+                            + " hasCorrect=" + pl.hasCorrectToolForDrops(e.getState()) + " itemCorrect=" + pl.getMainHandItem().isCorrectToolForDrops(e.getState())
+                            + " canHarvest=" + e.getState().canHarvestBlock(e.getLevel(), e.getPos(), pl) + " trace=" + st);
+                    });
+                    NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.entity.player.PlayerEvent.HarvestCheck e) ->
+                        log("watch HarvestCheck " + e.getTargetBlock() + " hand=" + e.getEntity().getMainHandItem() + " canHarvest=" + e.canHarvest()));
+                }
+                log("watch on");
             }
             case "dig" -> {  // dig x y z [ticks]: break that block with the held tool, through the client game mode
                 digPos = new net.minecraft.core.BlockPos(Integer.parseInt(a[1]), Integer.parseInt(a[2]), Integer.parseInt(a[3]));
