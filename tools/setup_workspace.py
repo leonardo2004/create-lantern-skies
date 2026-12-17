@@ -7,7 +7,7 @@
 
 The workspace is the folder that holds this repository (see docs/WORKSPACE.md). Nothing outside it is changed.
 """
-import argparse, hashlib, importlib.util, json, os, shutil, subprocess, sys, urllib.request
+import argparse, hashlib, importlib.util, json, os, shutil, subprocess, sys, urllib.parse, urllib.request
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
@@ -67,7 +67,7 @@ def fetch():
         if jar.is_file() and hashlib.sha1(jar.read_bytes()).hexdigest() == entry["sha1"]:
             continue
         fid = entry["fileID"]
-        url = f"https://mediafilez.forgecdn.net/files/{fid // 1000}/{fid % 1000}/{entry['file']}"
+        url = f"https://mediafilez.forgecdn.net/files/{fid // 1000}/{fid % 1000}/{urllib.parse.quote(entry['file'])}"
         print("  get ", entry["file"])
         data = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "lantern-skies-setup"})).read()
         if hashlib.sha1(data).hexdigest() != entry["sha1"]:
