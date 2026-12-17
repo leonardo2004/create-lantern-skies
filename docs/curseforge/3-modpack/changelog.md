@@ -1,3 +1,64 @@
+## Create Lantern Skies 1.0.11
+
+**Fixes blocks losing their drop or contents when broken with a Tinkers tool.**
+
+- Modern Foundry (Lantern Skies fork) updated to 1.6.4.
+- Waystones now drop when the bottom half is mined with a Tinkers pickaxe (before, nothing dropped).
+- Sophisticated Storage chests sealed with Packing Tape or Super Packing Tape keep their contents when broken with a Tinkers tool, including double chests.
+- Items already lost before this update do not come back.
+
+Server owners: update the server too (Tinkers 1.6.4).
+
+---
+
+## Create Lantern Skies 1.0.10
+
+**Fixes the Create-style texture packs, which showed up twice and could not be switched off.** Includes everything from 1.0.9.
+
+- The three optional resource packs (AE2, Tinkers, Oritech Create Style) are now ordinary resource packs. Each one appears once in Options > Resource Packs and you can switch it off. The modpack also lists them as optional in the CurseForge app.
+- Lantern Skies Core 2.5.4 switches each pack on once, the first time it finds it; after that your choice is respected.
+- If you already have 1.0.9 installed and saw the packs twice: update, then open Options > Resource Packs and make sure each "lantern-skies-...-style" pack appears once.
+
+### Balance (from 1.0.9)
+- Carry On can no longer pick up spawners; Silk Touch is the only way and costs 1000 durability (a weaker vanilla tool is destroyed, a Tinkers tool is left broken until repaired).
+- ApotSpawner Nexus: the tool in its slot loses 10 durability per mob processed.
+- Spawner modifiers have lower limits: a spawn every 5 seconds at best, at most 8 mobs per spawn and 16 nearby.
+- Iron golems drop iron nuggets and poppies instead of iron ingots.
+
+### Quests (from 1.0.9)
+- 832 quests in 40 chapters. The old palette chapter was removed; progress on its quests is lost, everything else is kept.
+
+Server owners: update the server too (Core 2.5.4).
+
+---
+
+## Create Lantern Skies 1.0.9
+
+**Spawner and iron golem balance, three new Create-style resource packs, Lantern Skies Core 2.5.3.**
+
+### Balance
+- **Spawners are harder to turn into item farms.**
+  - Carry On can no longer pick up spawners. Silk Touch is the only way to move one.
+  - Breaking a spawner with Silk Touch costs 1000 durability: a netherite pickaxe survives it, a weaker vanilla tool is destroyed, and a Tinkers tool is left broken until repaired (it needs the Silky modifier).
+  - ApotSpawner Nexus: the tool in its slot now loses 10 durability for every mob processed.
+  - Spawner modifiers have lower limits: a spawn every 5 seconds at best (delay 100 ticks), at most 8 mobs per spawn and 16 mobs nearby.
+- **Iron golems drop iron nuggets (3 to 5) and poppies instead of iron ingots.**
+- The spawner quests now explain these rules.
+
+### Looks
+- Three Create-style resource packs are now part of the pack, each from its own CurseForge project: **Lantern Skies: AE2 Create Style**, **Oritech Create Style** and **Tinkers Create Style**. They go into `resourcepacks/` and turn on by themselves.
+- Applied Energistics: Certus Quartz keeps an ice blue so it never reads as vanilla quartz, and the machine textures were fixed.
+
+### Quests
+- The book now has 832 quests in 40 chapters. The old palette chapter was removed; **progress on its quests is lost**, everything else is kept.
+
+### Mods
+- Lantern Skies Core 2.5.3 (open source, MIT).
+
+Server owners: update the server too. Spawners already placed keep working; the new limits apply to modifiers added from now on.
+
+---
+
 ## Create Lantern Skies 1.0.8
 
 **Updates Lantern Skies Core to 2.5.2.** Same gameplay as 1.0.7: no recipe, quest or balance changes.

@@ -1,10 +1,12 @@
 """What goes into the pack: the single list of mods used by the quest generator, the test instance and the export."""
-import hashlib, json
+import hashlib, json, os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PRISM = Path.home() / ".local/share/PrismLauncher"
-SOURCE = PRISM / "instances/mf fix/minecraft"      # the playtested instance; only ever read
+# Prism Launcher data folder and the playtested instance the mod list and configs come from (only ever read).
+# Override with the PRISM and LS_SOURCE environment variables on another machine (see docs/WORKSPACE.md).
+PRISM = Path(os.environ.get("PRISM", Path.home() / ".local/share/PrismLauncher"))
+SOURCE = Path(os.environ.get("LS_SOURCE", PRISM / "instances/mf fix/minecraft"))
 MC_JAR = PRISM / "libraries/com/mojang/minecraft/1.21.1/minecraft-1.21.1-client.jar"
 
 # jars of the source instance replaced by our builds, or redundant with them

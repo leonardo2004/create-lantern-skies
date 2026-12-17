@@ -1,0 +1,1 @@
+Applied Energistics 2 in the muted stone and brass look of Create. Built on Create Energistics by Halex, with the missing textures recoloured. Client only.

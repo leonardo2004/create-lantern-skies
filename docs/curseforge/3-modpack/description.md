@@ -1,8 +1,8 @@
-**Create: Lantern Skies** is a NeoForge 1.21.1 modpack where engineering, magic and exploration all lead to the Lantern Corps. Build machines with Create, study the arcane, build a rocket, leave the planet, and take the oath, with an 847-quest book that shows how every mod feeds the next.
+**Create: Lantern Skies** is a NeoForge 1.21.1 modpack where engineering, magic and exploration all lead to the Lantern Corps. Build machines with Create, study the arcane, build a rocket, leave the planet, and take the oath, with an 832-quest book that shows how every mod feeds the next.
 
 ## Highlights
 
-- **A quest book that connects everything:** 847 quests in 41 chapters and seven colored groups, with a step-by-step first rocket and a chapter for every big addon.
+- **A quest book that connects everything:** 832 quests in 40 chapters and seven colored groups, with a step-by-step first rocket and a chapter for every big addon.
 - **Space travel:** Create: Cosmonautics with Planetary Expansion, ten landable worlds across two star systems, plus the Moon.
 - **The Lantern Corps:** nine rings and suits from Create: Lanterns, and corps worlds to visit.
 - **Smithing that grows with you:** Modern Foundry (a Tinkers' Construct port) with tool and armor levelling, upgrades that take a slot only once, and fourteen extra metals and alloys balanced by how much they cost to make.
@@ -26,7 +26,7 @@
 
 ## A quest book that connects everything
 
-The book has 847 quests in 41 chapters: a ranking of all Tinkers materials, Applied Energistics, the new worlds, nuclear power, submarines, trains, oil refining, electricity, cannons and radars, aircraft parts, food, Estrogen, spawners and enchanting. Chapters are not a single straight line: pick the path you like, and follow the bridge quests and the Crossroads chapter to see how one mod feeds another.
+The book has 832 quests in 40 chapters: a ranking of all Tinkers materials, Applied Energistics, the new worlds, nuclear power, submarines, trains, oil refining, electricity, cannons and radars, aircraft parts, food, Estrogen, spawners and enchanting. Chapters are not a single straight line: pick the path you like, and follow the bridge quests and the Crossroads chapter to see how one mod feeds another.
 
 ## Smithing your way
 
