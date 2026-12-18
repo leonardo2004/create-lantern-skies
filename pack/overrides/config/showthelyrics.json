@@ -110,7 +110,7 @@
   "widgetChangeAnim": "FADE",
   "widgetMarqueeSpeed": 1.0,
   "widgetBar": "THIN",
-  "partyMode": true,
+  "partyMode": false,
   "partyEffects": "SPARKLES",
   "partyDensity": 1.0,
   "partyLineBurst": false,
