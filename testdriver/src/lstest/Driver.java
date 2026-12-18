@@ -227,7 +227,10 @@ public final class Driver {
             case "world" -> {
                 LevelSettings settings = new LevelSettings(a[1], GameType.CREATIVE, false, Difficulty.NORMAL, true,
                         new GameRules(), WorldDataConfiguration.DEFAULT);
-                mc.createWorldOpenFlows().createFreshLevel(a[1], settings, WorldOptions.defaultWithRandomSeed(),
+                // world <name> [seed]: a fixed seed gives comparable runs
+                WorldOptions options = a.length > 2 ? new WorldOptions(Long.parseLong(a[2]), true, false)
+                        : WorldOptions.defaultWithRandomSeed();
+                mc.createWorldOpenFlows().createFreshLevel(a[1], settings, options,
                         WorldPresets::createNormalWorldDimensions, screen);
                 log("creating world " + a[1]);
             }
