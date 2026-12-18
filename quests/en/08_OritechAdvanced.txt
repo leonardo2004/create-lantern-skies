@@ -114,11 +114,12 @@ S Hellfire burns away everything that is not metal.
 - With a centrifuge with acid and the atomic forge, that makes 12 ingots per raw ore, the best line without magic.
 @ora_nos | New Nodes
 S Oritech never mapped every vein under the world.
-- New resource nodes lie on the bedrock: zinc, lead and lithium in common patches; titanium, thorium and mithril in rare ones.
+- New resource nodes lie on the bedrock, in groups of ores that belong together: zinc and lead (the most common), lithium and titanium, thorium and uranium, and cinnabar and mithril (the rarest). The rarer the group, the rarer its nodes.
 - The bedrock extractor mines them like Oritech's own nodes: endless raw ore, ready for the whole ore line.
-- Tip: boulders of these ores on the surface mark a node far below, under a pocket of oil.
-@ora_no_cobalto | Cobalt Under the Nether
+- Tip: boulders of the group's ores on the surface mark a node far below, under a pocket of oil.
+@ora_no_cobalto | Under the Nether Floor
 S Even the Nether hides a vein that never runs out.
-- Cobalt and gold nodes lie together on the bedrock floor of the Nether, under a pocket of magma blocks. The bedrock extractor gets endless raw cobalt and raw gold from them.
-- Tip: a boulder of blackstone, gilded blackstone and cobalt ore in blackstone on a Nether floor marks a node far below.
+- Quartz, gold and cobalt nodes lie together on the bedrock floor of the Nether, under a pocket of magma blocks. The bedrock extractor gets endless quartz, raw gold and raw cobalt from them.
+- Tip: a boulder of blackstone with quartz ore, gilded blackstone and cobalt ore in blackstone on a Nether floor marks a node far below.
+- Very rarely, a basalt boulder with a few ancient debris marks a node of ancient debris. The extractor mines it four times slower.
 - Warning: the floor is deep under the lava seas. Bring fire resistance before you dig down.

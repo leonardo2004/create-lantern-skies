@@ -153,12 +153,19 @@ def menu_version():
 
 
 def extra_config():
-    """Hand-written configs that the base did not have: pack/extra-config -> overrides/config."""
-    base = pack.ROOT / "pack/extra-config"
+    """Hand-written configs that the base did not have: pack/extra-config -> overrides/config, and
+    pack/extra-defaultconfigs -> overrides/defaultconfigs (server configs, copied into each new world)."""
+    count = 0
+    for fonte, destino in (("pack/extra-config", "config"), ("pack/extra-defaultconfigs", "defaultconfigs")):
+        count += copy_extra(pack.ROOT / fonte, OUT / destino)
+    return count
+
+
+def copy_extra(base, out):
     count = 0
     for path in sorted(base.rglob("*")):
         if path.is_file():
-            target = OUT / "config" / path.relative_to(base)
+            target = out / path.relative_to(base)
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(path, target)
             count += 1

@@ -202,6 +202,24 @@ public final class Driver {
             case "close" -> {
                 if (screen != null) screen.onClose();
             }
+            case "presskey" -> {  // presskey <glfw code>: a key press in the world, as key bindings see it
+                net.minecraft.client.KeyMapping.click(com.mojang.blaze3d.platform.InputConstants.Type.KEYSYM.getOrCreate(Integer.parseInt(a[1])));
+                log("presskey " + a[1]);
+            }
+            case "akashic" -> {  // akashic <mod>: what the tome's book screen asks the server for, on the held tome
+                var sp = mc.getSingleplayerServer().getPlayerList().getPlayer(mc.player.getUUID());
+                try {
+                    var m = Class.forName("vazkii.akashictome.MorphingHandler").getMethod("getShiftStackForMod", net.minecraft.world.item.ItemStack.class, String.class);
+                    var novo = (net.minecraft.world.item.ItemStack) m.invoke(null, sp.getMainHandItem(), a[1]);
+                    log("akashic " + a[1] + " -> " + novo.getItem());
+                    sp.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND, novo);
+                } catch (Exception ex) { log("akashic error " + ex); }
+            }
+            case "inv" -> mc.setScreen(new net.minecraft.client.gui.screens.inventory.InventoryScreen(mc.player));
+            case "emi" -> {  // emi <recipe id>: open that recipe in EMI's recipe screen (EMI must have finished loading)
+                var r = dev.emi.emi.api.EmiApi.getRecipeManager().getRecipe(net.minecraft.resources.ResourceLocation.parse(a[1]));
+                if (r == null) log("emi: no recipe " + a[1]); else { dev.emi.emi.api.EmiApi.displayRecipe(r); log("emi " + a[1]); }
+            }
             case "load" -> {  // load <save folder>: open an existing world from saves/
                 mc.createWorldOpenFlows().openWorld(a[1], () -> log("load failed " + a[1]));
                 log("loading world " + a[1]);

@@ -32,6 +32,7 @@ S The pulverizer is no longer picky.
 - Every metal of the pack now has the full Oritech ore line: zinc, lead, titanium, lithium, cobalt, thorium and mithril get clumps, gems and dusts like iron.
 - The pulverizer turns a raw ore into 1 dust and 3 small dusts (1.33 ingots). It takes nitrate, cerulean crystal and raw cinnabar too.
 - Tip: every step of the ore line can be the last one. Whatever you hold smelts or melts, so stop where your factory is today and add machines later.
+- Tip: EMI has an Ore Processing page for each metal, a tree of every step with its yield. Look up the uses of a raw ore to find it.
 @ori_fornalha | Powered Furnace
 S Silent, clean and with no piles of coal.
 - Smelts using energy. Optional comfort, but handy next to the pulverizer.

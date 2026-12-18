@@ -362,5 +362,12 @@
   "fileID": 10376638,
   "sha1": "13d31652ad59f4063da9cacefe5594737ec8f100",
   "why": "full Oritech and Create ore chains for every metal of the pack (1.1.0)"
+ },
+ {
+  "file": "AkashicTome-1.8-30.jar",
+  "projectID": 250577,
+  "fileID": 7773841,
+  "sha1": "6493e575f295e18fac1f7c5399c05c53caa1f7ce",
+  "why": "one tome that holds the starting guide books (given by the Core on first join)"
  }
 ]

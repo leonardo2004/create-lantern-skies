@@ -30,6 +30,8 @@ S Mining without digging a hole: the underground comes to you.
 - Mines a vein continuously without breaking blocks.
 - How: build it on solid ground above the vein, insert a drill and give it rotation.
 - Warning: some veins need drilling fluid. The recipe asks for precision mechanisms.
+- Only 2 drilling machines can work the same vein (in worlds made with 1.1.0 or later), so spread out to new veins.
+- The pack adds veins in the same groups as Oritech's nodes: lead and zinc, lithium and titanium, thorium and uranium, cinnabar and mithril, and cobalt and quartz in the Nether. They drill slower than the vanilla ores, and the rare ones need more stress.
 @ind_petroleo | Black Gold
 S A different beep from the device. There is oil sleeping down there.
 - Some chunks hide crude oil (Diesel Generators).

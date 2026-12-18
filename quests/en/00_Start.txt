@@ -94,7 +94,8 @@ S Now that you have seen the horizon, choose where to take the first step.
 - Read at least 3 of the introductions, any of them. Then pick one to begin with; you can change whenever you like.
 @inicio_livro | How to Read This Book
 S This book is a map, not an order.
-- Open it with the button in your inventory. Chapter groups are on the left; arrows show what comes first.
+- Open it with the apostrophe key or the book button beside your inventory. Chapter groups are on the left; arrows show what comes first.
+- Your Akashic Tome holds this book and the other starting guides. Right-click it to pick one; sneak and left-click the air to turn it back into the tome. Other guide books can be added to it in a crafting grid.
 - Check-off quests are marked by you. Item quests complete when you hold the item, and it is not consumed.
 - Gears are goals of your choice: just complete the number asked for. Claim rewards in each quest.
 - The Crossroads chapter links the mods together. Its quests open as you advance in the other chapters, and the small linked quests in a chapter point there.

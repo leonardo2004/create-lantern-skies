@@ -176,7 +176,8 @@
 	"quest.1DC059050A7F4469.quest_desc": [
 		"&7&oThis book is a map, not an order.&r"
 		""
-		"Open it with the button in your inventory. Chapter groups are on the left; arrows show what comes first."
+		"Open it with the apostrophe key or the book button beside your inventory. Chapter groups are on the left; arrows show what comes first."
+		"Your Akashic Tome holds this book and the other starting guides. Right-click it to pick one; sneak and left-click the air to turn it back into the tome. Other guide books can be added to it in a crafting grid."
 		"Check-off quests are marked by you. Item quests complete when you hold the item, and it is not consumed."
 		"Gears are goals of your choice: just complete the number asked for. Claim rewards in each quest."
 		"The Crossroads chapter links the mods together. Its quests open as you advance in the other chapters, and the small linked quests in a chapter point there."
@@ -1141,6 +1142,8 @@
 		"Mines a vein continuously without breaking blocks."
 		"&eHow:&r build it on solid ground above the vein, insert a drill and give it rotation."
 		"&cWarning:&r some veins need drilling fluid. The recipe asks for precision mechanisms."
+		"Only 2 drilling machines can work the same vein (in worlds made with 1.1.0 or later), so spread out to new veins."
+		"The pack adds veins in the same groups as Oritech's nodes: lead and zinc, lithium and titanium, thorium and uranium, cinnabar and mithril, and cobalt and quartz in the Nether. They drill slower than the vanilla ores, and the rare ones need more stress."
 	]
 	"quest.4E9D414E10CA0F7C.title": "Black Gold"
 	"quest.4E9D414E10CA0F7C.quest_desc": [
@@ -1495,6 +1498,7 @@
 		"Every metal of the pack now has the full Oritech ore line: zinc, lead, titanium, lithium, cobalt, thorium and mithril get clumps, gems and dusts like iron."
 		"The pulverizer turns a raw ore into 1 dust and 3 small dusts (1.33 ingots). It takes nitrate, cerulean crystal and raw cinnabar too."
 		"&aTip:&r every step of the ore line can be the last one. Whatever you hold smelts or melts, so stop where your factory is today and add machines later."
+		"&aTip:&r EMI has an Ore Processing page for each metal, a tree of every step with its yield. Look up the uses of a raw ore to find it."
 	]
 	"quest.5C9E3AB46C8E7332.title": "Ore into Gems"
 	"quest.5C9E3AB46C8E7332.quest_desc": [
@@ -1703,16 +1707,17 @@
 	"quest.1B0FE0B921B7A0D0.quest_desc": [
 		"&7&oOritech never mapped every vein under the world.&r"
 		""
-		"New resource nodes lie on the bedrock: zinc, lead and lithium in common patches; titanium, thorium and mithril in rare ones."
+		"New resource nodes lie on the bedrock, in groups of ores that belong together: zinc and lead (the most common), lithium and titanium, thorium and uranium, and cinnabar and mithril (the rarest). The rarer the group, the rarer its nodes."
 		"The bedrock extractor mines them like Oritech's own nodes: endless raw ore, ready for the whole ore line."
-		"&aTip:&r boulders of these ores on the surface mark a node far below, under a pocket of oil."
+		"&aTip:&r boulders of the group's ores on the surface mark a node far below, under a pocket of oil."
 	]
-	"quest.7BB6CFB0AC19F1BE.title": "Cobalt Under the Nether"
+	"quest.7BB6CFB0AC19F1BE.title": "Under the Nether Floor"
 	"quest.7BB6CFB0AC19F1BE.quest_desc": [
 		"&7&oEven the Nether hides a vein that never runs out.&r"
 		""
-		"Cobalt and gold nodes lie together on the bedrock floor of the Nether, under a pocket of magma blocks. The bedrock extractor gets endless raw cobalt and raw gold from them."
-		"&aTip:&r a boulder of blackstone, gilded blackstone and cobalt ore in blackstone on a Nether floor marks a node far below."
+		"Quartz, gold and cobalt nodes lie together on the bedrock floor of the Nether, under a pocket of magma blocks. The bedrock extractor gets endless quartz, raw gold and raw cobalt from them."
+		"&aTip:&r a boulder of blackstone with quartz ore, gilded blackstone and cobalt ore in blackstone on a Nether floor marks a node far below."
+		"Very rarely, a basalt boulder with a few ancient debris marks a node of ancient debris. The extractor mines it four times slower."
 		"&cWarning:&r the floor is deep under the lava seas. Bring fire resistance before you dig down."
 	]
 	"chapter.1EED214746EC3A61.title": "&#8E7CFFApplied Energistics"

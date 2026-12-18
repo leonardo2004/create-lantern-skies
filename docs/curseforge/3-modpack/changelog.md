@@ -23,9 +23,17 @@
 
 **New resource nodes for Oritech's bedrock extractor** (Lantern Skies Core 2.7.0).
 
-- Zinc, lead and lithium in common patches; titanium, thorium and mithril in rare ones, in the overworld.
-- Cobalt and gold on the bedrock floor of the Nether, under magma blocks. A blackstone boulder with gilded blackstone and the new cobalt ore in blackstone marks them.
+- Groups of ores that belong together, and the rarer the ore, the rarer its group: zinc and lead, lithium and titanium, thorium and uranium, cinnabar and mithril in the overworld.
+- Quartz, gold and cobalt on the bedrock floor of the Nether, under magma blocks; a blackstone boulder with quartz ore, gilded blackstone and the new cobalt ore in blackstone marks them. Very rarely, a node of ancient debris under a basalt boulder.
 - They only generate in new chunks: explore further out in existing worlds.
+
+**Create Ore Excavation, balanced against the Deep Drill.** New veins for the metals it lacked, in the same groups as the nodes, slower than its vanilla veins; and only 2 drilling machines per vein (new worlds only: existing worlds keep their server config). The Deep Drill on a node is the fast late-game source; the drilling machine is the slower mid-game one.
+
+**Ore Processing page in EMI**, like GregTech's: for each metal, a tree of every step from the raw ore to ingots, with its yield. Look up the uses of a raw ore.
+
+**One book to start with.** New players get an Akashic Tome (new mod) holding the quest book, Materials and You and the Tattered Tome, in place of the loose books. Right-click it to pick a book.
+
+**Quest book shortcuts:** the apostrophe key (change it in Controls) and a book button beside the inventory.
 
 **Quests:** 8 new quests (840 in total):
 
@@ -34,7 +42,7 @@
 - Thaumaturge: metal purification.
 - "Every Ore Counts" was rewritten for the new chain. Progress is kept.
 
-Server owners: update the server too. JAOPCA is in the server zip.
+Server owners: update the server too. JAOPCA and Akashic Tome are in the server zip.
 
 ## Create Lantern Skies 1.0.12
 
