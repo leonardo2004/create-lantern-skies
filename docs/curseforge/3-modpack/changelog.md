@@ -24,7 +24,7 @@
 **New resource nodes for Oritech's bedrock extractor** (Lantern Skies Core 2.7.0).
 
 - Zinc, lead and lithium in common patches; titanium, thorium and mithril in rare ones, in the overworld.
-- Cobalt on the bedrock floor of the Nether, under magma blocks.
+- Cobalt and gold on the bedrock floor of the Nether, under magma blocks. A blackstone boulder with gilded blackstone and the new cobalt ore in blackstone marks them.
 - They only generate in new chunks: explore further out in existing worlds.
 
 **Quests:** 8 new quests (840 in total):

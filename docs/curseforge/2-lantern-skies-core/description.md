@@ -16,7 +16,7 @@ The companion mod of the Create: Lantern Skies modpack.
 - Modifiers that copy an enchantment (Sharpness, Haste, Smite, Reinforced and others) go as high as Apothic Enchanting takes that enchantment
 - More melting: raw and crushed ores of other mods (titanium, mithril, platinum, lithium), mob drops into the fluids their mobs give, obsidian and blaze rods
 - Mobs drop 1 to 3 nuggets instead of whole ores, raw ores, ingots and gems, with diamond and emerald nuggets added for it
-- One ore line across Create, Oritech and Thaumaturge (crushed ores and clusters in the fragment forge, clusters in the crushing wheels, every step smelts or melts), and new Oritech resource nodes: zinc, lead, lithium, titanium, thorium and mithril in the overworld, cobalt on the Nether floor
+- One ore line across Create, Oritech and Thaumaturge (crushed ores and clusters in the fragment forge, clusters in the crushing wheels, every step smelts or melts), and new Oritech resource nodes: zinc, lead, lithium, titanium, thorium and mithril in the overworld, cobalt and gold on the Nether floor (with a new cobalt ore in blackstone)
 - Fixes for the Modern Foundry port: its loot modifiers now run (Severing heads, Autosmelt, Melting, Lustrous), and recipes that pointed at old tag names work again
 - Oritech: pulverizer and grinder recipes for other mods' ores, and generator fuels from other mods (Blazing Blood included)
 - ApotSpawner Nexus: Tinkers' weapons in its tool slot gain tool experience, and with Thaumaturge the vis its mobs release goes into an essentia container next to the spawner instead of flooding the world

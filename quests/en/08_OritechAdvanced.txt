@@ -119,5 +119,6 @@ S Oritech never mapped every vein under the world.
 - Tip: boulders of these ores on the surface mark a node far below, under a pocket of oil.
 @ora_no_cobalto | Cobalt Under the Nether
 S Even the Nether hides a vein that never runs out.
-- Cobalt nodes lie on the bedrock floor of the Nether, under a pocket of magma blocks. The bedrock extractor gets endless raw cobalt from them.
+- Cobalt and gold nodes lie together on the bedrock floor of the Nether, under a pocket of magma blocks. The bedrock extractor gets endless raw cobalt and raw gold from them.
+- Tip: a boulder of blackstone, gilded blackstone and cobalt ore in blackstone on a Nether floor marks a node far below.
 - Warning: the floor is deep under the lava seas. Bring fire resistance before you dig down.

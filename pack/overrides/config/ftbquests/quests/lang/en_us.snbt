@@ -1711,7 +1711,8 @@
 	"quest.7BB6CFB0AC19F1BE.quest_desc": [
 		"&7&oEven the Nether hides a vein that never runs out.&r"
 		""
-		"Cobalt nodes lie on the bedrock floor of the Nether, under a pocket of magma blocks. The bedrock extractor gets endless raw cobalt from them."
+		"Cobalt and gold nodes lie together on the bedrock floor of the Nether, under a pocket of magma blocks. The bedrock extractor gets endless raw cobalt and raw gold from them."
+		"&aTip:&r a boulder of blackstone, gilded blackstone and cobalt ore in blackstone on a Nether floor marks a node far below."
 		"&cWarning:&r the floor is deep under the lava seas. Bring fire resistance before you dig down."
 	]
 	"chapter.1EED214746EC3A61.title": "&#8E7CFFApplied Energistics"
