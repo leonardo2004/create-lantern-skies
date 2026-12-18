@@ -162,6 +162,22 @@ public final class Driver {
                 m.setAccessible(true);
                 for (char c : line.substring(5).toCharArray()) m.invoke(mc.keyboardHandler, mc.getWindow().getWindow(), (int) c, 0);
             }
+            case "recipes" -> {  // recipes <item id>: every recipe with an ingredient that takes the item, as JSON
+                var item = net.minecraft.core.registries.BuiltInRegistries.ITEM.get(net.minecraft.resources.ResourceLocation.parse(a[1]));
+                var stack = new net.minecraft.world.item.ItemStack(item);
+                var ops = mc.level.registryAccess().createSerializationContext(com.mojang.serialization.JsonOps.INSTANCE);
+                int n = 0;
+                for (var holder : mc.level.getRecipeManager().getRecipes()) {
+                    boolean usa = false;
+                    for (var ing : holder.value().getIngredients()) usa |= !ing.isEmpty() && ing.test(stack);
+                    if (!usa) continue;
+                    n++;
+                    String json = net.minecraft.world.item.crafting.Recipe.CODEC.encodeStart(ops, holder.value())
+                            .result().map(Object::toString).orElse("(not encodable) " + holder.value().getResultItem(mc.level.registryAccess()));
+                    log("recipe " + a[1] + " " + holder.id() + " " + json);
+                }
+                log("recipes " + a[1] + " " + n);
+            }
             case "emihas" -> {  // emihas <item id>...: whether each item is in EMI's index (hidden items are not)
                 java.util.Set<String> ids = new java.util.HashSet<>();
                 for (Object st : (java.util.Collection<?>) Class.forName("dev.emi.emi.registry.EmiStackList").getField("filteredStacks").get(null))
@@ -185,6 +201,10 @@ public final class Driver {
             }
             case "close" -> {
                 if (screen != null) screen.onClose();
+            }
+            case "load" -> {  // load <save folder>: open an existing world from saves/
+                mc.createWorldOpenFlows().openWorld(a[1], () -> log("load failed " + a[1]));
+                log("loading world " + a[1]);
             }
             case "world" -> {
                 LevelSettings settings = new LevelSettings(a[1], GameType.CREATIVE, false, Difficulty.NORMAL, true,

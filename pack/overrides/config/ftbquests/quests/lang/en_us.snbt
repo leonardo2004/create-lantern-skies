@@ -1492,8 +1492,17 @@
 	"quest.022A6B5594D0A299.quest_desc": [
 		"&7&oThe pulverizer is no longer picky.&r"
 		""
-		"The pulverizer and grinder now take the ores of the other mods too: titanium, cobalt, lithium, thorium, nitrate, cerulean crystal, raw cinnabar and raw zinc."
-		"Raw titanium, lithium and zinc become crushed ore plus nuggets (1.33 ingots); the grinder adds a byproduct on top."
+		"Every metal of the pack now has the full Oritech ore line: zinc, lead, titanium, lithium, cobalt, thorium and mithril get clumps, gems and dusts like iron."
+		"The pulverizer turns a raw ore into 1 dust and 3 small dusts (1.33 ingots). It takes nitrate, cerulean crystal and raw cinnabar too."
+		"&aTip:&r every step of the ore line can be the last one. Whatever you hold smelts or melts, so stop where your factory is today and add machines later."
+	]
+	"quest.5C9E3AB46C8E7332.title": "Ore into Gems"
+	"quest.5C9E3AB46C8E7332.quest_desc": [
+		"&7&oSpun clean, an ore gives up more than it seemed to hold.&r"
+		""
+		"The centrifuge turns a clump into gems: 1 dry, 2 with water, 3 with sulfuric acid. Crushed ores from Create count as clumps."
+		"A gem smelts into 1 ingot, and 2 gems make 3 ingots in a heated Create mixer or in the foundry."
+		"&bTry it:&r crushing wheels, a centrifuge with water and a heated mixer already give 3 ingots per raw ore."
 	]
 	"chapter.0AB8E0AAD5642D15.title": "&#A596FFOritech: The Frontier"
 	"quest.0FDC60D10E2EEC92.title": "Enderic Lens"
@@ -1660,6 +1669,50 @@
 		"&7&oBlood of the blaze, heat of the forge.&r"
 		""
 		"The lava generator also burns Blazing Blood from the smeltery, twice as long as lava, and Quickened Lava from Create: Thaumaturgy."
+	]
+	"quest.36D6C90EFED090D5.title": "Clumps"
+	"quest.36D6C90EFED090D5.quest_desc": [
+		"&7&oThe fragment forge breaks ore along its seams.&r"
+		""
+		"The fragment forge turns a raw ore into 1 clump and 3 small clumps (9 small ones make a clump): 1.33 clumps, plus a byproduct for some metals."
+		"A clump smelts into an ingot, melts in the smeltery or goes on to the centrifuge: 3 gems with sulfuric acid."
+		"It takes every metal of the pack: iron, copper, gold, nickel, platinum, zinc, lead, titanium, lithium, cobalt, thorium and mithril."
+	]
+	"quest.44155851591A9762.title": "Crushing Wheels First"
+	"quest.44155851591A9762.quest_desc": [
+		"&7&oTwo factories working together beat either one alone.&r"
+		""
+		"Crushed ores from Create's crushing wheels go in the fragment forge too, and give 1 clump and 6 small clumps: 1.67 instead of 1.33."
+		"&bTry it:&r crushing wheels, fragment forge, centrifuge with acid and atomic forge give 10 ingots per raw ore."
+	]
+	"quest.30E1353B9F1791AD.title": "Gems into Dust"
+	"quest.30E1353B9F1791AD.quest_desc": [
+		"&7&oLight splits a gem into more metal than it seemed to hold.&r"
+		""
+		"The atomic forge turns 1 gem and 2 fluxite into 2 dusts, and each dust smelts into an ingot."
+		"With the fragment forge and a centrifuge with acid, that makes 8 ingots per raw ore."
+	]
+	"quest.2B255945E3774AE7.title": "Ore in the Refinery"
+	"quest.2B255945E3774AE7.quest_desc": [
+		"&7&oHellfire burns away everything that is not metal.&r"
+		""
+		"The refinery takes a raw ore and 250 mB of sheol fire and gives 2 clumps, with 100 mB of lava back."
+		"With a centrifuge with acid and the atomic forge, that makes 12 ingots per raw ore, the best line without magic."
+	]
+	"quest.1B0FE0B921B7A0D0.title": "New Nodes"
+	"quest.1B0FE0B921B7A0D0.quest_desc": [
+		"&7&oOritech never mapped every vein under the world.&r"
+		""
+		"New resource nodes lie on the bedrock: zinc, lead and lithium in common patches; titanium, thorium and mithril in rare ones."
+		"The bedrock extractor mines them like Oritech's own nodes: endless raw ore, ready for the whole ore line."
+		"&aTip:&r boulders of these ores on the surface mark a node far below, under a pocket of oil."
+	]
+	"quest.7BB6CFB0AC19F1BE.title": "Cobalt Under the Nether"
+	"quest.7BB6CFB0AC19F1BE.quest_desc": [
+		"&7&oEven the Nether hides a vein that never runs out.&r"
+		""
+		"Cobalt nodes lie on the bedrock floor of the Nether, under a pocket of magma blocks. The bedrock extractor gets endless raw cobalt from them."
+		"&cWarning:&r the floor is deep under the lava seas. Bring fire resistance before you dig down."
 	]
 	"chapter.1EED214746EC3A61.title": "&#8E7CFFApplied Energistics"
 	"quest.316A89697D39192E.title": "Fallen Sky"
@@ -3809,6 +3862,14 @@
 		""
 		"Studying the forbidden leaves marks: warp affects your mind and body."
 		"&cWarning:&r some of it fades with time, some may stay. Read the journal before researching anything that looks dangerous."
+	]
+	"quest.7F9CA1EE3D74AC3A.title": "Metal Purification"
+	"quest.7F9CA1EE3D74AC3A.quest_desc": [
+		"&7&oOrder and metal, stirred together, purify an ore.&r"
+		""
+		"In the crucible, a raw ore with 5 Metallum and 5 Ordo becomes a cluster (research: Metal Purification). Every metal of the ore line has one."
+		"A cluster smelts into 2 ingots. Create's crushing wheels turn it into 2.5 crushed ores, Oritech's fragment forge into 2 clumps and 6 small clumps."
+		"&aTip:&r crucible, crushing wheels, fragment forge, centrifuge with acid and atomic forge give 25 ingots per raw ore, the richest line in the pack."
 	]
 	"chapter.719C1474385381FC.title": "&#F08FD6Thaumaturge: Arts"
 	"quest.44EBAA138EADCC09.title": "Essentia Smeltery"

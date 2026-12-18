@@ -760,12 +760,173 @@
 				"460283CBAADE89B5"
 			]
 		}
+		{
+			id: "36D6C90EFED090D5"
+			x: 7.0d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "oritech:iron_clump"
+			}
+			tasks: [
+				{
+					id: "5E080C6315BC9C82"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:iron_clump"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "70E6A6DBC1BF1B9B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"60B446B5F27D3BBB"
+			]
+		}
+		{
+			id: "44155851591A9762"
+			x: 5.25d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "create:crushed_raw_iron"
+			}
+			tasks: [
+				{
+					id: "43BD8CAC21DC1D58"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "79883DFA8B0EE3C3"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"36D6C90EFED090D5"
+			]
+		}
+		{
+			id: "30E1353B9F1791AD"
+			x: 8.75d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "oritech:iron_dust"
+			}
+			tasks: [
+				{
+					id: "5D83590DA4BE2D07"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:iron_dust"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "4370A49448455D3D"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"418DB3D8B3B15EFA"
+				"36D6C90EFED090D5"
+			]
+		}
+		{
+			id: "2B255945E3774AE7"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "oritech:still_sheol_fire_bucket"
+			}
+			tasks: [
+				{
+					id: "49FF4C730825559D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "146D1FE890E52996"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"0BF54590E83C804B"
+			]
+		}
+		{
+			id: "1B0FE0B921B7A0D0"
+			x: 14.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "caminhos:resource_node_zinc"
+			}
+			tasks: [
+				{
+					id: "475934514BBD7914"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "74DC8335BA07DDE6"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"057FA0B0A7687C01"
+			]
+		}
+		{
+			id: "7BB6CFB0AC19F1BE"
+			x: 15.75d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "caminhos:resource_node_cobalt"
+			}
+			tasks: [
+				{
+					id: "3A5498AB4612B6C7"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0D37498DE2EDC172"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"1B0FE0B921B7A0D0"
+			]
+		}
 	]
 	quest_links: []
 	images: [
 		{
 			x: 8.075d
-			y: -4.7d
+			y: -6.2d
 			width: 14.5312d
 			height: 1.5d
 			rotation: 0.0d

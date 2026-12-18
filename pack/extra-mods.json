@@ -355,5 +355,12 @@
   "fileID": 8127603,
   "sha1": "f9a58fa95780f4b045d30559c1fdaedaa7f0fba3",
   "why": "one item per material: duplicate ores and metals of different mods unified (player feedback, 2026-12-17)"
+ },
+ {
+  "file": "JAOPCA-1.21.1-5.0.17.27.jar",
+  "projectID": 266936,
+  "fileID": 10376638,
+  "sha1": "13d31652ad59f4063da9cacefe5594737ec8f100",
+  "why": "full Oritech and Create ore chains for every metal of the pack (1.1.0)"
  }
 ]

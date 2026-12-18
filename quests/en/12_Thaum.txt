@@ -59,3 +59,8 @@ S Magic is a lake. Stir it carelessly and the mud rises.
 S Some pages look back.
 - Studying the forbidden leaves marks: warp affects your mind and body.
 - Warning: some of it fades with time, some may stay. Read the journal before researching anything that looks dangerous.
+@th_clusters | Metal Purification
+S Order and metal, stirred together, purify an ore.
+- In the crucible, a raw ore with 5 Metallum and 5 Ordo becomes a cluster (research: Metal Purification). Every metal of the ore line has one.
+- A cluster smelts into 2 ingots. Create's crushing wheels turn it into 2.5 crushed ores, Oritech's fragment forge into 2 clumps and 6 small clumps.
+- Tip: crucible, crushing wheels, fragment forge, centrifuge with acid and atomic forge give 25 ingots per raw ore, the richest line in the pack.

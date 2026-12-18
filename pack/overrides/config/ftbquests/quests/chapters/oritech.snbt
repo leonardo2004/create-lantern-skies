@@ -622,6 +622,36 @@
 				"0705AB6BAB22E6CB"
 			]
 		}
+		{
+			id: "5C9E3AB46C8E7332"
+			x: 14.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "oritech:iron_gem"
+			}
+			tasks: [
+				{
+					id: "3664490D9799A8FE"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:iron_gem"
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "0BE93884548C7D35"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"4D853DF7FE2BE552"
+			]
+		}
 	]
 	quest_links: [
 		{

@@ -29,8 +29,9 @@ S Why settle for one ingot when the same rock can give more?
 - Tip: it is the first machine worth leaving on all the time. It also crushes Create zinc.
 @ori_minerios | Every Ore Counts
 S The pulverizer is no longer picky.
-- The pulverizer and grinder now take the ores of the other mods too: titanium, cobalt, lithium, thorium, nitrate, cerulean crystal, raw cinnabar and raw zinc.
-- Raw titanium, lithium and zinc become crushed ore plus nuggets (1.33 ingots); the grinder adds a byproduct on top.
+- Every metal of the pack now has the full Oritech ore line: zinc, lead, titanium, lithium, cobalt, thorium and mithril get clumps, gems and dusts like iron.
+- The pulverizer turns a raw ore into 1 dust and 3 small dusts (1.33 ingots). It takes nitrate, cerulean crystal and raw cinnabar too.
+- Tip: every step of the ore line can be the last one. Whatever you hold smelts or melts, so stop where your factory is today and add machines later.
 @ori_fornalha | Powered Furnace
 S Silent, clean and with no piles of coal.
 - Smelts using energy. Optional comfort, but handy next to the pulverizer.
@@ -87,3 +88,8 @@ S A good factory never asks you to carry anything.
 S What the farm throws away comes back as electricity.
 - Burns biomass from 64 RF/t. Great next to an automatic farm.
 - How: it uses biosteel and a flux gate, so come back after the lasers.
+@ori_gemas | Ore into Gems
+S Spun clean, an ore gives up more than it seemed to hold.
+- The centrifuge turns a clump into gems: 1 dry, 2 with water, 3 with sulfuric acid. Crushed ores from Create count as clumps.
+- A gem smelts into 1 ingot, and 2 gems make 3 ingots in a heated Create mixer or in the foundry.
+- Try it: crushing wheels, a centrifuge with water and a heated mixer already give 3 ingots per raw ore.

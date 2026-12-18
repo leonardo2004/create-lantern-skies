@@ -3,7 +3,7 @@
 	#Crushing Thaumaturge's amber, cinnabar and quartz ores.
 	ore_crushing = true
 	#Crushing native clusters into crushed ores.
-	cluster_crushing = true
+	cluster_crushing = false
 	#Purifying raw zinc into a Native Zinc Cluster in a crucible, and smelting it.
 	zinc_cluster = true
 	#Milling shimmerleaf and cinderpearl.

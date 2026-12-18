@@ -95,3 +95,29 @@ S Two particles, one collision and something new in the universe.
 S Few explore the frontier. You are building a home on it.
 - Goal of your choice: complete any 4 of the 9 quests connected here.
 - Equipment, power or mining: specialize.
+@ora_aglomerados | Clumps
+S The fragment forge breaks ore along its seams.
+- The fragment forge turns a raw ore into 1 clump and 3 small clumps (9 small ones make a clump): 1.33 clumps, plus a byproduct for some metals.
+- A clump smelts into an ingot, melts in the smeltery or goes on to the centrifuge: 3 gems with sulfuric acid.
+- It takes every metal of the pack: iron, copper, gold, nickel, platinum, zinc, lead, titanium, lithium, cobalt, thorium and mithril.
+@ora_ponte | Crushing Wheels First
+S Two factories working together beat either one alone.
+- Crushed ores from Create's crushing wheels go in the fragment forge too, and give 1 clump and 6 small clumps: 1.67 instead of 1.33.
+- Try it: crushing wheels, fragment forge, centrifuge with acid and atomic forge give 10 ingots per raw ore.
+@ora_poeira | Gems into Dust
+S Light splits a gem into more metal than it seemed to hold.
+- The atomic forge turns 1 gem and 2 fluxite into 2 dusts, and each dust smelts into an ingot.
+- With the fragment forge and a centrifuge with acid, that makes 8 ingots per raw ore.
+@ora_refino_minerio | Ore in the Refinery
+S Hellfire burns away everything that is not metal.
+- The refinery takes a raw ore and 250 mB of sheol fire and gives 2 clumps, with 100 mB of lava back.
+- With a centrifuge with acid and the atomic forge, that makes 12 ingots per raw ore, the best line without magic.
+@ora_nos | New Nodes
+S Oritech never mapped every vein under the world.
+- New resource nodes lie on the bedrock: zinc, lead and lithium in common patches; titanium, thorium and mithril in rare ones.
+- The bedrock extractor mines them like Oritech's own nodes: endless raw ore, ready for the whole ore line.
+- Tip: boulders of these ores on the surface mark a node far below, under a pocket of oil.
+@ora_no_cobalto | Cobalt Under the Nether
+S Even the Nether hides a vein that never runs out.
+- Cobalt nodes lie on the bedrock floor of the Nether, under a pocket of magma blocks. The bedrock extractor gets endless raw cobalt from them.
+- Warning: the floor is deep under the lava seas. Bring fire resistance before you dig down.

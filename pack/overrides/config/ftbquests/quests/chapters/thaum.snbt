@@ -370,6 +370,36 @@
 				}
 			]
 		}
+		{
+			id: "7F9CA1EE3D74AC3A"
+			x: 5.25d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "thaumaturge:cluster_iron"
+			}
+			tasks: [
+				{
+					id: "18EC11EC11C5CE22"
+					type: "item"
+					item: {
+						count: 1
+						id: "thaumaturge:cluster_iron"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "39E7EC4BAE98A029"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			dependencies: [
+				"3896E4DC5A295ADC"
+			]
+		}
 	]
 	quest_links: [
 		{
