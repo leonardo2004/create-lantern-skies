@@ -1,11 +1,11 @@
 """Builds the dedicated-server pack: mods (client-only ones left out), config, defaultconfigs and a short README.
 Run after tools/export_cf.py (it needs pack/overrides). Output: dist/Create-Lantern-Skies-1.0.0-Server.zip"""
-import sys, zipfile
+import re, sys, zipfile
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pack
 
-VERSION = "1.0.12"
+VERSION = re.search(r'VERSION = .*"([^"]+)"$', (pack.ROOT / "tools/export_cf.py").read_text(), re.M).group(1)  # one version, set in export_cf.py
 OUT = pack.ROOT / f"dist/Create-Lantern-Skies-{VERSION}-Server.zip"
 
 # jar name prefixes of mods that only do something on the client (checked against a real dedicated server start)
