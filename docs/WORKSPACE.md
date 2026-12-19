@@ -120,7 +120,7 @@ python3 tools/export_cf.py         # dist/Create-Lantern-Skies-<version>-CurseFo
 python3 tools/export_server.py     # dist/Create-Lantern-Skies-<version>-Server.zip
 ```
 
-Version: `VERSION` in both export scripts. The CurseForge zip only references mods (manifest); the server zip carries the
+Version: `VERSION` in `tools/export_cf.py`; `tools/export_server.py` reads it from there. The CurseForge zip only references mods (manifest); the server zip carries the
 server-side jars, without client-only mods and without the 6 mods whose licence forbids redistribution (the server README
 tells the owner to download them).
 
@@ -175,4 +175,3 @@ The current file IDs are in `pack/own-projects.json`. The style packs are option
   art goes only into the style packs, each with its own licence.
 - **Server zips**: never include client-only mods (Sodium, Iris, Xaero's maps and the like); the server crashes. The list is
   `CLIENT_ONLY` in `tools/export_server.py`.
-- Every version bump touches two places for the modpack (`tools/export_cf.py` and `tools/export_server.py`).
