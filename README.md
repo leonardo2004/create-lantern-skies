@@ -1,5 +1,7 @@
 # Create: Lantern Skies
 
+[![Discord](https://img.shields.io/badge/Discord-LeoTL-5865F2?logo=discord&logoColor=white)](https://discord.gg/GMufGMhBe9)
+
 ![The main menu, with the ring selector](docs/images/menu.png)
 
 A NeoForge 1.21.1 modpack where engineering, magic and exploration lead to the Lantern Corps: an 850-quest book,
@@ -21,6 +23,10 @@ This repository holds how the pack is made, not the mods themselves (they come f
 
 Related projects: [Lantern Skies Core](https://github.com/leonardo2004/lantern-skies-core) (the companion mod) and the
 [Modern Foundry fork](https://www.curseforge.com/minecraft/mc-mods/modern-foundry-lantern-skies-fork).
+
+## Community and support
+
+Questions, bug reports, suggestions and news: join the [LeoTL Discord](https://discord.gg/GMufGMhBe9).
 
 ## Notes
 
