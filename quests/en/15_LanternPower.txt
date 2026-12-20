@@ -7,7 +7,8 @@ S Even the strongest light goes out if nobody feeds it.
 - How: the liquid light of every color is made with Moon rock. Follow the columns below.
 @lan_voar | First Flight
 S No wings, no propeller, without asking gravity for permission.
-- With the ring lit you can fly, and flight has speed gears.
+- With the ring lit you can fly, and flight has three speed gears: 10, 18 and 25 blocks a second.
+- Tip: for long trips, build a plane. At 256 RPM a small propeller can pull it up to 38 blocks a second, and a bearing with 16 sails up to 77.
 - How: see and adjust the Create: Lanterns keys in Options, Controls.
 - Warning: crashing at high speed deals damage and blows out craters.
 @lan_construtos | Solid Light

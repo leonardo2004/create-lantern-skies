@@ -16,7 +16,7 @@
 	#Airflow scaling for Propeller Bearings
 	# Default: 0.05000000074505806
 	# Range: 0.0 ~ 3.4028234663852886E38
-	propellerBearingAirflow = 0.05000000074505806
+	propellerBearingAirflow = 0.075
 	#.
 	#Thrust scaling for Wooden Propellers
 	# Default: 1.0
@@ -26,7 +26,7 @@
 	#Airflow scaling for Wooden Propellers
 	# Default: 0.10000000149011612
 	# Range: 0.0 ~ 3.4028234663852886E38
-	woodenPropellerAirflow = 0.10000000149011612
+	woodenPropellerAirflow = 0.15
 	#.
 	#Thrust scaling for Andesite Propellers
 	# Default: 1.0
@@ -36,7 +36,7 @@
 	#Airflow scaling for Andesite Propellers
 	# Default: 0.10000000149011612
 	# Range: 0.0 ~ 3.4028234663852886E38
-	andesitePropellerAirflow = 0.10000000149011612
+	andesitePropellerAirflow = 0.15
 	#.
 	#Thrust scaling for Smart Propellers
 	# Default: 1.0
@@ -46,7 +46,7 @@
 	#Airflow scaling for Smart Propellers
 	# Default: 0.10000000149011612
 	# Range: 0.0 ~ 3.4028234663852886E38
-	smartPropellerAirflow = 0.10000000149011612
+	smartPropellerAirflow = 0.15
 	#.
 	#kpg lifted per cubic meter of Hot Air
 	# Default: 1.5

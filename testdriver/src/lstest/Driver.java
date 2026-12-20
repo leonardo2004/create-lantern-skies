@@ -44,6 +44,7 @@ public final class Driver {
     private int waited;
     private net.minecraft.core.BlockPos digPos;
     private int digTicks;
+    private java.util.function.BooleanSupplier speedCheck;
     private int poll;
 
     public Driver() {
@@ -78,6 +79,7 @@ public final class Driver {
             for (net.minecraft.client.KeyMapping k : held) k.setDown(false);
             held.clear();
         }
+        if (speedCheck != null && speedCheck.getAsBoolean()) speedCheck = null;
         if (digPos != null) {
             Minecraft mc = Minecraft.getInstance();
             if (mc.level == null || mc.player == null || --digTicks <= 0 || mc.level.getBlockState(digPos).isAir()) {
@@ -251,6 +253,43 @@ public final class Driver {
                 mc.player.getAbilities().flying = true;
                 mc.player.onUpdateAbilities();
             }
+            case "speed" -> {  // speed <label> <ticks>: average horizontal speed from now on, in blocks a second
+                var from = mc.player.position();
+                int ticks = Integer.parseInt(a[2]);
+                long start = mc.level.getGameTime();
+                speedCheck = () -> {
+                    if (mc.player == null || mc.level.getGameTime() - start < ticks) return false;
+                    double d = mc.player.position().subtract(from).horizontalDistance() / (mc.level.getGameTime() - start) * 20;
+                    log(String.format(java.util.Locale.ROOT, "speed %s %.1f y=%.0f gliding=%s", a[1], d, mc.player.getY(), mc.player.isFallFlying()));
+                    return true;
+                };
+            }
+            case "ringfly" -> {  // ringfly: wears, lights and flies with a Green Ring. ringgear <n>: that gear (integrated server only)
+                var server = mc.getSingleplayerServer();
+                var id = mc.player.getUUID();
+                server.execute(() -> {
+                    var sp = server.getPlayerList().getPlayer(id);
+                    var ring = new net.minecraft.world.item.ItemStack(net.minecraft.core.registries.BuiltInRegistries.ITEM.get(
+                            net.minecraft.resources.ResourceLocation.parse("createlanterns:power_ring")));
+                    var result = io.github.vidarrcrib.createlanterns.ring.RingService.bestow(sp, ring);
+                    var state = io.github.vidarrcrib.createlanterns.ring.RingService.worn(sp);
+                    if (state == null) { log("ringfly not worn: " + result); return; }
+                    state.setEnergy(1000000);
+                    boolean lit = io.github.vidarrcrib.createlanterns.ring.RingService.light(sp, state, true);
+                    log("ringfly " + result + " lit=" + lit);
+                });
+            }
+            case "ringtoggle" -> {
+                var server = mc.getSingleplayerServer();
+                var id = mc.player.getUUID();
+                server.execute(() -> {
+                    var sp = server.getPlayerList().getPlayer(id);
+                    io.github.vidarrcrib.createlanterns.ring.RingFlight.toggle(sp);
+                    log("ringtoggle flying=" + io.github.vidarrcrib.createlanterns.ring.RingFlight.carries(sp)
+                            + " gears=" + java.util.Arrays.toString(io.github.vidarrcrib.createlanterns.ring.FlightLimits.gears()));
+                });
+            }
+            case "ringgear" -> log("ringgear " + io.github.vidarrcrib.createlanterns.client.flight.FlightControls.shift(mc.player, Integer.parseInt(a[1])));
             case "pos" -> {
                 var p = mc.player;
                 log("pos " + (a.length > 1 ? a[1] + " " : "") + p.level().dimension().location() + String.format(" %.2f %.2f %.2f", p.getX(), p.getY(), p.getZ())

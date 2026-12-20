@@ -37,7 +37,7 @@ S The stone never stood a chance.
 @ora_jetpack | Jetpack
 S A roar, a flash and the roof is far below.
 - Hold jump to fly.
-- Tip: turbofuel makes flight much faster. There is no hover mode.
+- Tip: turbofuel makes you pick up speed much faster, up to 25 blocks a second sideways. There is no hover mode.
 @ora_exo | Exosuit
 S Wearing the factory itself.
 - A full set of tech armor.

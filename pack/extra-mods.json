@@ -369,5 +369,12 @@
   "fileID": 7773841,
   "sha1": "6493e575f295e18fac1f7c5399c05c53caa1f7ce",
   "why": "one tome that holds the starting guide books (given by the Core on first join)"
+ },
+ {
+  "file": "gnetum-3.3.7.jar",
+  "projectID": 1220460,
+  "fileID": 9643902,
+  "sha1": "c71f592fc679664d497518ca6cb6762460a2426f",
+  "why": "redraws the HUD in parts over several frames: the HUD of this pack took a quarter of the frame time (client only)"
  }
 ]

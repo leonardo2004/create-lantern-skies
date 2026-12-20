@@ -1573,7 +1573,7 @@
 		"&7&oA roar, a flash and the roof is far below.&r"
 		""
 		"Hold jump to fly."
-		"&aTip:&r turbofuel makes flight much faster. There is no hover mode."
+		"&aTip:&r turbofuel makes you pick up speed much faster, up to 25 blocks a second sideways. There is no hover mode."
 	]
 	"quest.0B7EAB6BAA556823.title": "Exosuit"
 	"quest.0B7EAB6BAA556823.quest_desc": [
@@ -4235,7 +4235,8 @@
 	"quest.4EBD85ADECF341C0.quest_desc": [
 		"&7&oNo wings, no propeller, without asking gravity for permission.&r"
 		""
-		"With the ring lit you can fly, and flight has speed gears."
+		"With the ring lit you can fly, and flight has three speed gears: 10, 18 and 25 blocks a second."
+		"&aTip:&r for long trips, build a plane. At 256 RPM a small propeller can pull it up to 38 blocks a second, and a bearing with 16 sails up to 77."
 		"&eHow:&r see and adjust the Create: Lanterns keys in Options, Controls."
 		"&cWarning:&r crashing at high speed deals damage and blows out craters."
 	]

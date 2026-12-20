@@ -83,6 +83,13 @@ def lyrics():
     path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 
 
+LOAD_AFTER_CREATE = (
+    "aeronautics", "copycats", "create_connected", "create_new_age", "create_radar", "createaddition", "createbigcannons",
+    "createdeco", "createdieselgenerators", "createestrogen", "createnuclear", "createoreexcavation", "dimensional_sable",
+    "offroad", "railways", "rechiseledcreate", "rocketnautics", "schematicenergistics", "simulated", "supplementaries", "tfmg",
+)
+
+
 def tweaks():
     """Pack decisions applied on top of the copied configs, so they survive every rebuild. Each one also works on a
     config that already has it (the base is taken from the last release, see tools/setup_workspace.py --base)."""
@@ -97,6 +104,16 @@ def tweaks():
     path = OUT / "config/sable-common.toml"
     text, n = re.subn(r"(?m)^disable_udp_pipeline = .*$", "disable_udp_pipeline = true", path.read_text(encoding="utf-8"))
     assert n == 1, "sable-common.toml has no disable_udp_pipeline line"
+    path.write_text(text, encoding="utf-8")
+
+    # These mods use Create's items and blocks but don't ask to load after it, so NeoForge builds them at the same time
+    # as Create. Registrate keeps the entries in plain hash tables: now and then one gets lost and the game crashes on
+    # startup (seen: "unbound value create:sand_paper"). Railways Navigator is not here because it asks to load before.
+    path = OUT / "config/fml.toml"
+    order = "".join(f'\n{mod} = ["+create"]' for mod in LOAD_AFTER_CREATE)
+    text, n = re.subn(r"(?ms)^(?:dependencyOverrides = \{\}|\[dependencyOverrides\].*)\s*\Z", f"[dependencyOverrides]{order}\n",
+                      path.read_text(encoding="utf-8"))
+    assert n == 1, "fml.toml: dependencyOverrides not found"
     path.write_text(text, encoding="utf-8")
 
     # ServerCore lowers mob caps and tick/simulation distance by itself while the server is over 35 ms per tick
@@ -115,6 +132,13 @@ def tweaks():
     for chave in ("crashExplosions", "craters", "spaceFlight"):
         text, n = re.subn(rf"(?m)^(\s*){chave} = (?:true|false)$", rf"\1{chave} = false", text)
         assert n == 1, f"createlanterns-server.toml: {chave} not found"
+    # Planes come first: an Aeronautics propeller stops pulling at airflow x RPM blocks a second when small (38 at 256
+    # RPM) and at airflow x RPM x sqrt(sails) on a bearing (77 with 16 sails), set below. The ring went
+    # up to 1000: it and the constructs it rides stop at 25, like rockets and jetpacks (caminhos-server.toml, [voo])
+    for secao in ("flight", "ride"):
+        for chave, valor in {"topSpeed": "25", "gears": "[10, 18, 25]", "gearStep": "0"}.items():
+            text, n = re.subn(rf"(?ms)^(\[{secao}\]\n(?:(?!^\[).)*?^\s*{chave} = )[^\n]*$", rf"\g<1>{valor}", text, count=1)
+            assert n == 1, f"createlanterns-server.toml: {secao}.{chave} not found"
     # Calling balance: the giving lights (blue, indigo, violet) get few deed points and lose them to the common combat
     # and treasure deeds of their opposites (yellow, orange, red), so it was harder to become a Star Sapphire than a
     # Black Lantern. Their bars come down and their deeds are worth more; black (blackTimes) and white stay the rarest.
@@ -131,6 +155,13 @@ def tweaks():
     lista = ", ".join(f'"{k}={v}"' for k, v in feitos.items())
     text, n = re.subn(r"(?m)^(\s*)deedWorths = \[.*\]$", rf"\1deedWorths = [{lista}]", text)
     assert n == 1, "createlanterns-server.toml: deedWorths not found"
+    path.write_text(text, encoding="utf-8")
+    # Aeronautics propellers: 50% more top speed, same thrust from a standstill
+    path = OUT / "config/aeronautics-server.toml"
+    text = path.read_text(encoding="utf-8")
+    for helice, valor in {"propellerBearing": "0.075", "woodenPropeller": "0.15", "andesitePropeller": "0.15", "smartPropeller": "0.15"}.items():
+        text, n = re.subn(rf"(?m)^(\s*{helice}Airflow = ).*$", rf"\g<1>{valor}", text)
+        assert n == 1, f"aeronautics-server.toml: {helice}Airflow not found"
     path.write_text(text, encoding="utf-8")
     # Spawners were too strong (a captured spawner plus the ApotSpawner Nexus is an item farm with no killing room): Carry On
     # cannot move them (Silk Touch is the only way, and now costs 1000 durability, see extra-config/apothic_spawners.cfg), and the

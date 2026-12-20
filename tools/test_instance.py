@@ -2,7 +2,7 @@
 """Creates or refreshes the Prism test instance from the pack contents. It writes only inside that
 instance; worlds created there are kept between refreshes.
 
-    python3 test_instance.py [--memory MB] [--no-driver]"""
+    python3 test_instance.py [--memory MB] [--no-driver] [--mute]"""
 import argparse, json, shutil, subprocess, sys
 from pathlib import Path
 
@@ -18,6 +18,7 @@ def main():
     args = argparse.ArgumentParser()
     args.add_argument("--memory", type=int, default=3072)
     args.add_argument("--no-driver", action="store_true")
+    args.add_argument("--mute", action="store_true", help="master volume 0; it stays at 0 in the instance until raised again")
     args = args.parse_args()
 
     marker = INSTANCE / ".lantern-skies-test"
@@ -37,10 +38,10 @@ def main():
     if not args.no_driver:
         shutil.copy(pack.ROOT / "testdriver/build/lstestdriver.jar", game / "mods/lstestdriver.jar")
 
-    # test-only settings: muted, keeps running when another window has focus
+    # test-only settings: keeps running when another window has focus; silent only with --mute
     options_file = game / "options.txt"  # the pack no longer ships one (1.0.6): keep the instance's own, if any
     options = options_file.read_text().splitlines() if options_file.exists() else []
-    forced = {"pauseOnLostFocus": "false", "soundCategory_master": "0.0"}
+    forced = {"pauseOnLostFocus": "false"} | ({"soundCategory_master": "0.0"} if args.mute else {})
     options = [f"{k}:{forced.pop(k)}" if (k := line.split(":", 1)[0]) in forced else line for line in options]
     options += [f"{k}:{v}" for k, v in forced.items()]
     (game / "options.txt").write_text("\n".join(options) + "\n")
