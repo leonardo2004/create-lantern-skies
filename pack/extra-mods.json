@@ -376,5 +376,12 @@
   "fileID": 9643902,
   "sha1": "c71f592fc679664d497518ca6cb6762460a2426f",
   "why": "redraws the HUD in parts over several frames: the HUD of this pack took a quarter of the frame time (client only)"
+ },
+ {
+  "file": "e4mc-neoforge-6.2.3.jar",
+  "projectID": 849519,
+  "fileID": 9030241,
+  "sha1": "7127478b19531091257b3f58cd734a638200e481",
+  "why": "Open to LAN reachable over the internet (e4mc.link relay); only the host needs it (client only)"
  }
 ]

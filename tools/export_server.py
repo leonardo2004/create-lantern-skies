@@ -14,7 +14,7 @@ CLIENT_ONLY = (
     "moreculling", "dynamic-fps", "zume-", "xaerominimap", "xaeroworldmap", "MouseTweaks", "Controlling",
     "ToastControl", "Searchables", "showthelyrics", "CraftPresence", "UniLib", "athena-", "fusion-",
     "BetterAdvancements", "particle_core", "cloth-config", "bbe-", "gpumemleakfix-", "soundsbegone-",
-    "gnetum-",
+    "gnetum-", "e4mc-",
     # Cupboard only serves GPU Memory Leak Fix and Memory Settings (client RAM warning); neither has networking,
     # and both are All Rights Reserved, so they stay out of the server pack
     "cupboard-", "memorysettings-",
