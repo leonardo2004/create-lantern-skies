@@ -8,8 +8,8 @@ S A pale metal, common and indispensable, opens the door to a new technology.
 @ori_aco | Steel and Coils
 S Tough and magnetic: the base of an electric factory.
 - Steel and magnetic coils are the foundation of the machines.
-- How: early on, steel comes from iron plus coal on a crafting table. The coil uses nickel and steel.
-- Tip: with Create, a heated mixer makes steel from iron plus coal dust.
+- How: steel comes from a heated Create mixer: two iron ingots and one coal give two steel ingots. The coil uses nickel and steel.
+- Tip: the same mixer makes electrum and adamant. None of the three come from a crafting table anymore.
 @ori_gerador | First Current
 S It coughs, warms up and then the lights come on.
 - Burns furnace fuel and makes 32 RF/t.
@@ -18,14 +18,15 @@ S It coughs, warms up and then the lights come on.
 @ori_cabos | Cables and Wrench
 S Energy that stays put is useless.
 - Cables carry energy; the wrench configures connections.
-- How: cables use electrum. Click the end of a cable with the wrench to connect or disconnect it; sneak and click to pick it up.
+- How: cables use electrum, which is gold and redstone in a heated Create mixer. Click the end of a cable with the wrench to connect or disconnect it; sneak and click to pick it up.
 @ori_motor | Motors
 S The muscle of every machine still to come.
 - Almost every machine takes motors.
-- How: nickel, steel and coils on a crafting table. Later the assembler is cheaper.
+- How: an Electron Tube from Create, steel and coils on a crafting table. Later the assembler is cheaper.
 @ori_triturador | Doubling Ores
 S Why settle for one ingot when the same rock can give more?
 - The pulverizer turns ore into dust and yields more than direct smelting.
+- How: iron, motors and a Create millstone in the middle.
 - Tip: it is the first machine worth leaving on all the time. It also crushes Create zinc.
 @ori_minerios | Every Ore Counts
 S The pulverizer is no longer picky.
@@ -43,8 +44,8 @@ S Some machines are bigger than the block they live in.
 - Tip: better cores do not speed anything up. They unlock more addons.
 @ori_fundicao | Alloys at Scale
 S Two materials go in, one alloy comes out.
-- The Oritech foundry uses much less material than the crafting table.
-- How: electrum is gold plus redstone; adamant is diamond plus nickel; steel is iron plus coal dust.
+- The Oritech foundry makes alloys with electricity, without a blaze burner.
+- How: it is built with a Create basin, copper, electrum and a motor. Inside it, electrum is gold plus redstone; adamant is diamond plus nickel; steel is iron plus coal dust.
 - Tip: it makes Create brass from copper plus zinc without a blaze.
 @ori_adamantina | Adamant
 S As hard as the name promises.
@@ -53,7 +54,7 @@ S As hard as the name promises.
 @ori_montador | The Assembler
 S The machine that helps build the other machines.
 - Assembles components on its own in a 2x2 grid, using less material than the crafting table.
-- How: it uses crafters, a blast furnace, motors and adamant.
+- How: it uses two mechanical crafters from Create, a blast furnace, motors, copper and adamant.
 - Tip: ingredient order does not matter.
 @ori_centrifuga | Centrifuge
 S Spin fast enough and things reveal what they are made of.

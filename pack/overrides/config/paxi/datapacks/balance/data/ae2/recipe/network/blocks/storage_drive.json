@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "tag": "c:ingots/iron"
+    },
+    "b": {
+      "item": "ae2:engineering_processor"
+    },
+    "c": {
+      "item": "ae2:fluix_glass_cable"
+    },
+    "Z": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "pattern": [
+    "aba",
+    "c c",
+    "aZa"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:drive"
+  }
+}

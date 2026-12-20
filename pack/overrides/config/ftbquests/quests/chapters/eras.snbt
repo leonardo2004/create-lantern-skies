@@ -1,0 +1,299 @@
+{
+	id: "2D6207BD10A2AE96"
+	group: "2C646D3654C0F168"
+	order_index: 1
+	filename: "eras"
+	icon: {
+		count: 1
+		id: "caminhos:skybound_core"
+	}
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "2F7B2380404332CF"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			tasks: [
+				{
+					id: "495CA066FA2058E8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3D35FC571B2CA3EA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"2F68A957612AAE4F"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "3A557E847BDA007A"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:electron_tube"
+			}
+			tasks: [
+				{
+					id: "73175DC3617C5E07"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "590000F9D99BE651"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			dependencies: [
+				"2F7B2380404332CF"
+			]
+			shape: "gear"
+		}
+		{
+			id: "6EC6225995811529"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:brass_casing"
+			}
+			tasks: [
+				{
+					id: "3B52F82EDBAB62DD"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2A41942C318B0E43"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"3A557E847BDA007A"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "21683D2BD8EC1143"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			tasks: [
+				{
+					id: "044C2F13995A3C60"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2EB42DAADA6E8DEC"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			dependencies: [
+				"6EC6225995811529"
+			]
+			shape: "gear"
+		}
+		{
+			id: "15D8C2D822703D0D"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "oritech:motor"
+			}
+			tasks: [
+				{
+					id: "034E528F354B0D12"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "66B01D8228C35E94"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"21683D2BD8EC1143"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "7F61C4E00551D7B2"
+			x: 14.0d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "oritech:processing_unit"
+			}
+			tasks: [
+				{
+					id: "7954D6C003D3527F"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:processing_unit"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "412F124936CAAAD9"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			dependencies: [
+				"15D8C2D822703D0D"
+			]
+			shape: "gear"
+		}
+		{
+			id: "22F26805BFD790C7"
+			x: 10.5d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "ae2:pattern_provider"
+			}
+			tasks: [
+				{
+					id: "4B352E05ED39D2EA"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4AD0DF6EF4D56C12"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"7F61C4E00551D7B2"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "1FBF60C807222C0B"
+			x: 7.0d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "caminhos:skybound_core"
+			}
+			tasks: [
+				{
+					id: "6B26A85DE3A06075"
+					type: "item"
+					item: {
+						count: 1
+						id: "caminhos:skybound_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "25957AB31D813E2F"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			dependencies: [
+				"22F26805BFD790C7"
+			]
+			shape: "gear"
+		}
+		{
+			id: "3E4B51FEAB184664"
+			x: 3.5d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "rocketnautics:rocket_thruster"
+			}
+			tasks: [
+				{
+					id: "2D241BECFD2A97EF"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "351013A3786CCD7C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			dependencies: [
+				"1FBF60C807222C0B"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+		{
+			id: "421949739BA46D86"
+			x: 0.0d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "rocketnautics:space_helmet"
+			}
+			tasks: [
+				{
+					id: "54D773CFDE49BDEC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "52C2C5B251C49452"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+			dependencies: [
+				"3E4B51FEAB184664"
+				"2B8E984E8E32B403"
+			]
+			size: 1.8d
+			shape: "hexagon"
+		}
+	]
+	quest_links: []
+	images: []
+}

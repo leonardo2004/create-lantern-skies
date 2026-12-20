@@ -1,5 +1,5 @@
 # Applied Energistics 2 and its Create bridges (Applied Create, Create Package, Schematic Energistics), 1.0.6
-C("Energistics", "Tecnologia", "Applied Energistics", "ae2:controller")
+C("Energistics", "Era3", "Applied Energistics", "ae2:controller")
 Q("ae_meteoro", 0, 0, "Fallen Sky", "ae2:mysterious_cube", "ae2:sky_stone_block", "lat_carcaca", [], "xp:10", tamanho=1.8, forma="hexagon")
 Q("ae_quartzo", 2, -1.5, "Certus Quartz", "ae2:certus_quartz_crystal", "ae2:certus_quartz_crystal*8", "ae_meteoro", [], "xp:10")
 Q("ae_brotos", 4, -1.5, "Budding Certus", "ae2:flawless_budding_quartz", "ae2:growth_accelerator", "ae_quartzo", [], "xp:15")

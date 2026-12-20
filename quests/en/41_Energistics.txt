@@ -20,7 +20,7 @@ S Charged crystal, mixed with redstone and quartz.
 @ae_prensas | The Four Presses
 S Every processor starts with a stamp.
 - The Inscriber presses silicon and printed circuits. It needs the four presses from the mysterious cube: logic, calculation, engineering and silicon.
-- How: open the mysterious cube in a meteorite and build an Inscriber.
+- How: open the mysterious cube in a meteorite and build an Inscriber from iron, two mechanical presses and an Electron Tube.
 - Tip: an inscriber can copy a press if you ever need a second one.
 @ae_processadores | Processors
 S Gold, quartz, diamond and silicon, stamped together.
@@ -29,18 +29,22 @@ S Gold, quartz, diamond and silicon, stamped together.
 @ae_rede | The ME Network
 S One controller to tie it all together.
 - The ME Controller runs the network. Cables carry channels: a normal cable carries 8, a dense cable 32.
+- How: sky stone, fluix and a Precision Mechanism.
 - Power: an Energy Acceptor takes Forge Energy; with Applied Create, a Kinetic Energy Acceptor takes rotation from Create.
 @ae_disco | Storage
 S Every chest you own, in one terminal.
 - An ME Drive holds 10 storage cells. A 1k cell stores up to 63 kinds of items.
+- The drive and the ME Chest each take a Precision Mechanism.
 - How: drive, a 1k item cell and a terminal on the network.
 @ae_crafting | Autocrafting
 S Ask for it, and the network makes it.
 - Encode a pattern in the Pattern Encoding Terminal and put it in a Pattern Provider next to a machine. Crafting units (CPU) plan the job.
+- How: pattern providers and crafting units each take a Processing Unit from Oritech.
 - Tip: a pattern provider pushes the ingredients into whatever it faces: a crafter, a furnace, a Create depot.
 @ae_montador | Molecular Assembler
 S A crafting table that works alone.
 - A Molecular Assembler next to a Pattern Provider crafts any crafting-table pattern on its own.
+- How: it takes a Processing Unit from Oritech.
 @ae_canais | Dense Cables
 S More channels, fewer cables.
 - Smart cables show their channels as lights. Dense cables carry 32 channels for big systems.

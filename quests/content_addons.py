@@ -4,7 +4,7 @@ em("Cosmos")
 Q("fg_sangue", 3, 8, "Blazing Fuel", "modernfoundry:blazing_blood_bucket", "modernfoundry:blazing_blood_bucket rocketnautics:rocket_thruster", "fg_combustivel fer_fundidor", [], "xp:20")
 Q("fg_titanio", 5, 8, "Titanium Tools", "rocketnautics:titanium_ingot", "check", "fg_chapas fer_ligas", [], "xp:20")
 
-C("Ferrovia", "Tecnologia", "Steam 'n' Rails", "railways:track_switch_brass")
+C("Ferrovia", "Era2", "Steam 'n' Rails", "railways:track_switch_brass")
 Q("fv_guia", 0, 0, "Beyond the Rails", "railways:smokestack_coalburner", "check", "lat_trem", [], "xp:10", tamanho=1.8, forma="hexagon")
 Q("fv_chave", 2, -1.5, "Track Switch", "railways:track_switch_brass", "railways:track_switch_andesite railways:track_switch_brass", "fv_guia", [], "xp:10")
 Q("fv_engate", 4, -1.5, "Coupler", "railways:track_coupler", "railways:track_coupler", "fv_chave", [], "xp:10")
@@ -20,7 +20,7 @@ Q("fv_navegador", 2, 3, "Navigator", "createrailwaysnavigator:navigator", "creat
 Q("fv_painel", 4, 3, "Advanced Display", "createrailwaysnavigator:advanced_display", "createrailwaysnavigator:advanced_display createrailwaysnavigator:advanced_display_small", "fv_navegador", [], "xp:10")
 Q("fv_relogio", 6, 3, "Station Clock", "createrailwaysnavigator:train_station_clock", "createrailwaysnavigator:train_station_clock", "fv_painel", [], "xp:10", opcional=True)
 
-C("Tfmg", "Tecnologia", "The Factory Must Grow", "tfmg:steel_ingot")
+C("Tfmg", "Era3", "The Factory Must Grow", "tfmg:steel_ingot")
 Q("tf_guia", 0, 0, "Heavy Industry", "tfmg:steel_ingot", "check", "ind_petroleo", [], "xp:10", tamanho=1.8, forma="hexagon")
 Q("tf_coque", 2, -1.5, "Coke Oven", "tfmg:coke_oven", "tfmg:coke_oven tfmg:coal_coke", "tf_guia", [], "xp:12")
 Q("tf_alto_forno", 4, -1.5, "Blast Furnace", "tfmg:blast_furnace_output", "tfmg:blast_furnace_output tfmg:blast_furnace_hatch tfmg:fireproof_brick", "tf_coque", [], "xp:15")
@@ -37,7 +37,7 @@ Q("tf_conversor", 6, 3, "Bridge to FE", "tfmg:converter", "tfmg:converter", "tf_
 Q("tf_foguete", 8, 0.75, "Rocket Grade", "tfmg:kerosene_bucket", "check", "tf_combustivel fg_combustivel", [], "xp:25")
 Q("tf_fabrica", 10, 1.5, "The Factory Grows", "tfmg:steel_ingot", "check", "tf_destilar tf_motor tf_gerador", [], "xp:50", tamanho=1.8, forma="hexagon")
 
-C("NewAge", "Tecnologia", "Create: New Age", "create_new_age:generator_coil")
+C("NewAge", "Era3", "Create: New Age", "create_new_age:generator_coil")
 Q("na_guia", 0, 0, "A Current Affair", "create_new_age:generator_coil", "check", "eng_energia", [], "xp:10", tamanho=1.8, forma="hexagon")
 Q("na_fios", 2, -1.5, "Wiring", "create_new_age:copper_wire_block", "create_new_age:copper_wire_block create_new_age:electrical_connector", "na_guia", [], "xp:10")
 Q("na_gerador", 4, -1.5, "Generator Coil", "create_new_age:generator_coil", "create_new_age:generator_coil create_new_age:carbon_brushes", "na_fios", [], "xp:15")
@@ -52,7 +52,7 @@ Q("na_combustivel", 8, 1.5, "Reactor Fuel", "create_new_age:nuclear_fuel", "crea
 Q("na_poste", 2, 3, "Street Lights", "create_new_age:street_light", "create_new_age:street_light create_new_age:lamp_post", "na_fios", [], "xp:10", opcional=True)
 Q("na_central", 10, 0.75, "Power Plant", "create_new_age:generator_coil", "check", "na_reator na_energizador", [], "xp:50", tamanho=1.8, forma="hexagon")
 
-C("Artilharia", "Tecnologia", "Big Cannons and Radars", "createbigcannons:cannon_mount")
+C("Artilharia", "Era2", "Big Cannons and Radars", "createbigcannons:cannon_mount")
 Q("ar_guia", 0, 0, "Big Guns", "createbigcannons:cannon_mount", "check", "eng_precisao", [], "xp:10", tamanho=1.8, forma="hexagon")
 Q("ar_fundicao", 2, -1.5, "Casting", "createbigcannons:basin_foundry_lid", "createbigcannons:basin_foundry_lid createbigcannons:casting_sand", "ar_guia", [], "xp:12")
 Q("ar_furo", 4, -1.5, "Boring", "createbigcannons:cannon_drill", "createbigcannons:cannon_drill createbigcannons:cannon_drill_bit", "ar_fundicao", [], "xp:12")
@@ -73,7 +73,7 @@ Q("ar_contra", 8, 3, "Jamming", "create_radar:jammer", "create_radar:jammer crea
 Q("ar_sonar", 10, 3, "Sonar", "create_radar:sonar_sensor", "create_radar:sonar_sensor create_radar:sonar_bearing", "ar_radar ab_guia", [], "xp:10", opcional=True)
 Q("ar_defesa", 10, 0.75, "Air Defense", "create_radar:radar_dish_block", "check", "ar_torre ar_municao", [], "xp:50", tamanho=1.8, forma="hexagon")
 
-C("Oficina", "Espaco", "Aero Workshop", "createpropulsion:thruster")
+C("Oficina", "Era2", "Aero Workshop", "createpropulsion:thruster")
 Q("ao_guia", 0, 0, "More Than Balloons", "createpropulsion:thruster", "check", "eng_voo", [], "xp:10", tamanho=1.8, forma="hexagon")
 Q("ao_propulsor", 2, -1.5, "Thruster", "createpropulsion:thruster", "createpropulsion:thruster", "ao_guia", [], "xp:15")
 Q("ao_combustivel", 4, -1.5, "Thruster Fuel", "createpropulsion:turpentine_bucket", "createpropulsion:turpentine_bucket createpropulsion:pine_resin", "ao_propulsor", [], "xp:12")

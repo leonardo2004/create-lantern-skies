@@ -6,6 +6,7 @@ S Lift is only half of flying.
 @ao_propulsor | Thruster
 S Push, rather than float.
 - The thruster pushes a ship in the direction it faces. It takes fluid fuel through its inputs, and larger thrusters have more of them.
+- Warning: fuel thrusters need air. They weaken above a height of 2000 blocks and stop at 4000, so reaching space takes a rocket.
 @ao_combustivel | Thruster Fuel
 S What goes into the tank decides how hard it pushes.
 - Turpentine is the mod's own fuel, and pine resin is its raw material.

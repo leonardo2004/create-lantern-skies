@@ -2,7 +2,7 @@
 # tasks: "mod:item*qty"  "check"  "dim:..."  "struct:..."  "adv:..."
 
 # ====================================================================== CREATE: FUNDAMENTOS
-C("Engenheiro", "Tecnologia", "Create: Basics", "create:cogwheel")
+C("Engenheiro", "Era1", "Create: Basics", "create:cogwheel")
 
 Q("eng_andesito", 0, 0, "First Cogs", "create:andesite_alloy", "create:andesite_alloy*8", "",
   [])
@@ -32,7 +32,7 @@ Q("eng_aplicador", 6, 1, "Mechanical Hand", "create:deployer", "create:deployer"
   [], "xp:3")
 
 # ====================================================================== CREATE: LATAO, LOGISTICA E TRENS
-C("Latao", "Tecnologia", "Create: Brass and Trains", "create:brass_casing")
+C("Latao", "Era2", "Create: Brass and Trains", "create:brass_casing")
 
 Q("lat_chama", 0, 0, "Catching a Flame", "create:empty_blaze_burner", "create:empty_blaze_burner create:blaze_burner", "",
   [])
@@ -70,7 +70,7 @@ Q("lat_pedidos", 4, -2, "Automatic Orders", "create:stock_ticker", "create:stock
   [], "xp:5")
 
 # ====================================================================== CREATE: ENERGIA E INDUSTRIA
-C("Industria", "Tecnologia", "Create: Power and Industry", "createaddition:alternator")
+C("Industria", "Era2", "Create: Power and Industry", "createaddition:alternator")
 
 Q("ind_fios", 0, 0, "Wires and Coils", "createaddition:rolling_mill", "createaddition:rolling_mill createaddition:copper_spool", "",
   [])
@@ -104,7 +104,7 @@ Q("ind_forja", 3, 7, "Blaze Forge", "create_enchantment_industry:blaze_forger", 
   [], "xp:6")
 
 # ====================================================================== AERONAUTICA
-C("Aeronautica", "Tecnologia", "Aeronautics and Vehicles", "aeronautics:propeller_bearing")
+C("Aeronautica", "Era2", "Aeronautics and Vehicles", "aeronautics:propeller_bearing")
 
 Q("eng_voo", 0, 0, "Takeoff", "simulated:physics_assembler", "simulated:physics_assembler", "",
   [])
@@ -144,7 +144,7 @@ Q("aer_tunel", 2, 3, "Tunnel Borer", "offroad:borehead_bearing", "offroad:borehe
   [], "xp:5")
 
 # ====================================================================== ORITECH: FABRICA
-C("Oritech", "Tecnologia", "Oritech: The Factory", "oritech:assembler_block")
+C("Oritech", "Era3", "Oritech: The Factory", "oritech:assembler_block")
 
 Q("ori_niquel", 0, 0, "Nickel", "tfmg:nickel_ingot", "tfmg:nickel_ingot*16", "",
   [])
@@ -186,7 +186,7 @@ Q("ori_biocombustivel", 5, 2, "Green Power", "oritech:bio_generator_block", "ori
   [])
 
 # ====================================================================== ORITECH: FRONTEIRA
-C("OritechAvancado", "Tecnologia", "Oritech: The Frontier", "oritech:laser_arm_block")
+C("OritechAvancado", "Era4", "Oritech: The Frontier", "oritech:laser_arm_block")
 
 Q("ora_lente", 0, 0, "Enderic Lens", "oritech:enderic_lens", "oritech:enderic_lens", "",
   [])

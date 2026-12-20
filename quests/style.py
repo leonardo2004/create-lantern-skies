@@ -4,16 +4,19 @@ Shared by generate.py (writes the book) and art/quests.py (draws banners, shape,
 # group id: (English title, color)
 GRUPOS = {
     "Comeco": ("Start Here", "#FFD36B"),
-    "Tecnologia": ("Engineering", "#F2A94E"),
+    "Era1": ("Era I: Cogs and Canvas", "#CFC9B4"),
+    "Era2": ("Era II: Brass and Flame", "#F5C95A"),
+    "Era3": ("Era III: Sparks and Steel", "#4FE3D1"),
+    "Era4": ("Era IV: Logic and Light", "#A596FF"),
+    "Espaco": ("Era V: Beyond the Sky", "#7FA8FF"),
     "Magia": ("Arcane Arts", "#C79BFF"),
     "Mundo": ("The Frontier", "#8EE07A"),
     "Construcao": ("Master Builders", "#6FD6E6"),
     "Lanternas": ("Lantern Corps", "#4CF07A"),
-    "Espaco": ("Beyond the Sky", "#7FA8FF"),
 }
 
 CORES = {
-    "Inicio": "#FFD36B", "Encruzilhada": "#FFF0C2", "Armazenamento": "#D9B48A", "Logistica": "#E2B04F",
+    "Inicio": "#FFD36B", "Eras": "#F2A94E", "Encruzilhada": "#FFF0C2", "Armazenamento": "#D9B48A", "Logistica": "#E2B04F",
     "Engenheiro": "#CFC9B4", "Latao": "#F5C95A", "Industria": "#FF9F45", "Aeronautica": "#86D0FF",
     "Oritech": "#4FE3D1", "Energistics": "#8E7CFF", "OritechAvancado": "#A596FF", "Ferreiro": "#FF7F4D",
     "Arcanista": "#C48BFF", "Ferro": "#FF7A93", "Thaum": "#B782F0", "ThaumArtes": "#F08FD6",
@@ -27,7 +30,7 @@ CORES = {
 }
 
 # default quest shape per group; quests with a shape of their own (gear goals and so on) keep it
-FORMAS = {"Comeco": "circle", "Tecnologia": "rsquare", "Magia": "hexagon", "Mundo": "pentagon",
+FORMAS = {"Comeco": "circle", "Era1": "rsquare", "Era2": "rsquare", "Era3": "rsquare", "Era4": "rsquare", "Magia": "hexagon", "Mundo": "pentagon",
           "Construcao": "square", "Lanternas": "lantern", "Espaco": "octagon"}
 FORMAS_CAPITULO = {"Encruzilhada": "diamond"}
 

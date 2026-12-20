@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "c:plates/titanium_alloy"
+    },
+    "P": {
+      "item": "create:fluid_pipe"
+    },
+    "L": {
+      "item": "planetary_expansion:lead_sheet"
+    },
+    "M": {
+      "item": "caminhos:skybound_core"
+    },
+    "N": {
+      "item": "rocketnautics:titanium_nozzle"
+    }
+  },
+  "pattern": [
+    "APA",
+    "LML",
+    "ANA"
+  ],
+  "result": {
+    "id": "planetary_expansion:methane_thruster_mount",
+    "count": 1
+  }
+}

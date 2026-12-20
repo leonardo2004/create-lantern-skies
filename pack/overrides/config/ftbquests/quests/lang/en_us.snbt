@@ -1,12 +1,15 @@
 {
 	"file.0000000000000001.title": "&#FFD36BLantern Skies"
 	"chapter_group.2C646D3654C0F168.title": "&#FFD36BStart Here"
-	"chapter_group.7B6CFABB884CB868.title": "&#F2A94EEngineering"
+	"chapter_group.71833D0109DD2FF0.title": "&#CFC9B4Era I: Cogs and Canvas"
+	"chapter_group.41DB120DBE61B8DA.title": "&#F5C95AEra II: Brass and Flame"
+	"chapter_group.2C8D22F46286CCF1.title": "&#4FE3D1Era III: Sparks and Steel"
+	"chapter_group.08DFB12FE52380ED.title": "&#A596FFEra IV: Logic and Light"
+	"chapter_group.008DEE2B8E2ACB1C.title": "&#7FA8FFEra V: Beyond the Sky"
 	"chapter_group.01532E0CE2ABDF26.title": "&#C79BFFArcane Arts"
 	"chapter_group.32DE4A75B9F69180.title": "&#8EE07AThe Frontier"
 	"chapter_group.09850A011E646375.title": "&#6FD6E6Master Builders"
 	"chapter_group.6D226D98FF7AAD0E.title": "&#4CF07ALantern Corps"
-	"chapter_group.008DEE2B8E2ACB1C.title": "&#7FA8FFBeyond the Sky"
 	"chapter.21CA833F37D83E27.title": "&#FFD36BStart Here"
 	"reward_table.1E2934F36B1715A0.title": "Choose a gift"
 	"quest.2F68A957612AAE4F.title": "Welcome to Lantern Skies"
@@ -14,7 +17,7 @@
 		"&7&oA whole world of cogwheels, spells, ruins and stars lies ahead. Nobody will tell you where to start, and that is the fun of it.&r"
 		""
 		"This pack revolves around Create, airships (Create Aeronautics) and the rings of Create: Lanterns. Around them you will find magic, factories, space travel, exploration and building."
-		"Progression is free: no path locks another. Mix them, change course and skip whatever you do not care about."
+		"Magic, exploration, building and the rings are open from the first day. Technology grows through five eras, and each one gives a part that the next one needs: see The Five Eras."
 		"&eHow:&r on the left is a quick tour of every path; on the right, the essentials to get going; further right, the trophies that lead to Legend of the Skies."
 		"Check off the task and pick a starter kit."
 	]
@@ -110,7 +113,7 @@
 		""
 		"Create: spinning machines you can watch at work. Oritech: a high-tech electric factory. Tinkers' Construct: tools assembled from parts."
 		"Aeronautics: build airships and vehicles with real physics."
-		"Where to read: the Engineering group. Start with Create: Basics."
+		"Where to read: The Five Eras chapter, then the Era I group. Start with Create: Basics."
 	]
 	"quest.1298B37B8316BE7C.title": "Path: Magic"
 	"quest.1298B37B8316BE7C.quest_desc": [
@@ -134,7 +137,8 @@
 		""
 		"With Create Cosmonautics, ships you build yourself really fly up into space. The Moon and the corps worlds, such as Oa, are out there."
 		"&cWarning:&r the mod is in beta. Back up your world before you travel."
-		"Where to read: the Beyond the Sky group."
+		"Space is the last era: rockets need a Skybound Core, made with Create and Oritech."
+		"Where to read: the Era V group."
 	]
 	"quest.7A4C9C7AD000F3F5.title": "Path: Exploration"
 	"quest.7A4C9C7AD000F3F5.quest_desc": [
@@ -227,6 +231,81 @@
 		"Sounds Be Gone lists every sound you heard in the last minute. Press Ctrl+M and mute the ones you are tired of."
 		"Muting only affects you. Change your mind in the same screen."
 		"Check this off once you have muted something."
+	]
+	"chapter.2D6207BD10A2AE96.title": "&#F2A94EThe Five Eras"
+	"quest.2F7B2380404332CF.title": "Era I: Cogs and Canvas"
+	"quest.2F7B2380404332CF.quest_desc": [
+		"&7&oA water wheel turns, a sail fills, and the whole thing starts to move.&r"
+		""
+		"Technology in this pack grows through five eras. Each one ends with a part that the machines of the next era ask for."
+		"This era is wood, andesite and wind: basic Create, the Tinkers' forge and the first propeller planes."
+		"&aTip:&r only machines follow the eras. Magic, exploration, building, cooking and the lantern rings are open from the first day."
+		"Where to read: the Era I group. Start with Create: Basics."
+	]
+	"quest.3A557E847BDA007A.title": "Keystone: Electron Tube"
+	"quest.3A557E847BDA007A.quest_desc": [
+		"&7&oA small red light, the first one that thinks.&r"
+		""
+		"The Electron Tube opens brass machines now, and the Oritech motor and the AE2 Inscriber later."
+		"&eHow:&r sand rose quartz into polished rose quartz and combine it with an iron sheet. See it in EMI."
+	]
+	"quest.6EC6225995811529.title": "Era II: Brass and Flame"
+	"quest.6EC6225995811529.quest_desc": [
+		"&7&oBlaze burners roar and the first train leaves on time.&r"
+		""
+		"Brass brings automation: deployers, mechanical crafters, trains, diesel engines, cannons and stronger planes."
+		"A heated mixer also makes the alloys of the next era: steel, electrum and adamant no longer come from a crafting table."
+		"Where to read: the Era II group. Start with Create: Brass and Trains."
+	]
+	"quest.21683D2BD8EC1143.title": "Keystone: Precision Mechanism"
+	"quest.21683D2BD8EC1143.quest_desc": [
+		"&7&oFive passes on the line, and not one gear out of place.&r"
+		""
+		"The Precision Mechanism goes into the ME Drive, the ME Chest and the ME Controller, so a storage network needs an assembly line first."
+		"&eHow:&r a sequenced assembly of a gold sheet with cogwheels, large cogwheels and iron nuggets."
+	]
+	"quest.15D8C2D822703D0D.title": "Era III: Sparks and Steel"
+	"quest.15D8C2D822703D0D.quest_desc": [
+		"&7&oThe shafts go quiet and the cables start to hum.&r"
+		""
+		"Electricity arrives. Oritech's first machines are built around Create parts: the pulverizer takes a millstone, the foundry a basin and the assembler two mechanical crafters."
+		"Applied Energistics starts here too, with processors and storage."
+		"Where to read: the Era III group. Start with Oritech: The Factory."
+	]
+	"quest.7F61C4E00551D7B2.title": "Keystone: Processing Unit"
+	"quest.7F61C4E00551D7B2.quest_desc": [
+		"&7&oPlastic, carbon and a little patience.&r"
+		""
+		"The Processing Unit is the brain of everything that decides on its own. AE2 autocrafting asks for it, and so do nuclear reactors, the Tesla coil and the radar fire controller."
+		"&eHow:&r plastic, carbon fiber, electrum and redstone in the Oritech assembler."
+	]
+	"quest.22F26805BFD790C7.title": "Era IV: Logic and Light"
+	"quest.22F26805BFD790C7.quest_desc": [
+		"&7&oAsk for a machine and the factory builds it.&r"
+		""
+		"Autocrafting, nuclear power, and the advanced machines of Oritech."
+		"Where to read: the Era IV group. For autocrafting, see Applied Energistics in Era III."
+	]
+	"quest.1FBF60C807222C0B.title": "Keystone: Skybound Core"
+	"quest.1FBF60C807222C0B.quest_desc": [
+		"&7&oCreate made its body, Oritech lit its heart.&r"
+		""
+		"The Skybound Core goes into rocket and booster thrusters, the space jetpack, the methane thruster mount and the AE2 quantum link."
+		"&eHow:&r on an assembly line, a titanium sheet takes a Precision Mechanism, a Flux Gate and an Electron Tube from deployers, and then goes under a press."
+		"&aTip:&r one pass is enough, and it never fails."
+	]
+	"quest.3E4B51FEAB184664.title": "Era V: Beyond the Sky"
+	"quest.3E4B51FEAB184664.quest_desc": [
+		"&7&oEverything you have built so far was practice for this.&r"
+		""
+		"Rockets, the Moon, the planets and the worlds of the lantern corps."
+		"Where to read: the Era V group. The Rocket Plan in Cosmonautics builds your first rocket step by step."
+	]
+	"quest.421949739BA46D86.title": "From Cogs to Stars"
+	"quest.421949739BA46D86.quest_desc": [
+		"&7&oIt began with a water wheel. Look down: you can almost see it.&r"
+		""
+		"You crossed the five eras and reached deep space."
 	]
 	"chapter.1FFDB57BDBE7D6AF.title": "&#FFF0C2Crossroads"
 	"quest.7293CD68C5B206CE.title": "Where Paths Meet"
@@ -1364,8 +1443,8 @@
 		"&7&oTough and magnetic: the base of an electric factory.&r"
 		""
 		"Steel and magnetic coils are the foundation of the machines."
-		"&eHow:&r early on, steel comes from iron plus coal on a crafting table. The coil uses nickel and steel."
-		"&aTip:&r with Create, a heated mixer makes steel from iron plus coal dust."
+		"&eHow:&r steel comes from a heated Create mixer: two iron ingots and one coal give two steel ingots. The coil uses nickel and steel."
+		"&aTip:&r the same mixer makes electrum and adamant. None of the three come from a crafting table anymore."
 	]
 	"quest.14A81B4829E88789.title": "First Current"
 	"quest.14A81B4829E88789.quest_desc": [
@@ -1380,20 +1459,21 @@
 		"&7&oEnergy that stays put is useless.&r"
 		""
 		"Cables carry energy; the wrench configures connections."
-		"&eHow:&r cables use electrum. Click the end of a cable with the wrench to connect or disconnect it; sneak and click to pick it up."
+		"&eHow:&r cables use electrum, which is gold and redstone in a heated Create mixer. Click the end of a cable with the wrench to connect or disconnect it; sneak and click to pick it up."
 	]
 	"quest.19C7D6AE669F455A.title": "Motors"
 	"quest.19C7D6AE669F455A.quest_desc": [
 		"&7&oThe muscle of every machine still to come.&r"
 		""
 		"Almost every machine takes motors."
-		"&eHow:&r nickel, steel and coils on a crafting table. Later the assembler is cheaper."
+		"&eHow:&r an Electron Tube from Create, steel and coils on a crafting table. Later the assembler is cheaper."
 	]
 	"quest.0705AB6BAB22E6CB.title": "Doubling Ores"
 	"quest.0705AB6BAB22E6CB.quest_desc": [
 		"&7&oWhy settle for one ingot when the same rock can give more?&r"
 		""
 		"The pulverizer turns ore into dust and yields more than direct smelting."
+		"&eHow:&r iron, motors and a Create millstone in the middle."
 		"&aTip:&r it is the first machine worth leaving on all the time. It also crushes Create zinc."
 	]
 	"quest.144698596E2BD1EA.title": "Powered Furnace"
@@ -1414,8 +1494,8 @@
 	"quest.0545A3B537AE2523.quest_desc": [
 		"&7&oTwo materials go in, one alloy comes out.&r"
 		""
-		"The Oritech foundry uses much less material than the crafting table."
-		"&eHow:&r electrum is gold plus redstone; adamant is diamond plus nickel; steel is iron plus coal dust."
+		"The Oritech foundry makes alloys with electricity, without a blaze burner."
+		"&eHow:&r it is built with a Create basin, copper, electrum and a motor. Inside it, electrum is gold plus redstone; adamant is diamond plus nickel; steel is iron plus coal dust."
 		"&aTip:&r it makes Create brass from copper plus zinc without a blaze."
 	]
 	"quest.31F516FF6DC4DEBE.title": "Adamant"
@@ -1430,7 +1510,7 @@
 		"&7&oThe machine that helps build the other machines.&r"
 		""
 		"Assembles components on its own in a 2x2 grid, using less material than the crafting table."
-		"&eHow:&r it uses crafters, a blast furnace, motors and adamant."
+		"&eHow:&r it uses two mechanical crafters from Create, a blast furnace, motors, copper and adamant."
 		"&aTip:&r ingredient order does not matter."
 	]
 	"quest.4D853DF7FE2BE552.title": "Centrifuge"
@@ -1756,7 +1836,7 @@
 		"&7&oEvery processor starts with a stamp.&r"
 		""
 		"The Inscriber presses silicon and printed circuits. It needs the four presses from the mysterious cube: logic, calculation, engineering and silicon."
-		"&eHow:&r open the mysterious cube in a meteorite and build an Inscriber."
+		"&eHow:&r open the mysterious cube in a meteorite and build an Inscriber from iron, two mechanical presses and an Electron Tube."
 		"&aTip:&r an inscriber can copy a press if you ever need a second one."
 	]
 	"quest.6442583F52BE1964.title": "Processors"
@@ -1771,6 +1851,7 @@
 		"&7&oOne controller to tie it all together.&r"
 		""
 		"The ME Controller runs the network. Cables carry channels: a normal cable carries 8, a dense cable 32."
+		"&eHow:&r sky stone, fluix and a Precision Mechanism."
 		"Power: an Energy Acceptor takes Forge Energy; with Applied Create, a Kinetic Energy Acceptor takes rotation from Create."
 	]
 	"quest.67BF6C41E6D50EB4.title": "Storage"
@@ -1778,6 +1859,7 @@
 		"&7&oEvery chest you own, in one terminal.&r"
 		""
 		"An ME Drive holds 10 storage cells. A 1k cell stores up to 63 kinds of items."
+		"The drive and the ME Chest each take a Precision Mechanism."
 		"&eHow:&r drive, a 1k item cell and a terminal on the network."
 	]
 	"quest.7C924B7FAE7E20A7.title": "Autocrafting"
@@ -1785,6 +1867,7 @@
 		"&7&oAsk for it, and the network makes it.&r"
 		""
 		"Encode a pattern in the Pattern Encoding Terminal and put it in a Pattern Provider next to a machine. Crafting units (CPU) plan the job."
+		"&eHow:&r pattern providers and crafting units each take a Processing Unit from Oritech."
 		"&aTip:&r a pattern provider pushes the ingredients into whatever it faces: a crafter, a furnace, a Create depot."
 	]
 	"quest.32171AC8B0E57393.title": "Molecular Assembler"
@@ -1792,6 +1875,7 @@
 		"&7&oA crafting table that works alone.&r"
 		""
 		"A Molecular Assembler next to a Pattern Provider crafts any crafting-table pattern on its own."
+		"&eHow:&r it takes a Processing Unit from Oritech."
 	]
 	"quest.2E89FB3364810255.title": "Dense Cables"
 	"quest.2E89FB3364810255.quest_desc": [
@@ -4512,7 +4596,7 @@
 	"quest.474952F9A807788F.quest_desc": [
 		"&7&oFor when one engine is not enough.&r"
 		""
-		"A booster thruster to get heavy ships off the ground."
+		"A booster thruster to get heavy ships off the ground. It takes a Skybound Core."
 		"&aTip:&r read its Ponder before building."
 	]
 	"quest.05877D29191EBA26.title": "Steering"
@@ -4570,7 +4654,7 @@
 		"&7&oGravity has become a suggestion.&r"
 		""
 		"Personal flight. In this pack, F4 switches the systems on and Space gives vertical thrust."
-		"&eHow:&r fuel it with a lava bucket using Alt and click, or through Create's spout."
+		"&eHow:&r craft it around a Skybound Core, then fuel it with a lava bucket using Alt and click, or through Create's spout."
 		"&aTip:&r it also supplies pressurized air, slowly burning fuel."
 	]
 	"quest.67E0EC5D659AEDC2.title": "Leg Thrusters"
@@ -4646,7 +4730,8 @@
 		"&7&oThe heart of the rocket.&r"
 		""
 		"A rocket thruster burns liquid fuel and pushes the ship the other way."
-		"&eHow:&r it is made in the Create mechanical crafter from iron sheets, an iron ingot, obsidian sheets, a titanium sheet, a titanium ingot and the nozzle. Look at the grid in EMI."
+		"&eHow:&r it is made in the Create mechanical crafter from iron sheets, an iron ingot, obsidian sheets, a Skybound Core, a titanium ingot and the nozzle. Look at the grid in EMI."
+		"The Skybound Core is the keystone of Era IV. See how to make it in The Five Eras."
 		"&aTip:&r open its Ponder, Rocket Thruster: Power and Fueling, before you place it."
 	]
 	"quest.5B2D78F834C37551.title": "Fuel"
@@ -5556,6 +5641,7 @@
 		""
 		"Liquid methane burns in Cosmonautics' direct thruster with 30 percent more specific impulse and 40 percent less consumption. Any rocket fuel tank accepts it."
 		"&eHow:&r scoop a bucket from one of Titan's methane lakes. Be careful: it is very cold there."
+		"The Methane Thruster Mount is built around a Skybound Core."
 	]
 	"quest.2E0BAA6A03D6857B.title": "Helium-3"
 	"quest.2E0BAA6A03D6857B.quest_desc": [
@@ -5770,7 +5856,7 @@
 		"&7&oThe most important block of the reactor.&r"
 		""
 		"It handles every calculation to generate energy and needs a blueprint with a pattern to work."
-		"&eHow:&r mechanical crafting with reactor casings, netherite, a content observer, an electron tube, an item vault and a nether star."
+		"&eHow:&r mechanical crafting with reactor casings, netherite, a content observer, two Processing Units from Oritech, an item vault and a nether star."
 	]
 	"quest.526F082226277FD1.title": "Reactor Connections"
 	"quest.526F082226277FD1.quest_desc": [
@@ -6163,6 +6249,7 @@
 		"&7&oA great deal of heat, from a very small amount of fuel.&r"
 		""
 		"The reactor rods allow the nuclear reaction. The fuel acceptor inserts fuel, and the heat vent collects heat and passes it to connected pipes."
+		"&eHow:&r the fuel acceptor takes a Processing Unit from Oritech."
 		"&cWarning:&r the reactor gives off deadly radiation. Leather armor helps, and so does completely encasing the reactor."
 	]
 	"quest.2DF7DE325A02CFBE.title": "Reactor Fuel"
@@ -6331,6 +6418,7 @@
 		"&7&oPush, rather than float.&r"
 		""
 		"The thruster pushes a ship in the direction it faces. It takes fluid fuel through its inputs, and larger thrusters have more of them."
+		"&cWarning:&r fuel thrusters need air. They weaken above a height of 2000 blocks and stop at 4000, so reaching space takes a rocket."
 	]
 	"quest.5AA7CE8003FF5FCD.title": "Thruster Fuel"
 	"quest.5AA7CE8003FF5FCD.quest_desc": [

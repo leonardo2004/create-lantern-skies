@@ -37,10 +37,10 @@ def Q(qid, col, lin, titulo, icone, tarefas, deps, linhas, premio="", dep_um=Fal
 
 for nome in ("content_magic_world.py", "content_technology.py", "content_lanterns_space.py", "content_routes.py",
              "content_new.py", "content_addons.py", "content_thaum_worlds.py", "content_build_exploration.py", "content_start_storage.py",
-             "content_crossroads.py", "content_gourmet.py", "content_apothic.py", "content_materials.py", "content_energistics.py", "content_ores.py"):
+             "content_crossroads.py", "content_gourmet.py", "content_apothic.py", "content_materials.py", "content_energistics.py", "content_ores.py", "content_eras.py"):
     exec((AQUI / nome).read_text(encoding="utf-8"))
 
-ORDEM = ["Inicio", "Encruzilhada", "Armazenamento", "Logistica", "Engenheiro", "Latao", "Industria", "Aeronautica",
+ORDEM = ["Inicio", "Eras", "Encruzilhada", "Armazenamento", "Logistica", "Engenheiro", "Latao", "Industria", "Aeronautica",
          "Oritech", "OritechAvancado", "Energistics", "Ferreiro", "Materiais", "Arcanista", "Ferro", "Thaum", "ThaumArtes", "Lanternas",
          "LanternasPoder", "MundosLuz", "Cosmos", "Explorador", "Masmorras", "Criaturas", "Cozinha", "Arquiteto",
          "Obra", "Planetas", "Nuclear", "Abismo", "Ferrovia", "Tfmg", "NewAge", "Artilharia", "Oficina", "Comida", "Estrogen", "Gourmet", "Spawners", "Encantamento"]

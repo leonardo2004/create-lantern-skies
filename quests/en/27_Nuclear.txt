@@ -59,7 +59,7 @@ S A diagram you will check twice.
 @nu_controle | Reactor Controller
 S The most important block of the reactor.
 - It handles every calculation to generate energy and needs a blueprint with a pattern to work.
-- How: mechanical crafting with reactor casings, netherite, a content observer, an electron tube, an item vault and a nether star.
+- How: mechanical crafting with reactor casings, netherite, a content observer, two Processing Units from Oritech, an item vault and a nether star.
 @nu_conexoes | Reactor Connections
 S Rods in, coolant in, power out.
 - How: apply a hopper to a reactor casing for the rod input, a fluid pipe for the fluid input and a shaft for the output.

@@ -67,6 +67,7 @@ S Saturn's moon, under a permanent orange haze.
 S The lakes of Titan are rocket fuel.
 - Liquid methane burns in Cosmonautics' direct thruster with 30 percent more specific impulse and 40 percent less consumption. Any rocket fuel tank accepts it.
 - How: scoop a bucket from one of Titan's methane lakes. Be careful: it is very cold there.
+- The Methane Thruster Mount is built around a Skybound Core.
 @pl_helio | Helium-3
 S The Moon was hiding fuel for the stars.
 - Helium-3 goes into the Stellar Warp Core and into several ship machines.

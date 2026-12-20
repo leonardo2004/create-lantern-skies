@@ -1,13 +1,13 @@
 {
 	id: "79BEF3F0E1A56294"
-	group: "008DEE2B8E2ACB1C"
-	order_index: 34
+	group: "41DB120DBE61B8DA"
+	order_index: 35
 	filename: "oficina"
 	icon: {
 		count: 1
 		id: "createpropulsion:thruster"
 	}
-	default_quest_shape: "octagon"
+	default_quest_shape: "rsquare"
 	default_hide_dependency_lines: false
 	quests: [
 		{

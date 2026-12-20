@@ -2,7 +2,7 @@
 @inicio_boas_vindas | Welcome to Lantern Skies
 S A whole world of cogwheels, spells, ruins and stars lies ahead. Nobody will tell you where to start, and that is the fun of it.
 - This pack revolves around Create, airships (Create Aeronautics) and the rings of Create: Lanterns. Around them you will find magic, factories, space travel, exploration and building.
-- Progression is free: no path locks another. Mix them, change course and skip whatever you do not care about.
+- Magic, exploration, building and the rings are open from the first day. Technology grows through five eras, and each one gives a part that the next one needs: see The Five Eras.
 - How: on the left is a quick tour of every path; on the right, the essentials to get going; further right, the trophies that lead to Legend of the Skies.
 - Check off the task and pick a starter kit.
 @inicio_jei | Looking Up Recipes
@@ -56,7 +56,7 @@ S A camp with good food is a place everyone wants to come back to.
 S Wherever there is a repeated chore, there is a machine waiting to be invented.
 - Create: spinning machines you can watch at work. Oritech: a high-tech electric factory. Tinkers' Construct: tools assembled from parts.
 - Aeronautics: build airships and vehicles with real physics.
-- Where to read: the Engineering group. Start with Create: Basics.
+- Where to read: The Five Eras chapter, then the Era I group. Start with Create: Basics.
 @inicio_tour_magia | Path: Magic
 S Three schools, three ways of bending the impossible.
 - Ars Nouveau: you assemble your own spells and automate with magical creatures. Iron's Spells: spellbooks and combat. Thaumaturge: aspect research, essentia and infusion.
@@ -71,7 +71,8 @@ S Somewhere out there, a ring is looking for someone like you.
 S The sky is not the limit; it is where the journey starts.
 - With Create Cosmonautics, ships you build yourself really fly up into space. The Moon and the corps worlds, such as Oa, are out there.
 - Warning: the mod is in beta. Back up your world before you travel.
-- Where to read: the Beyond the Sky group.
+- Space is the last era: rockets need a Skybound Core, made with Create and Oritech.
+- Where to read: the Era V group.
 @inicio_tour_exploracao | Path: Exploration
 S Past that hill there is something nobody has described yet.
 - New biomes (Terralith), dungeons, villages, creatures, bosses and a dimension under the bedrock.

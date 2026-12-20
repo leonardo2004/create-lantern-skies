@@ -1,0 +1,45 @@
+## Eras | The Five Eras
+@era_1 | Era I: Cogs and Canvas
+S A water wheel turns, a sail fills, and the whole thing starts to move.
+- Technology in this pack grows through five eras. Each one ends with a part that the machines of the next era ask for.
+- This era is wood, andesite and wind: basic Create, the Tinkers' forge and the first propeller planes.
+- Tip: only machines follow the eras. Magic, exploration, building, cooking and the lantern rings are open from the first day.
+- Where to read: the Era I group. Start with Create: Basics.
+@era_valvula | Keystone: Electron Tube
+S A small red light, the first one that thinks.
+- The Electron Tube opens brass machines now, and the Oritech motor and the AE2 Inscriber later.
+- How: sand rose quartz into polished rose quartz and combine it with an iron sheet. See it in EMI.
+@era_2 | Era II: Brass and Flame
+S Blaze burners roar and the first train leaves on time.
+- Brass brings automation: deployers, mechanical crafters, trains, diesel engines, cannons and stronger planes.
+- A heated mixer also makes the alloys of the next era: steel, electrum and adamant no longer come from a crafting table.
+- Where to read: the Era II group. Start with Create: Brass and Trains.
+@era_mecanismo | Keystone: Precision Mechanism
+S Five passes on the line, and not one gear out of place.
+- The Precision Mechanism goes into the ME Drive, the ME Chest and the ME Controller, so a storage network needs an assembly line first.
+- How: a sequenced assembly of a gold sheet with cogwheels, large cogwheels and iron nuggets.
+@era_3 | Era III: Sparks and Steel
+S The shafts go quiet and the cables start to hum.
+- Electricity arrives. Oritech's first machines are built around Create parts: the pulverizer takes a millstone, the foundry a basin and the assembler two mechanical crafters.
+- Applied Energistics starts here too, with processors and storage.
+- Where to read: the Era III group. Start with Oritech: The Factory.
+@era_processador | Keystone: Processing Unit
+S Plastic, carbon and a little patience.
+- The Processing Unit is the brain of everything that decides on its own. AE2 autocrafting asks for it, and so do nuclear reactors, the Tesla coil and the radar fire controller.
+- How: plastic, carbon fiber, electrum and redstone in the Oritech assembler.
+@era_4 | Era IV: Logic and Light
+S Ask for a machine and the factory builds it.
+- Autocrafting, nuclear power, and the advanced machines of Oritech.
+- Where to read: the Era IV group. For autocrafting, see Applied Energistics in Era III.
+@era_nucleo | Keystone: Skybound Core
+S Create made its body, Oritech lit its heart.
+- The Skybound Core goes into rocket and booster thrusters, the space jetpack, the methane thruster mount and the AE2 quantum link.
+- How: on an assembly line, a titanium sheet takes a Precision Mechanism, a Flux Gate and an Electron Tube from deployers, and then goes under a press.
+- Tip: one pass is enough, and it never fails.
+@era_5 | Era V: Beyond the Sky
+S Everything you have built so far was practice for this.
+- Rockets, the Moon, the planets and the worlds of the lantern corps.
+- Where to read: the Era V group. The Rocket Plan in Cosmonautics builds your first rocket step by step.
+@era_fim | From Cogs to Stars
+S It began with a water wheel. Look down: you can almost see it.
+- You crossed the five eras and reached deep space.

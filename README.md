@@ -2,7 +2,7 @@
 
 ![The main menu, with the ring selector](docs/images/menu.png)
 
-A NeoForge 1.21.1 modpack where engineering, magic and exploration lead to the Lantern Corps: an 840-quest book,
+A NeoForge 1.21.1 modpack where engineering, magic and exploration lead to the Lantern Corps: an 850-quest book,
 Create with space travel, Applied Energistics tied into Create, and Tinkers-style smithing.
 Download: [CurseForge](https://www.curseforge.com/minecraft/modpacks/create-lantern-skies).
 

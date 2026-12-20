@@ -11,7 +11,7 @@ S Fire in the right direction takes you anywhere.
 - Tip: see fuel and assembly in EMI and Ponder (hold the Ponder key over the item).
 @cs_booster | More Thrust
 S For when one engine is not enough.
-- A booster thruster to get heavy ships off the ground.
+- A booster thruster to get heavy ships off the ground. It takes a Skybound Core.
 - Tip: read its Ponder before building.
 @cs_vetor | Steering
 S Going up is easy; going the right way is the art.
@@ -45,7 +45,7 @@ S Whoever trusts a single air source does not get to tell the story twice.
 @cs_jetpack | Space Jetpack
 S Gravity has become a suggestion.
 - Personal flight. In this pack, F4 switches the systems on and Space gives vertical thrust.
-- How: fuel it with a lava bucket using Alt and click, or through Create's spout.
+- How: craft it around a Skybound Core, then fuel it with a lava bucket using Alt and click, or through Create's spout.
 - Tip: it also supplies pressurized air, slowly burning fuel.
 @cs_pernas | Leg Thrusters
 S Steps that turn into flight.
@@ -91,7 +91,8 @@ S The business end of a rocket.
 @fg_propulsor | The Thruster
 S The heart of the rocket.
 - A rocket thruster burns liquid fuel and pushes the ship the other way.
-- How: it is made in the Create mechanical crafter from iron sheets, an iron ingot, obsidian sheets, a titanium sheet, a titanium ingot and the nozzle. Look at the grid in EMI.
+- How: it is made in the Create mechanical crafter from iron sheets, an iron ingot, obsidian sheets, a Skybound Core, a titanium ingot and the nozzle. Look at the grid in EMI.
+- The Skybound Core is the keystone of Era IV. See how to make it in The Five Eras.
 - Tip: open its Ponder, Rocket Thruster: Power and Fueling, before you place it.
 @fg_combustivel | Fuel
 S Lava is the cheap propellant, and the world has plenty of it.

@@ -180,6 +180,14 @@ public final class Driver {
                 }
                 log("recipes " + a[1] + " " + n);
             }
+            case "recipe" -> {  // recipe <recipe id>...: each recipe as the game loaded it, as JSON, or MISSING
+                var ops = mc.level.registryAccess().createSerializationContext(com.mojang.serialization.JsonOps.INSTANCE);
+                for (int i = 1; i < a.length; i++) {
+                    var holder = mc.level.getRecipeManager().byKey(net.minecraft.resources.ResourceLocation.parse(a[i]));
+                    log("recipe " + a[i] + " " + (holder.isEmpty() ? "MISSING"
+                            : net.minecraft.world.item.crafting.Recipe.CODEC.encodeStart(ops, holder.get().value()).result().map(Object::toString).orElse("unencodable")));
+                }
+            }
             case "emihas" -> {  // emihas <item id>...: whether each item is in EMI's index (hidden items are not)
                 java.util.Set<String> ids = new java.util.HashSet<>();
                 for (Object st : (java.util.Collection<?>) Class.forName("dev.emi.emi.registry.EmiStackList").getField("filteredStacks").get(null))

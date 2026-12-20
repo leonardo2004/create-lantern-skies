@@ -35,7 +35,7 @@ for qid, col, linha, icone, tarefas, deps in PONTES:
 PONTES_ANTIGAS = ["log_i_roda", "log_i_painel", "log_i_pocoes", "arc_tecnomagia", "coz_automacao"]
 Q("enc_nove", 0, LINHAS[6], "Nine Bridges, Nine Lights", "createlanterns:power_core", "check",
   " ".join([p[0] for p in PONTES] + PONTES_ANTIGAS), [],
-  "xp:30 escolha:create:precision_mechanism*4|oritech:processing_unit*4|thaumaturge:salis_mundus*8|createlanterns:power_core*1",
+  "xp:30 escolha:create:precision_mechanism*4|create:electron_tube*16|thaumaturge:salis_mundus*8|createlanterns:power_core*1",
   dep_min=9, tamanho=2.6, forma="gear")
 
 # links shown inside this chapter: (quest id, column, row). Prerequisites sit beside their bridge.

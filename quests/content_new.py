@@ -69,7 +69,7 @@ maestria("mestre_planetas", "Planetas", 16, 1.5, "Cartographer", "planetary_expa
   [], "xp:60")
 
 # ====================================================================== CREATE: NUCLEAR
-C("Nuclear", "Tecnologia", "Create: Nuclear", "createnuclear:reactor_core")
+C("Nuclear", "Era4", "Create: Nuclear", "createnuclear:reactor_core")
 Q("nu_uranio", 0, 0, "Uranium", "createnuclear:raw_uranium", "createnuclear:raw_uranium*8", "eng_precisao", [], "xp:10", tamanho=1.8, forma="hexagon")
 Q("nu_po", 2, 0, "Uranium Powder", "createnuclear:uranium_powder", "createnuclear:uranium_powder*4", "nu_uranio", [], "xp:8")
 Q("nu_yellowcake", 4, 0, "Yellowcake", "createnuclear:yellowcake", "createnuclear:yellowcake*2", "nu_po", [], "xp:10")

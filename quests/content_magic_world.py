@@ -50,7 +50,7 @@ Q("arm_organizar", 0, -2, "A Clutter-Free Inventory", "minecraft:chest", "check"
   [])
 
 # ====================================================================== FERREIRO
-C("Ferreiro", "Tecnologia", "Tinkers' Forge", "modernfoundry:pickaxe")
+C("Ferreiro", "Era1", "Tinkers' Forge", "modernfoundry:pickaxe")
 
 Q("fer_livro", 0, 0, "Read the Manual", "modernfoundry:materials_and_you", "modernfoundry:materials_and_you", "",
   [])

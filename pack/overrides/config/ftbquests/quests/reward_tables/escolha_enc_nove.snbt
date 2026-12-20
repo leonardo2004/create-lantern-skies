@@ -17,9 +17,9 @@
 			type: "item"
 			item: {
 				count: 1
-				id: "oritech:processing_unit"
+				id: "create:electron_tube"
 			}
-			count: 4
+			count: 16
 		}
 		{
 			id: "5A5AB587AB7168A2"

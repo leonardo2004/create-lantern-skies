@@ -6,6 +6,8 @@ The companion mod of the Create: Lantern Skies modpack.
 - Friendly lantern rings charge each other
 - Liquid light from lunar materials, quest advancements and cross-mod recipes
 - The quest book theme
+- Skybound Core: a part made on a Create assembly line with an Oritech flux gate; the modpack asks for it in rockets
+- Create Propulsion's fuel thrusters lose their thrust high above the Overworld (configurable)
 - Rocket fuel: with Create: Cosmonautics installed, Modern Foundry's Blazing Blood is rated better than lava
 - Fourteen extra Modern Foundry materials (titanium, titanium alloy, cast iron, nickel, thaumium, biosteel, energite, prometheum, mithril, duratium, nethersteel, pyrium, void metal and adamant), balanced by what each metal costs to make; each one can be melted in the smeltery, cast into ingots, nuggets, blocks and tool parts, and is only usable when the mod that adds the ingot is installed
 - Electric Smeltery Heater (seared and scorched): a smeltery or foundry tank that turns Forge Energy into heat, with a heating coil of 1000 or 1500 degrees inside; hotter metal pours and sets faster

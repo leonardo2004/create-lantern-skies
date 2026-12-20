@@ -38,6 +38,7 @@ S Heat goes where you push it.
 @na_reator | Nuclear Energy
 S A great deal of heat, from a very small amount of fuel.
 - The reactor rods allow the nuclear reaction. The fuel acceptor inserts fuel, and the heat vent collects heat and passes it to connected pipes.
+- How: the fuel acceptor takes a Processing Unit from Oritech.
 - Warning: the reactor gives off deadly radiation. Leather armor helps, and so does completely encasing the reactor.
 @na_combustivel | Reactor Fuel
 S The reaction needs something to react.
